@@ -60,8 +60,8 @@ const POLICIES: Policy[] = [
     slug: "how-we-make-money",
     title: "How we make money",
     description:
-      "How Duyan Blog plans to fund independent publishing, and the rules that keep future commerce out of editorial decisions.",
-    updated: "2026-10-24",
+      "How Duyan Blog may fund independent publishing through affiliate links, labelled sponsorships and future advertising, and the rules protecting editorial verdicts.",
+    updated: "2026-12-07",
     intro:
       "Independent publishing costs money. This page explains the revenue models we may use and the rules that govern them.",
     sections: [
@@ -72,9 +72,15 @@ const POLICIES: Policy[] = [
         ],
       },
       {
+        heading: "Sponsorships and brand collaborations",
+        body: [
+          "We may publish clearly labelled sponsored features, partner guides or direct brand placements. Any paid placement or sponsored article carries a visible disclosure on the page, uses rel=\"sponsored noopener\" on commercial links, and sits outside our editorial scoring and ranking workflow. Brands can sponsor clearly labelled commercial content; they cannot buy an editorial ranking, a score or pre-publication approval over an independent review.",
+        ],
+      },
+      {
         heading: "Advertising",
         body: [
-          "We do not currently sell or serve display advertising. A Google Ads measurement tag (which does not display ads) is configured for this site and loads only after you grant advertising consent — see the privacy and cookie policies for what that involves. If we add display advertising later, it will be clearly labelled, governed by the rules in our advertising disclosure, and never touch a score, a ranking or a recommendation.",
+          "We do not currently serve automated display advertising. A Google Ads measurement tag (which does not display ads) is configured for this site and loads only after you grant advertising consent — see the privacy and cookie policies for what that involves. When we add display advertising, it will be clearly labelled, governed by the rules in our advertising disclosure, and never touch a score, a ranking or a recommendation.",
         ],
       },
       {
@@ -86,7 +92,7 @@ const POLICIES: Policy[] = [
       {
         heading: "What we will never do",
         body: [
-          "Sell rankings, scores or review placement. Publish undisclosed paid content. Let a merchant remove criticism in exchange for revenue. Fake urgency, fake scarcity or deceptive redirects — affiliate navigation goes exactly where the link says it goes.",
+          "Sell editorial rankings, scores or review verdicts. Sell dofollow commercial links. Publish undisclosed paid content. Let a merchant remove criticism in exchange for revenue. Fake urgency, fake scarcity or deceptive redirects — affiliate navigation goes exactly where the link says it goes.",
         ],
       },
     ],
@@ -131,27 +137,27 @@ const POLICIES: Policy[] = [
     slug: "advertising-disclosure",
     title: "Advertising disclosure",
     description:
-      "The rules that will govern advertising and sponsorship on Duyan Blog, if and when we add them.",
-    updated: "2026-10-11",
+      "The rules that govern sponsorships, brand collaborations and display advertising on Duyan Blog.",
+    updated: "2026-12-07",
     intro:
-      "We do not currently run display advertising. A Google Ads measurement tag (measurement only — it displays no ads) is configured and loads only after advertising consent. If an advertiser's money ever touches a page here, this policy determines how you'll know about it.",
+      "This policy explains how sponsorships, brand collaborations and display advertising work on Duyan Blog, how paid placements are labelled, and where the line sits between commercial partners and editorial work.",
     sections: [
       {
         heading: "Current state",
         body: [
-          "We do not sell display placements and we do not publish sponsored articles. A Google Ads measurement tag is configured: it loads only after you grant advertising consent through the cookie banner or “Cookie settings”, and it is not part of any advertising placement.",
+          "We do not currently serve automated display advertising, and no third-party display ad network runs on the site today. A Google Ads measurement tag (measurement only — it displays no ads) is configured and loads only after you grant advertising consent through the cookie banner or “Cookie settings”. We are open to clearly labelled sponsored features, direct brand collaborations and future display advertising under the rules below.",
         ],
       },
       {
-        heading: "Labelling, if and when we add advertising",
+        heading: "How sponsorships and advertising are labelled",
         body: [
-          "Display ads will be marked “Advertisement” and shown only after you grant advertising consent. Sponsored articles will carry a sponsor line at the top and bottom and will be produced outside the editorial workflow. Neither will ever be eligible for scores, rankings or product recommendations.",
+          "Sponsored articles and partner features carry a visible sponsor line at the top and bottom of the page, mark commercial links with rel=\"sponsored noopener\", and are produced outside the independent review workflow. Display advertising, when enabled, will be marked “Advertisement” and shown only after you grant advertising consent. Neither sponsored content nor display ads are eligible for editorial scores or best-of rankings.",
         ],
       },
       {
-        heading: "What advertisers cannot do",
+        heading: "What advertisers and sponsors cannot do",
         body: [
-          "They cannot see editorial before publication, request changes to reviews, buy their way into a roundup, or take space that visually impersonates editorial content. If we ever break these rules ourselves, the failure gets a public correction.",
+          "They cannot preview independent editorial articles before publication, request changes to review conclusions, buy a spot in an editorial ranking, purchase dofollow links, or take space that visually impersonates editorial content. If we ever break these rules ourselves, the failure gets a public correction.",
         ],
       },
     ],

@@ -41,10 +41,10 @@ export default function ContactPage() {
               <div>
                 <dt className="font-semibold">Sponsorships &amp; advertising</dt>
                 <dd className="mt-1 text-muted-foreground">
-                  Duyan Blog does not currently sell paid display advertising placements.
-                  For business or potential future partnership inquiries, email{" "}
+                  Duyan Blog does not currently sell automated display advertising placements.
+                  For affiliate, sponsorship or future advertising inquiries, email{" "}
                   <a href="mailto:duyantresosinh@gmail.com" className="underline underline-offset-2 hover:text-foreground">duyantresosinh@gmail.com</a>.
-                  Any future advertising or sponsored content will be clearly disclosed and will
+                  Any advertising or sponsored content is clearly disclosed and will
                   never determine our editorial ratings, rankings or review conclusions — see the{" "}
                   <a href="/advertising-disclosure" className="underline underline-offset-2 hover:text-foreground">advertising disclosure</a>.
                 </dd>
