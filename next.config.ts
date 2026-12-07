@@ -66,6 +66,22 @@ const nextConfig: NextConfig = {
         hostname: "sonni24.de",
         pathname: "/cdn/shop/files/**",
       },
+      {
+        // Official TST photographs; verified resources and owner-reported
+        // authorization are recorded in the new local guide media evidence.
+        protocol: "https",
+        hostname: "tstebike.com",
+        port: "",
+        pathname: "/cdn/shop/files/**",
+      },
+      {
+        // Official HALO KNIGHT photographs; verified resources and
+        // owner-reported authorization are recorded in the media evidence.
+        protocol: "https",
+        hostname: "www.haloknights.com",
+        port: "",
+        pathname: "/cdn/shop/files/**",
+      },
     ],
   },
   async headers() {
