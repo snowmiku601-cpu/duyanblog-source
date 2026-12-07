@@ -1,0 +1,392 @@
+{
+  "type": "guide",
+  "slug": "how-to-choose-tst-ebike",
+  "title": "How to choose a TST ebike: fit, range and rules",
+  "deck": "Choose a TST ebike by rider job, variant and local rules, then compare five USD configurations checked December 7, 2026.",
+  "tldr": "Start with where the bike will live and the job it must do, then verify the exact variant, battery wording and route rules. These five picks are documented manufacturer claims, not road, range, speed or brake tests; prices, stock and policy terms can change.",
+  "categoryId": "tech",
+  "status": "draft",
+  "publishedAt": null,
+  "lastReviewedAt": "2026-12-07T00:00:00.000Z",
+  "isDemo": false,
+  "authorSlug": "duyan",
+  "authorByline": "Duy An Tran",
+  "heroImage": "/images/articles/how-to-choose-tst-ebike/hero-tst-ebike-composite.jpg",
+  "heroAlt": "TST Surfer step-through, Buddy Pro folding and Carrier cargo e-bikes on a warm paper background",
+  "heroCredit": "Official TST product photography; composite by Duyan Blog.",
+  "readingMinutes": 19,
+  "tags": [
+    "TST ebike",
+    "Electric bikes",
+    "Buying guide",
+    "Battery care"
+  ],
+  "blocks": [
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "How we put this together — and what we did not do",
+      "text": "This is documented research only, based on TST product pages, captured variant data, manuals and policy pages checked December 7, 2026. We did not perform road, range, speed or brake testing, and we did not assemble or ride these bikes. Product figures are manufacturer claims, not Duyan measurements. Buy buttons and official source links carry our referral code; purchases may earn us a commission. Prices and stock can change, and the final checkout can differ. An ebike is not automatically safe, street legal or permitted on a path: check local law, route rules and the exact configuration before riding. Our [methodology](/methodology) explains the evidence standard."
+    },
+    {
+      "type": "paragraph",
+      "text": "A TST buying decision gets easier when you stop comparing wattage headlines first. Decide whether the bike will commute on paved streets, fold into a vehicle, carry groceries, cover a longer leisure route or stay a compact recreational option. Then check the exact color, battery choice, accessory bundle, serial-specific instructions and destination. A shared model name can hide a different variant, price or set of unresolved specifications."
+    },
+    {
+      "type": "paragraph",
+      "text": "Cover image: TST Surfer 27.5-inch Step-Thru, TST Buddy Pro 20-inch Folding Ebike and TST Carrier 20-inch Cargo Electric Bike, arranged from official photographs under owner-reported authorization. This is a composite, not our product shoot, a bundle or a scale comparison. R9 and R2 are not pictured. Accessories shown in the Carrier photograph are not an inclusion guarantee. OWNER-REPORTED AUTHORIZATION was confirmed December 7, 2026; no written license, named signer or independent legal clearance is claimed."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "The short version"
+    },
+    {
+      "type": "paragraph",
+      "text": "Surfer is the step-through paved-commuting candidate. Buddy Pro is the folding-storage choice, but its 71.87 lb listed weight still matters when a trunk or apartment is involved. Carrier is the grocery-and-bulky-errand layout; treat passenger and accessory claims as questions, not safety evidence. R9 buys dual-battery capacity for longer leisure rides at the cost of a 96.5 lb listed weight and unresolved motor-architecture wording. R2 is the compact 16-inch fat-tire option for shorter recreational trips, subject to route and local-rule checks. None is a tested overall winner."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Start with the job, then check fit"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Name the surface and route before choosing a motor label. The official safety page says the products are not designed for jumping, rough terrain, sustained off-road use or stunt riding. Product pages use broader adventure language; the safety boundary wins our wording.",
+        "Measure storage and lifting points. Folding dimensions do not make a 71.87 lb bike light, and a 96.5 lb dual-battery bike needs a realistic parking and charging plan. R2's current listing gives 69.45 lb; do not borrow a weight from another model.",
+        "Separate rated power, peak power, torque and range. Buddy Pro gives a 750 W rated / 1500 W peak FAQ, while several other selected pages expose peak figures without a continuous rating. A claimed maximum range is not a route guarantee.",
+        "Price the exact variant, not the headline model. Confirm color, battery count, accessory bundle, SKU, destination and checkout total. R9's selected dual-battery variant is $899.00; the page also promotes a different single-battery price.",
+        "Check the route's legal category before payment. High power, throttle settings, speed unlocks, pedals, lights or an app label do not certify public-road or bike-path access. Ask the relevant authority and land manager about the exact machine."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "The store's public FAQ says bikes arrive partially assembled and points owners to model guides. That is not a promise of tool-free setup or a completed professional inspection. Use the exact manual, check the front wheel, handlebar, seat, pedals, brakes, tires and fasteners, and stop if the instructions do not match the bike in the box. For a broader evidence-first example, see our [aosu camera guide](/guides/how-to-choose-aosu-security-cameras); its source separation is useful, but it does not decide vehicle law. If you are comparing workshop equipment, our [Fanttik tools guide](/best/best-fanttik-tools) offers context without certifying an ebike build."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Read published numbers as claims"
+    },
+    {
+      "type": "paragraph",
+      "text": "A peak motor number describes a published maximum, not a continuous rating or a measured hill result. Surfer's captured HTML says 1000 W peak, while its current text also carries conflicting torque, battery-capacity and weight passages. Carrier publishes 1300 W peak and 450 lb maximum load but no continuous motor rating or explicit watt-hour value in the selected evidence. R2 publishes 1500 W peak and 720 Wh, but its continuous rating and public-road class are not established. We keep those gaps visible instead of filling them with arithmetic or a neighboring model."
+    },
+    {
+      "type": "paragraph",
+      "text": "Range is even more conditional. The selected pages publish 65 miles for Surfer, Buddy Pro and R2, 60 miles for Carrier and 130 miles for the R9 dual-battery variant. Those are dated manufacturer claims with different page wording and no independent route test here. Load, assist level, speed, surface, temperature, tire pressure, wind and battery condition can change the result. Do not combine a headline range with a top-speed claim as if both were measured in the same ride."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Five picks for five different rider jobs"
+    },
+    {
+      "type": "paragraph",
+      "text": "Each selected variant had available=true in the saved official variant data and a matching displayed USD amount on December 7, 2026. That is a captured storefront state, not an inventory reservation or a completed checkout. The exact SKU and variant title matter more than a sale badge."
+    },
+    {
+      "type": "pick",
+      "rank": 1,
+      "name": "TST Surfer 27.5-inch Step-Thru",
+      "badge": "For step-through paved commuting",
+      "blurb": "Choose the Light Green / EBike+RacK+Fender variant, SKU 375-BLY22-T34K1G, for a step-through paved-commuting job. Its displayed price was $899.00 USD on December 7, 2026, and the selected variant was available=true in saved data. The page publishes a 1000 W peak motor, 48V 15Ah/720Wh battery, 65-mile maximum-range claim, 400 lb maximum load, 27.5 × 2.25-inch tires and a 71.32 lb vehicle-table weight. The trade-off is unresolved published detail: HTML says 70 Nm while another description says 45 Nm, another passage pairs the same 48V/15Ah battery with 960 Wh, and lifestyle text says 58.86 lb. Continuous motor rating and independent certification documentation were not verified. Treat 65 miles as a claim, not a measured commute.",
+      "imageUrl": "https://tstebike.com/cdn/shop/files/TST_ebike_surfer.webp?v=1760584535&width=240",
+      "url": "https://tstebike.com/?ref=ieozupro"
+    },
+    {
+      "type": "pick",
+      "rank": 2,
+      "name": "TST Buddy Pro 20-inch Folding Ebike",
+      "badge": "For folding storage and transport",
+      "blurb": "Choose the Black variant, SKU 375-BHY34-Q5023G, when folding storage is the buying constraint. Its displayed price was $749.00 USD on December 7, 2026, and the selected variant was available=true in saved data. TST's FAQ says 750 W rated and 1500 W peak, with a 48V 15Ah battery, 65-mile maximum-range claim, 500 lb total bike+rider+cargo limit, 20 × 4-inch tires and 71.87 lb weight. Crucially, the FAQ's folded dimensions conflict with another section on the same page: obtain the current folded drawing before planning a trunk or closet fit. Explicit Wh was not established; charge-time wording differs between 3–4 and 4–5 hours, and front/full-suspension descriptions also conflict. The 500 lb figure includes the bike; it is not a separate rider-and-cargo allowance.",
+      "imageUrl": "https://tstebike.com/cdn/shop/files/TST_EBIKE_buddypro_FoldingEbikes.webp?v=1760584673&width=240",
+      "url": "https://tstebike.com/?ref=ieozupro"
+    },
+    {
+      "type": "pick",
+      "rank": 3,
+      "name": "TST Carrier 20-inch Cargo Electric Bike",
+      "badge": "For cargo and grocery hauling",
+      "blurb": "Choose the Black variant, SKU 375-DIY35-S5024G, for groceries and bulky errands on a cargo layout. Its displayed price was $999.00 USD on December 7, 2026, and the selected variant was available=true in saved data. The page publishes a 1300 W peak rear-hub motor, 60-mile maximum-range claim, 450 lb maximum load, 20 × 3-inch tires, 48V 15Ah battery and 90.39 lb vehicle-table weight. It does not establish a continuous motor rating or explicit Wh value. The trade-off is the accessory and passenger fine print: a headline lists six free cargo accessories while the box list omits most of them, and the merchant's kid-safe passenger wording is not independent child-seat, age or loading evidence. Confirm the exact supplied parts and any passenger setup in writing before carrying anyone.",
+      "imageUrl": "https://tstebike.com/cdn/shop/files/TST_EBIKE_CARRIER_3.0_6.webp?v=1761978161&width=240",
+      "url": "https://tstebike.com/?ref=ieozupro"
+    },
+    {
+      "type": "pick",
+      "rank": 4,
+      "name": "TST R9 Dual-Battery Moped-Style Ebike",
+      "badge": "For dual-battery longer rides",
+      "blurb": "Choose Yellow / Dual battery 130 Miles, SKU 375-DAY52-N85R6G+161-ADY60-K7023, when longer leisure routes matter more than lifting weight. Its displayed price was $899.00 USD on December 7, 2026, and the selected variant was available=true in saved data. The selected comparison lists 2000 W peak / 750 W rated, 48V 30Ah/1440Wh, a 130-mile maximum-range claim, 450 lb maximum load, 20 × 4-inch tires and 96.5 lb weight. The trade-off is both mass and unresolved wording: current feature/FAQ text calls the motor mid-drive while the specification table says hub motor. The generic description's $699 price is for the single-battery option, not this selected dual-battery SKU. Range was not independently tested; confirm the exact manual, battery pair and route rules before purchase.",
+      "imageUrl": "https://tstebike.com/cdn/shop/files/TST_R9_1500W_Full-Suspension_Moped_Style_Electric_Bike_2026_Model_3a263c88-f90e-441b-9ad9-23d6358e26d1.webp?v=1776655334&width=240",
+      "url": "https://tstebike.com/?ref=ieozupro"
+    },
+    {
+      "type": "pick",
+      "rank": 5,
+      "name": "TST R2 16-inch Fat-Tire Electric Bike",
+      "badge": "For compact-wheel recreational trips",
+      "blurb": "Choose the Black variant, SKU 371-DNY65-J3001G, for the compact 16-inch fat-tire layout and shorter recreational trips. Its displayed price was $599.00 USD on December 7, 2026, and the selected variant was available=true in saved data. The listing publishes 1500 W peak, 80 Nm, 48V 15Ah/720Wh, a 65-mile maximum-range claim, 450 lb maximum load, 16 × 4-inch tires, 1–5 pedal-assist levels and a 69.45 lb weight. The trade-off is route uncertainty: the handle and product copy use off-road language, while the official safety page excludes jumping, rough terrain, sustained off-road use and stunt riding. We do not recommend those uses. Continuous motor rating, public-road legal class and exact current serial manual were not verified; check the permitted route and local rules before buying or riding.",
+      "imageUrl": "https://tstebike.com/cdn/shop/files/2_b10d36e8-3de2-46d8-bfcb-0e9a95a6eac9.webp?v=1796204753&width=240",
+      "url": "https://tstebike.com/?ref=ieozupro"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Compare the selected variants"
+    },
+    {
+      "type": "table",
+      "caption": "Displayed USD prices and selected-variant evidence checked December 7, 2026. Prices and stock can change; range and power figures are manufacturer claims.",
+      "head": [
+        "Selected variant",
+        "Rider job",
+        "Published figures",
+        "Purchase-blocking trade-off",
+        "Price checked December 7, 2026"
+      ],
+      "rows": [
+        [
+          "Surfer, Light Green / EBike+RacK+Fender, SKU 375-BLY22-T34K1G",
+          "Step-through paved commuting",
+          "1000 W peak; 48V 15Ah/720Wh; up to 65 miles; 400 lb; 27.5 × 2.25 in; 71.32 lb",
+          "70 Nm versus 45 Nm; 720 Wh versus 960 Wh wording; 71.32 versus 58.86 lb; rated power not found",
+          "$899.00 USD"
+        ],
+        [
+          "Buddy Pro, Black, SKU 375-BHY34-Q5023G",
+          "Folding storage and transport",
+          "750 W rated / 1500 W peak; 48V 15Ah; up to 65 miles; 500 lb total wording; 20 × 4 in; 71.87 lb",
+          "Wh not stated; folded dimensions conflict; 3–4 versus 4–5 hour charge wording; suspension conflict",
+          "$749.00 USD"
+        ],
+        [
+          "Carrier, Black, SKU 375-DIY35-S5024G",
+          "Cargo and grocery hauling",
+          "1300 W peak; 48V 15Ah; up to 60 miles; 450 lb; 20 × 3 in; 90.39 lb",
+          "Rated power and Wh not found; accessory list conflicts; passenger suitability needs confirmation",
+          "$999.00 USD"
+        ],
+        [
+          "R9, Yellow / Dual battery 130 Miles, SKU 375-DAY52-N85R6G+161-ADY60-K7023",
+          "Longer leisure rides",
+          "2000 W peak / 750 W rated; 48V 30Ah/1440Wh; up to 130 miles; 450 lb; 20 × 4 in; 96.5 lb",
+          "Mid-drive versus hub wording; $699 is a different single-battery option; range not tested",
+          "$899.00 USD"
+        ],
+        [
+          "R2, Black, SKU 371-DNY65-J3001G",
+          "Compact-wheel recreational trips",
+          "1500 W peak; 48V 15Ah/720Wh; up to 65 miles; 450 lb; 16 × 4 in; 69.45 lb; 1–5 PAS",
+          "Off-road marketing conflicts with safety boundary; rated power and public-road class not found",
+          "$599.00 USD"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Power, batteries and route rules stay model-specific"
+    },
+    {
+      "type": "paragraph",
+      "text": "The five pages do not form one clean specification sheet. Buddy Pro's current FAQ separates 750 W rated from 1500 W peak, and R9's selected comparison also lists 2000 W peak / 750 W rated. R9's page calls its motor mid-drive in one place and hub motor in another. Surfer, Carrier and R2 publish peak figures without a verified continuous rating. Do not turn the largest number into a safety, hill-climbing or acceleration promise."
+    },
+    {
+      "type": "paragraph",
+      "text": "Battery arithmetic is useful only when the page itself supports it. R2's 48V 15Ah/720Wh and R9's 48V 30Ah/1440Wh are selected-page values. Buddy Pro's page gives 48V 15Ah but no reconciled Wh value. Carrier's selected evidence gives 48V 15Ah without explicit Wh. Surfer's HTML supports 720 Wh, while another description says 960 Wh for the same voltage and amp-hours. We preserve those conflicts rather than silently calculating a winner."
+    },
+    {
+      "type": "paragraph",
+      "text": "The official safety page says to follow traffic laws and local regulations, avoid wet conditions, and not use the products for jumping, rough terrain, sustained off-road use or stunt riding. That boundary applies to the guide's wording even when a product page uses all-terrain or off-road marketing. A 32 MPH label, a power setting, an app limiter or a pedal-assist mode does not establish a public-road class. Check the relevant authority and land manager before purchase. Our [Tech index](/tech) is a place to continue evidence-led equipment research, not a substitute for legal advice."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Assembly and battery care"
+    },
+    {
+      "type": "paragraph",
+      "text": "The reviewed assembly guide says TST bikes arrive partially assembled and calls out the front wheel, handlebar, seat, pedals, fenders and accessories. It recommends the manual and model-specific support, and the safety page recommends professional assembly or the official assembly video. Keep the original packaging, photograph shipping damage promptly, and recheck the front-wheel, handlebar, seat, pedal, brake and fastener instructions before riding. This is a checklist, not a claim that we assembled any selected bike. Our [Fanttik tools guide](/best/best-fanttik-tools) can help with tool-selection context, but it does not certify an ebike build."
+    },
+    {
+      "type": "paragraph",
+      "text": "For Surfer, Buddy Pro, Carrier and R9, the reviewed manuals say to use the original charger supplied with the specific bike, in a cool, dry, ventilated indoor area on a flat, stable, hard surface; do not cover it or expose it to liquid. The reviewed R2 manual also identifies the model and requires its original charger. Use a replacement only when the latest model/serial manual and TST support confirm that exact part. This guide transfers no model-specific temperature or storage number between bikes."
+    },
+    {
+      "type": "paragraph",
+      "text": "Do not improvise with a universal charger, adapter or modified connector. TST's compatibility and damage guidance says to stop for unusual odor, smoke, swelling, overheating or visible damage. CPSC says to remain present while charging and never charge while sleeping or away from home; use the supplied or manufacturer-approved equipment. Keep equipment dry and uncovered. For storage, follow the current model manual and ask support about battery charge level, temperature and inspection intervals rather than transferring another bike's figures. These precautions do not guarantee safety."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Delivery, returns and warranty are separate decisions"
+    },
+    {
+      "type": "paragraph",
+      "text": "The shipping policy describes continental United States delivery, possible remote-area limits and a stated exclusion for New York State, Alaska and Hawaii. The FAQ separately says it cannot ship to Alaska, Puerto Rico and Hawaii. Processing and transit figures vary across the policy and FAQ, from 3–5 working days to other estimates. Treat them as approximate, not an arrival promise. Confirm the exact address, inventory state and delivered total before paying."
+    },
+    {
+      "type": "paragraph",
+      "text": "The return page is not one simple free-trial promise. Its upper table says unused change-of-mind returns within 14 days receive a 100% refund with buyer-paid freight; days 15–30 add buyer-paid freight and a 30% restocking fee. Elsewhere it says 20% after 14 days and describes used bikes under 30 days with fewer than 10 miles, with up to 35% restocking or handling fees, while the upper table says a ridden bike is not eligible. Refund timing also appears as 10–15 business days, 5 business days and 72 hours after processing. Ask support for the controlling written rule before opening or riding the bike."
+    },
+    {
+      "type": "paragraph",
+      "text": "Keep the box, charger, keys, hardware and every supplied part. Request authorization and provide photos or video before shipping; the page says unauthorized parcels can be refused, while a lower paragraph says an RMA number is not needed. Those instructions do not resolve the conflict. A quality issue within 14 days is described separately as requiring a complete bike and fewer than 10 miles for a possible replacement or refund after verification. That is not a general ride-and-return entitlement."
+    },
+    {
+      "type": "paragraph",
+      "text": "Warranty wording also conflicts. The dedicated warranty lists one year for batteries excluding normal degradation and two years for frames; the return page lists six months for battery and electronics and one year for frames; a warranty article describes two years for several components. Water damage, misuse, unauthorized modification, abnormal or stunt riding, jumping, continuous off-road impact and improper assembly are listed exclusions. Obtain model- and serial-specific terms in writing, and do not treat a marketing badge as a blanket battery promise."
+    },
+    {
+      "type": "paragraph",
+      "text": "The owner-supplied code NGUYENTHIDUYAN had no code-specific value, percentage, expiry or eligibility verified in the captured public search. It may still require a checkout-specific answer, but this guide promises no discount and no unchanged affiliate price. Check the exact variant and final checkout amount yourself. For the relationship and commercial-link explanation, read our [affiliate disclosure](/affiliate-disclosure)."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "How we chose"
+    },
+    {
+      "type": "paragraph",
+      "text": "We screened the captured catalog and selected five distinct parent models with distinct rider jobs: step-through paved commuting, folding storage and transport, cargo and grocery hauling, dual-battery longer leisure rides, and compact-wheel recreational trips. Each selected variant had matching captured price, SKU, parent availability and variant availability. We kept conflicts and NOT FOUND fields rather than averaging them into a score. No customer rating became a Duyan score, and no manufacturer marketing label became a safety, legality or certification guarantee."
+    },
+    {
+      "type": "paragraph",
+      "text": "When a second opinion helps, the [guides index](/guides) collects practical buying frameworks. For related equipment context, see the [aosu camera guide](/guides/how-to-choose-aosu-security-cameras), [Tech index](/tech) and [Fanttik tools guide](/best/best-fanttik-tools). Those pages do not decide vehicle law, certify an ebike build or replace model-specific support."
+    },
+    {
+      "type": "callout",
+      "variant": "note",
+      "title": "About our links",
+      "text": "Every buy button opens the TST storefront with ref=ieozupro. Product-level deep-link commission attribution is unverified, so search the exact model, variant and SKU after landing. We may earn a commission from purchases. The merchant controls checkout, prices, promotions, delivery and stock; we promise no discount and no unchanged affiliate price."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Frequently asked questions"
+    },
+    {
+      "type": "faq",
+      "title": "TST ebike buying questions",
+      "items": [
+        {
+          "q": "Which of the five TST models fits my job?",
+          "a": "Use Surfer for the selected step-through paved-commuting job, Buddy Pro when folding storage and transport drive the choice, Carrier for groceries and bulky cargo, R9 dual battery when capacity matters more than lifting weight, and R2 for the compact-wheel recreational job. These are evidence-led matches to the selected configurations, not tested performance rankings."
+        },
+        {
+          "q": "Are the power and range numbers tested?",
+          "a": "No. The guide records dated manufacturer claims. Peak power is not the same as a continuous rating, and the selected pages do not provide a reconciled rated value for Surfer, Carrier or R2. Published maximum ranges are not guarantees; load, assist level, speed, surface, temperature and battery condition can change them."
+        },
+        {
+          "q": "Can I ride an R2 or R9 on public roads or bike paths?",
+          "a": "Not established here. A motor label, speed setting, pedals, throttle, limiter or app mode does not certify a local class or route. Check the exact configuration with the relevant state or local transport authority and the path or land manager before purchase and before riding. Do not treat this guide as legal advice."
+        },
+        {
+          "q": "Can I carry a child or passenger on the Carrier?",
+          "a": "Do not infer that from a child-seat headline or a 450 lb maximum-load figure. The selected evidence does not establish a definitive rear-rack limit, child-seat suitability, age requirement or supplied accessory set. Confirm the exact seat, hardware, total-load calculation and written manufacturer instructions before carrying anyone."
+        },
+        {
+          "q": "What should I check before assembling and charging one?",
+          "a": "Keep the box and every part, follow the exact current manual, and check the front wheel, handlebar, seat, pedals, brakes, tires and fasteners. The reviewed manuals require the original charger supplied with the specific bike on a dry, ventilated, hard surface; use a replacement only when the latest model/serial manual and TST support confirm that exact part. The R2 manual is included in that model-specific review, but no R2-specific temperature or storage number is transferred."
+        },
+        {
+          "q": "Can I charge a TST battery overnight or with a universal charger?",
+          "a": "Do not use a universal or modified charger, and do not charge while sleeping or away. Use the original charger supplied with the exact bike; use a replacement only when the latest model/serial manual and TST support confirm that exact part. Keep the equipment dry and uncovered, and stop for odor, smoke, swelling, overheating or visible damage. The reviewed manuals differ by model, and this guide transfers no model-specific temperature or location number to R2; follow its current serial-specific instructions."
+        },
+        {
+          "q": "Where does TST ship, and how long will delivery take?",
+          "a": "The captured shipping policy describes continental United States delivery, possible remote-area limits and no shipping to New York State, Alaska or Hawaii. The FAQ also excludes Puerto Rico. Processing and transit estimates conflict across the pages, so confirm your address, stock and final delivery estimate before payment; none is a guaranteed arrival date."
+        },
+        {
+          "q": "Are returns, warranty and the referral code guaranteed?",
+          "a": "No. Return pages conflict on ridden-bike eligibility, a 20% versus 30% unused-item fee, an up-to-35% used-item fee and refund timing. Published battery coverage conflicts at six months, one year and two years across official surfaces. The public search did not verify a value or eligibility for NGUYENTHIDUYAN. Keep the packaging, request written terms for the exact SKU and serial, and confirm the checkout total yourself."
+        }
+      ]
+    },
+    {
+      "type": "sources",
+      "title": "Official sources checked December 7, 2026",
+      "items": [
+        {
+          "label": "TST Surfer 27.5-inch Step-Thru product page, selected variant, price and published specifications (checked December 7, 2026)",
+          "url": "https://tstebike.com/products/tst-surfer-27-5-step-thru-commuter-ebike?ref=ieozupro"
+        },
+        {
+          "label": "TST Buddy Pro 20-inch Folding Ebike product page, selected variant, folding dimensions and FAQ claims (checked December 7, 2026)",
+          "url": "https://tstebike.com/products/tst-buddy-pro-20-folding-ebike?ref=ieozupro"
+        },
+        {
+          "label": "TST Carrier 20-inch Cargo Electric Bike product page, selected variant, cargo figures and accessory wording (checked December 7, 2026)",
+          "url": "https://tstebike.com/products/tst-carrier-20-cargo-electric-bike?ref=ieozupro"
+        },
+        {
+          "label": "TST R9 dual-battery product page, selected 130-mile variant, comparison figures and motor wording (checked December 7, 2026)",
+          "url": "https://tstebike.com/products/tst-r9-dual-battery-1500w-long-range-full-suspension-moped-style-electric-bike?ref=ieozupro"
+        },
+        {
+          "label": "TST R2 16-inch product page, selected Black variant, price, 720Wh claim and pedal-assist wording (checked December 7, 2026)",
+          "url": "https://tstebike.com/products/tst-r2-1500w-fat-tire-off-road-electric-bike?ref=ieozupro"
+        },
+        {
+          "label": "TST shipping policy, continental delivery scope, exclusions and estimates (checked December 7, 2026)",
+          "url": "https://tstebike.com/pages/shipping-policy?ref=ieozupro"
+        },
+        {
+          "label": "TST return and refund policy, return windows, freight, conflicts and refund timing (checked December 7, 2026)",
+          "url": "https://tstebike.com/pages/return-refund?ref=ieozupro"
+        },
+        {
+          "label": "TST warranty policy, component periods and exclusions (checked December 7, 2026)",
+          "url": "https://tstebike.com/pages/warranty?ref=ieozupro"
+        },
+        {
+          "label": "TST safety disclaimer, rain, route, age and rough-use boundaries (checked December 7, 2026)",
+          "url": "https://tstebike.com/pages/safety-disclaimer?ref=ieozupro"
+        },
+        {
+          "label": "TST FAQ, partial assembly, destination, charging and personal-return questions (checked December 7, 2026)",
+          "url": "https://tstebike.com/pages/faqs?ref=ieozupro"
+        },
+        {
+          "label": "TST Help Center, model manuals and revision-scope links (checked December 7, 2026)",
+          "url": "https://tstebike.com/pages/help-center?ref=ieozupro"
+        },
+        {
+          "label": "TST assembly guide, unpacking, fasteners and pre-ride checklist (checked December 7, 2026)",
+          "url": "https://tstebike.com/blogs/best-ebikes/how-do-you-assemble-a-tst-ebike-in-30-minutes?ref=ieozupro"
+        },
+        {
+          "label": "TST charger compatibility article, exact charger matching and attended charging caution (checked December 7, 2026)",
+          "url": "https://tstebike.com/blogs/best-ebikes/e-bike-charger-compatibility-voltage-and-connector-arent-enough?ref=ieozupro"
+        },
+        {
+          "label": "TST battery damage article, stop-use signs and support escalation (checked December 7, 2026)",
+          "url": "https://tstebike.com/blogs/best-ebikes/signs-an-e-bike-battery-should-not-be-charged?ref=ieozupro"
+        },
+        {
+          "label": "TST battery storage article, generic storage guidance explicitly not transferred as an all-model limit (checked December 7, 2026)",
+          "url": "https://tstebike.com/blogs/defender/how-should-you-store-an-e-bike-battery-to-extend-its-life?ref=ieozupro"
+        },
+        {
+          "label": "TST warranty explainer, conflicting component-duration claims (checked December 7, 2026)",
+          "url": "https://tstebike.com/blogs/commuter-ebikes/what-does-the-tst-e-bike-2-year-warranty-cover-terms-exclusions-and-claim-steps?ref=ieozupro"
+        },
+        {
+          "label": "TST United States 1500W legality guide, merchant caveat rather than legal authority (checked December 7, 2026)",
+          "url": "https://tstebike.com/blogs/best-ebikes/are-1500w-e-bikes-street-legal-in-the-united-states?ref=ieozupro"
+        },
+        {
+          "label": "TST terms of service, changing prices, descriptions, availability and promotion terms (checked December 7, 2026)",
+          "url": "https://tstebike.com/pages/terms-of-service?ref=ieozupro"
+        },
+        {
+          "label": "U.S. CPSC Micromobility Information Center: attended charging, approved equipment and local riding precautions (checked December 7, 2026)",
+          "url": "https://www.cpsc.gov/Safety-Education/Safety-Education-Centers/Micromobility-Information-Center"
+        }
+      ]
+    }
+  ]
+}
