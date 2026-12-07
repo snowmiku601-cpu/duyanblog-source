@@ -1,0 +1,286 @@
+{
+  "type": "guide",
+  "slug": "halo-knight-buying-guide",
+  "title": "HALO KNIGHT buying guide: bikes, scooters and fit",
+  "deck": "Choose between HALO KNIGHT bikes and scooters by fit, battery and local rules, with five EUR configurations checked December 7, 2026.",
+  "tldr": "Start with the vehicle class and where it is legally permitted, then verify the exact configuration and total ownership cost. These five options serve different jobs, but seller specifications, policy terms and public-road eligibility leave questions to resolve before payment.",
+  "categoryId": "tech",
+  "status": "draft",
+  "publishedAt": null,
+  "lastReviewedAt": "2026-12-07T00:00:00.000Z",
+  "isDemo": false,
+  "authorSlug": "duyan",
+  "authorByline": "Duy An Tran",
+  "heroImage": "/images/articles/halo-knight-buying-guide/hero-halo-knight-composite.jpg",
+  "heroAlt": "HALO KNIGHT H02 electric bike, T108 and T108Pro scooters on a warm paper background",
+  "heroCredit": "Official HALO KNIGHT product photography; composite by Duyan Blog.",
+  "readingMinutes": 19,
+  "tags": ["HALO KNIGHT", "Electric bikes", "Electric scooters", "Buying guide"],
+  "blocks": [
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "How we put this together — and what we did not do",
+      "text": "This is documented research from official product pages, variant records, manuals and policies checked December 7, 2026. We did not ride these vehicles or test road handling, range, speed, braking or charging, and we did not verify public-road approval. Prices and stock can change; these are not checkout quotes or reservations. Buy buttons and merchant sources carry our referral code; purchases may earn us a commission. High-power vehicles require appropriate protective equipment, model-specific battery care and national/local eligibility checks before purchase or public riding. Our [methodology](/methodology) explains the evidence standard."
+    },
+    {
+      "type": "paragraph",
+      "text": "HALO KNIGHT sells both electric bikes and electric scooters. That distinction matters more than a power headline: a rack-equipped seated bike, a full-suspension bike and a folding stand-up scooter do not answer the same transport question. This guide is a way to sort the five selected configurations, not a road-use recommendation or performance ranking."
+    },
+    {
+      "type": "paragraph",
+      "text": "Cover image: HALO KNIGHT H02 electric bike, T108 electric scooter and T108Pro electric scooter, arranged from official photographs under owner-reported authorization. This is a composite, not our product shoot, a bundle or a scale comparison. H03 and T107Pro are not pictured. OWNER-REPORTED AUTHORIZATION was confirmed December 7, 2026; no written license, named signer or independent legal clearance is claimed."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "The short version"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "For seated errands where a rear rack is useful, compare the H02. Its seller pages disagree on net weight, dimensions and torque, so confirm the current unit specification before ordering.",
+        "For a seated bike with a front-and-rear suspension layout and wider 3.0-inch tires, the H03 is the distinct fit. The seller's descriptions conflict on several specifications, including weight and torque; the claimed range is not a measured trip result.",
+        "For a scooter that folds for storage on a permitted private trip, the T108 is the lower-priced road-tire option in this selection. Folding does not establish that it is light or convenient to carry, and its weight and width figures conflict.",
+        "T107Pro is the 11-inch off-road-tire configuration only. The seller markets rough-terrain use but excludes damage caused by off-road use in its warranty policy. Resolve that contradiction and permitted use before treating it as a candidate.",
+        "T108Pro is a high-output scooter with road tires for a private paved course whose requirements match its listed 60V, 38.4Ah battery. The listing does not establish a lawful public-road configuration or a dependable distance."
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Check road eligibility before comparing motors"
+    },
+    {
+      "type": "paragraph",
+      "text": "Do not assume that any of these five vehicles has EU-wide public-road approval. The catalogue publishes high speed claims for every pick and high advertised motor figures for the bikes and scooters, but it does not provide independent type-approval evidence for the selected variants. No universal EU public-road rule makes a high-wattage or greater-than-25-km/h vehicle eligible; such vehicles face national restrictions and may be limited to private property, depending on class and configuration. Before purchasing, check with the relevant national and local transport authority and insurer using the exact model and delivered configuration. A recommended speed, a supplied speed limiter, or a standards logo is not a registration document, an insurance certificate or a ruling for your route."
+    },
+    {
+      "type": "paragraph",
+      "text": "Rules depend on the vehicle class and the country, sometimes the local authority and the exact configuration. As two country-specific examples, Germany's eKFV defines a narrow small-electric-vehicle class with its own speed, rated-continuous-power, type-approval and insurance-plaque conditions. French government guidance separately describes rules for motorised personal mobility devices, including a public-way speed cap and liability insurance. These examples are not interchangeable and neither establishes that an H02, H03, T108, T107Pro or T108Pro qualifies. Check with the relevant transport authority and insurer using the exact model documents before riding on a road, cycle facility or other public way."
+    },
+    {
+      "type": "paragraph",
+      "text": "The scooter listings make this check especially important. T108, T107Pro and T108Pro product FAQs say each ships with full speed enabled by default, while also describing a remote 25 km/h limiter for EU customers. T107Pro's marketing paragraph instead calls 25 km/h the factory default and says it is suitable for public-road use. The same page's FAQ contradicts that default-setting claim. We cannot settle the configuration from those pages, and a limiter does not prove legal approval. Do not treat the seller's public-road language as independent legal advice."
+    },
+    {
+      "type": "paragraph",
+      "text": "The bike pages also pair a 25 km/h recommended speed with higher advertised top-speed claims and say a throttle can be installed or a speed limit unlocked. The H02 calls its 750W figure peak power; the H03 calls its 1,000W figure peak power. Neither selected bike page provides a verified rated-continuous motor figure. For the scooters, the 2 × 1,200W and 2 × 3,000W figures are not labelled peak or rated. Ask the seller for the applicable documents and a written configuration statement; do not infer a vehicle class from a marketing number."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Choose the job, then check fit and storage"
+    },
+    {
+      "type": "paragraph",
+      "text": "Start with the route and the vehicle's lawful setting, not an advertised maximum range. The seller's range figures vary with rider, terrain, incline, speed or riding mode, and we have no independent route measurements. They do not translate into a number of hours, an arrival guarantee or a safe reserve. If distance matters, ask for a test protocol matching your intended load and route, then leave room for conditions the seller's headline does not represent."
+    },
+    {
+      "type": "paragraph",
+      "text": "Next, check where the vehicle will live. H02's seller copy identifies a rear luggage rack; H03 is a wider-tire seated layout with front suspension and a described rear suspension. T108, T107Pro and T108Pro are marketed as folding scooters, but foldability alone does not make one easy to lift into a vehicle or up stairs. H02, H03 and T108 also have conflicting published net weights; do not choose between them on a presumed weight advantage. Confirm the current measured unit and folded dimensions with the seller before planning a lift, storage space or vehicle fit."
+    },
+    {
+      "type": "paragraph",
+      "text": "For a seated bike, confirm frame fit and the full delivered assembly requirements rather than relying on a broad rider-height claim. H02 and H03 product copy and specification tables disagree on recommended rider-height ranges. For a scooter, ask whether the selected vehicle has a seat if that is essential: T108 product FAQ says a seat is not included and directs buyers to confirm compatibility. We have not measured reach, turning space, stairs, loading effort or passenger capacity."
+    },
+    {
+      "type": "paragraph",
+      "text": "Do not transfer a feature between products because their names or seller pages look similar. H02's rack is stated in the feature copy; the H03 page describes a rack in its discovery copy, but its selected specification table and manual need to be checked for the exact configuration. Likewise, the T107Pro off-road tire is not a permission to ride it off-road under the seller's warranty terms. Resolve the intended use and exact included parts before paying."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Five configurations for five different jobs"
+    },
+    {
+      "type": "paragraph",
+      "text": "The selected parent models and exact EU-labelled variants had available=true in the saved product JavaScript and selected-variant data when captured on December 7, 2026. That is a dated storefront response, not inventory held for you. Prices below are the displayed EUR amounts for those variants; the selected colour or warehouse option matters. Confirm destination, tax treatment, delivery and checkout total before ordering."
+    },
+    {
+      "type": "pick",
+      "rank": 1,
+      "name": "HALO KNIGHT H02 — Black / EU Warehouse",
+      "badge": "For rack-equipped seated errands",
+      "blurb": "Choose the H02 Black / EU Warehouse configuration for seated errands where the seller-listed rear luggage rack fits the job. The selected variant displayed €899.00 EUR on December 7, 2026 and was available in the captured variant data. The seller describes a 48V 16Ah removable battery, a 750W peak motor, 29 × 2.1-inch tires, Shimano 21-speed gearing, mechanical disc brakes and front suspension. Its pages disagree on net weight, dimensions, torque and rider-height advice; rated-continuous motor power was not found. Confirm the exact specification sheet, fit and road classification before paying. The rack is not a payload or passenger endorsement.",
+      "imageUrl": "https://www.haloknights.com/cdn/shop/files/03_cf63f87c-165b-43cf-ada9-b05c34269540.png?v=1766721329&width=240",
+      "url": "https://www.haloknights.com/?ref=clsyyhxy"
+    },
+    {
+      "type": "pick",
+      "rank": 2,
+      "name": "HALO KNIGHT H03 — Red / EU Warehouse",
+      "badge": "For a seated full-suspension layout",
+      "blurb": "The H03 Red / EU Warehouse variant is the seated-bike choice when the described front-and-rear suspension layout is the priority. Its displayed price was €1,199.00 EUR on December 7, 2026, with availability true in the saved variant data. The listing identifies 27.5 × 3.0-inch tires, a 48V 19.2Ah removable battery, a 1,000W peak motor, Shimano 7-speed gearing and hydraulic front and rear brakes. The rear suspension description is a spring, while another discovery passage calls both ends hydraulic; confirm the part specification. Published net weight and torque also conflict, and rated-continuous power is not stated. No road-use approval or riding result is established.",
+      "imageUrl": "https://www.haloknights.com/cdn/shop/files/H03-_8.png?v=1767843730&width=240",
+      "url": "https://www.haloknights.com/?ref=clsyyhxy"
+    },
+    {
+      "type": "pick",
+      "rank": 3,
+      "name": "HALO KNIGHT T108 — EU Warehouse / Blue",
+      "badge": "For folding storage on permitted private trips",
+      "blurb": "The T108 EU Warehouse / Blue scooter is a road-tire option for a private paved trip where this vehicle is permitted and its configuration fits the use. Its selected variant displayed €899.00 EUR on December 7, 2026 and was available in captured data. The SKU is T108 52V 2400W 28.8Ah. The seller lists dual 52V 1,200W motors, a 52V 28.8Ah battery, 10-inch pneumatic road tires, hydraulic brakes, suspension and folding. The source does not label motor watts rated or peak. Its FAQ says full speed is enabled by default and the limiter is not approval. Description and HTML disagree on net weight and width; confirm dimensions. Folding is not a carrying promise.",
+      "imageUrl": "https://www.haloknights.com/cdn/shop/files/02_8ffb1953-dac8-485e-859b-bbcc0abdb92b.png?v=1775619550&width=240",
+      "url": "https://www.haloknights.com/?ref=clsyyhxy"
+    },
+    {
+      "type": "pick",
+      "rank": 4,
+      "name": "HALO KNIGHT T107Pro — Black / EU Warehouse",
+      "badge": "For off-road tires, after use and coverage checks",
+      "blurb": "Treat the T107Pro Black / EU Warehouse listing as an 11-inch pneumatic off-road-tire configuration, not an endorsement to ride off-road. Its selected price was €1,499.00 EUR on December 7, 2026, and the selected variant was available in the captured data. The listing advertises dual 60V 3,000W motors, a 60V 38.4Ah battery, folding, front-and-rear suspension and a steering damper; the power is not labelled rated or peak. The product markets rough-terrain use, but the warranty policy excludes damage caused by off-road use. That is a direct purchase and use conflict. Ask the seller to confirm intended surfaces and warranty treatment in writing before considering it. The advertised US-warehouse from-price is not this EU variant's price.",
+      "imageUrl": "https://www.haloknights.com/cdn/shop/files/06.png?v=1766721293&width=240",
+      "url": "https://www.haloknights.com/?ref=clsyyhxy"
+    },
+    {
+      "type": "pick",
+      "rank": 5,
+      "name": "HALO KNIGHT T108Pro — Blue / EU Warehouse",
+      "badge": "For private-course battery requirements",
+      "blurb": "Consider the T108Pro Blue / EU Warehouse configuration only for a permitted private paved course whose requirements match its listed battery and road-tire setup. The selected variant displayed €1,499.00 EUR on December 7, 2026 and was available in saved data. The seller lists dual 60V 3,000W motors, a 60V 38.4Ah battery, 11-inch pneumatic road tires, folding, hydraulic brakes and front-and-rear suspension. Motor watts are not labelled rated or peak. The seller's 40–80km range is a marketing claim, not our route result or a distance promise. The same-page FAQ says full speed is enabled by default; its 25km/h remote limiter does not establish approval. The battery is described as removable only when needed for replacement, not as a routine way to carry it indoors for charging.",
+      "imageUrl": "https://www.haloknights.com/cdn/shop/files/T108Pro_5.png?v=1766721305&width=240",
+      "url": "https://www.haloknights.com/?ref=clsyyhxy"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Compare the selected variants"
+    },
+    {
+      "type": "table",
+      "caption": "Exact selected variant, distinct job and displayed EUR price checked December 7, 2026. Availability is not reserved; confirm configuration and checkout total.",
+      "head": ["Model / exact variant", "Distinct job", "Published configuration", "Main unresolved check", "Displayed EUR price"],
+      "rows": [
+        ["H02 — Black / EU Warehouse", "Rack-equipped seated errands", "48V 16Ah; 750W peak; rack stated in feature copy", "Weight, dimensions, torque, rider fit and rated power conflict or are unverified", "€899.00 EUR"],
+        ["H03 — Red / EU Warehouse", "Seated bike with front-and-rear suspension layout", "48V 19.2Ah; 1,000W peak; 27.5 × 3.0-inch tires", "Rear suspension description conflicts; weight, torque and rated power need confirmation", "€1,199.00 EUR"],
+        ["T108 — EU Warehouse / Blue", "Folded storage for a permitted private paved trip", "52V 28.8Ah; dual 1,200W; 10-inch road tires", "Full-speed default, legality, weight and width; folding is not portability", "€899.00 EUR"],
+        ["T107Pro — Black / EU Warehouse", "11-inch off-road-tire configuration, conditional", "60V 38.4Ah; dual 3,000W; folding", "Off-road marketing conflicts with warranty exclusion; use and approval unresolved", "€1,499.00 EUR"],
+        ["T108Pro — Blue / EU Warehouse", "Battery-requirement fit for a permitted private paved course", "60V 38.4Ah; dual 3,000W; 11-inch road tires", "Full-speed default and road eligibility; no route distance is promised", "€1,499.00 EUR"]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Treat range as a claim, not a schedule"
+    },
+    {
+      "type": "paragraph",
+      "text": "The selected pages publish ranges, but they do not provide a consistent, independently checked comparison. H02 and H03 have broad specification ranges alongside narrower mode-specific feature claims. T108's listing says its result varies with rider weight, terrain, incline and environmental conditions; the Pro pages add riding mode to those variables. None of those statements tells us how long a trip will take, what battery reserve will remain on your route or what happens in a particular temperature. Do not convert distance into runtime or plan an arrival around a headline."
+    },
+    {
+      "type": "paragraph",
+      "text": "For T108Pro, the two seller pages say the T107Pro and T108Pro share top-speed and range specifications, while the T108Pro product page highlights 11-inch road tires and a 60V 38.4Ah pack. That may help identify a parts/configuration question, not establish a usable distance or suitable road. T107Pro's off-road tires do not resolve the warranty-policy conflict. If a route or course is important, ask for configuration-specific documentation and use a venue where that exact vehicle is allowed."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Plan charging and storage from the model manual"
+    },
+    {
+      "type": "paragraph",
+      "text": "Use the manual for the exact model rather than borrowing care instructions from a similar-looking vehicle. The H02, H03, T107Pro and T108Pro English manuals give a battery charging ambient range of 0–40°C and tell the reader not to charge outside it. They also say to use the supplied/original charger, connect and disconnect in the manual's sequence, and unplug from the wall when charging is complete. These are manufacturer instructions, not a guarantee that a damaged battery, charger or outlet is safe. Stop if parts or cables are damaged and ask the seller for the current model-specific manual."
+    },
+    {
+      "type": "paragraph",
+      "text": "The same manuals advise keeping the vehicle away from water, prolonged direct sun and high heat, and storing it in a ventilated, dry place. Their storage sections specify 10–25°C and recommend partial charge for extended storage; they give both a one-to-two-month recharge interval and, elsewhere, a monthly interval. We preserve that minor interval conflict rather than inventing one schedule. Follow the current manual for your exact model and ask the seller which interval takes precedence."
+    },
+    {
+      "type": "paragraph",
+      "text": "The scooter FAQs say the T108, T107Pro and T108Pro batteries may be removed only when necessary for replacement; they do not recommend routine removal for carry-out charging. The H02 and H03 describe removable batteries and their manuals include off-bike charging steps. Do not apply the bike procedure to a scooter, open a battery case or alter wiring. For each model, confirm an approved indoor charging location, battery handling and building rules before purchase."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Check the cost of changing your mind"
+    },
+    {
+      "type": "paragraph",
+      "text": "The product badges advertise a 7-day return guarantee, while the separate refund policy gives 30 days after receipt to request a return. The vehicle returns page requires non-quality returns to be unused, undamaged and unopened, estimates round-trip freight around €200 and adds an 8% order-value fee. The generic refund policy requires unused condition and original packaging and offers a return label if accepted, but does not say it is free. The EU withdrawal page also describes an inspection-dependent depreciation fee for opened goods. These surfaces do not establish one clear window, inspection allowance or final cost. Obtain written terms for your exact order before payment; these merchant clauses do not decide statutory consumer rights."
+    },
+    {
+      "type": "paragraph",
+      "text": "The shipping policy estimates 3–7 working days for vehicles from the nearest warehouse and 7–20 working days for China-sourced accessories. Next-working-day dispatch is conditional; the two-business-day badge is not an arrival promise. The exact EU warehouse country and complete destination list were not verified. The header says VAT Included, cart text says tax included and product copy says Tax-Free, while the detailed policy leaves freight to checkout. Those are seller statements, not an address-specific invoice, VAT rate or import-duty guarantee. Confirm the exact EU Warehouse variant, destination, freight, VAT/import treatment and delivered total before paying."
+    },
+    {
+      "type": "paragraph",
+      "text": "The one-year footer badge is not whole-vehicle coverage. The warranty lists scooter batteries, motors, controllers, meters and lights at six months, with body/folder/shock, brake, accelerator, switch and charger parts at twelve months. E-bike batteries, motors and controllers get twelve months; the listed basic assemblies get six. A generic scooter table also gives a speed limiter twelve months, but all three selected scooter FAQs exclude the complimentary remote limiter: confirm that exception. Covered parts within seven days include seller-paid shipping; later eligible claims can leave shipping to the buyer. The policy excludes damage attributed to off-road use, rain/water, improper charging/storage and modifications. Save the order-specific terms; this is not a safety, legality or statutory-rights ruling."
+    },
+    {
+      "type": "paragraph",
+      "text": "If the bike-versus-scooter distinction is still unclear, our [aosu buying guide](/guides/how-to-choose-aosu-security-cameras) is not vehicle advice, but it shows the same useful habit: separate a listed feature from an unresolved compatibility question. See the broader [guides index](/guides) and [tech coverage](/tech) for the publication's other buying decisions, not legal approval."
+    },
+    {
+      "type": "callout",
+      "variant": "note",
+      "title": "About our links",
+      "text": "Every buy button opens the same HALO KNIGHT storefront with the referral code clsyyhxy. Product-level deep-link attribution is unverified, so search the exact model and selected variant after landing. Official merchant source links below carry the same referral code and are commercial links too. We may earn a commission from purchases. Prices, availability, delivery and checkout totals can change; we make no discount, unchanged-price or no-extra-cost promise. Read our [affiliate disclosure](/affiliate-disclosure)."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Frequently asked questions"
+    },
+    {
+      "type": "faq",
+      "title": "HALO KNIGHT buying questions",
+      "items": [
+        {
+          "q": "Are these models approved for public roads across the EU?",
+          "a": "No EU-wide approval is established by the saved product pages. Vehicle class, rated power, construction speed, approval documents, insurance and local route rules can matter. The German and French examples in the official sources are country-specific, not a ruling for these selected models. Ask the competent transport authority and insurer about the exact variant before riding on a public road."
+        },
+        {
+          "q": "Does a 25 km/h limiter make a scooter road legal?",
+          "a": "Not by itself. T108, T107Pro and T108Pro product FAQs say full speed is enabled by default and describe a remote limiter. T107Pro's marketing copy says the factory default is 25 km/h, which conflicts with its FAQ. A limiter setting does not establish type approval, registration, required equipment or insurance for your country."
+        },
+        {
+          "q": "Which model fits seated errands or a full-suspension bike layout?",
+          "a": "H02 is the rack-equipped seated-errand option because its feature copy identifies a rear luggage rack. H03 is the seated-bike choice with a front-and-rear suspension layout, but seller copy conflicts on the rear suspension type. Confirm the installed components and fit; neither description is our riding assessment."
+        },
+        {
+          "q": "Can I rely on the advertised range for a commute?",
+          "a": "No. The figures are manufacturer claims, not route tests, and seller pages disagree on some bike mode-specific ranges. The pages list rider, terrain, incline, speed or riding mode as variables. They do not give a dependable travel time or remaining-charge figure for your route. Ask for test conditions matching your use and allow for uncertainty."
+        },
+        {
+          "q": "Can I remove a scooter battery to charge it indoors?",
+          "a": "The product FAQs for T108, T107Pro and T108Pro say the battery is removable only when needed for replacement. They do not recommend routine carry-out charging. H02 and H03 are different: their manuals describe removable batteries and off-bike charging. Check the exact model manual and do not transfer one vehicle's procedure to another."
+        },
+        {
+          "q": "What charging temperature and storage advice do the manuals give?",
+          "a": "The reviewed English manuals for H02, H03, T107Pro and T108Pro say to charge between 0°C and 40°C, use the original charger and unplug it from the wall when full. Their storage sections specify a dry ventilated place at 10–25°C and partial charge for long storage, but give both monthly and one-to-two-month recharge intervals. Follow the current model manual and ask which interval applies."
+        },
+        {
+          "q": "What happens if I return an unused vehicle?",
+          "a": "The vehicle returns page says an unopened, unused non-quality return has buyer-paid round-trip freight estimated around €200 plus an 8% order-value fee. A separate refund page describes a 30-day request and a return label if accepted without stating that it is free. The policies do not reconcile those terms. Request written, order-specific costs before purchase."
+        },
+        {
+          "q": "Does T107Pro's off-road description mean off-road damage is covered?",
+          "a": "No such coverage is established. Its product page promotes off-road tires and rough-terrain riding, while the warranty policy excludes damage caused by off-road use. Treat this as a direct conflict, not an implied approval. Ask the seller in writing what surfaces and uses are covered before deciding; this guide does not endorse riding it off-road."
+        }
+      ]
+    },
+    {
+      "type": "sources",
+      "title": "Official and public sources checked December 7, 2026",
+      "items": [
+        {"label": "HALO KNIGHT H02 — Black / EU Warehouse, selected price and product specifications (checked December 7, 2026)", "url": "https://www.haloknights.com/products/halo-knight-h02-electric-bike?ref=clsyyhxy"},
+        {"label": "HALO KNIGHT H03 — Red / EU Warehouse, selected price and product specifications (checked December 7, 2026)", "url": "https://www.haloknights.com/products/halo-knight-h03-electric-bike?ref=clsyyhxy"},
+        {"label": "HALO KNIGHT T108 — EU Warehouse / Blue, selected price, folding and product FAQ (checked December 7, 2026)", "url": "https://www.haloknights.com/products/halo-knight-t108-electric-scooter-52v-2400w-28-8ah?ref=clsyyhxy"},
+        {"label": "HALO KNIGHT T107Pro — Black / EU Warehouse, off-road tire marketing and speed FAQ (checked December 7, 2026)", "url": "https://www.haloknights.com/products/halo-knight-t107pro-electric-scooter?ref=clsyyhxy"},
+        {"label": "HALO KNIGHT T108Pro — Blue / EU Warehouse, selected price and road-tire specification (checked December 7, 2026)", "url": "https://www.haloknights.com/products/halo-knight-t108pro-electric-scooter?ref=clsyyhxy"},
+        {"label": "HALO KNIGHT shipping policy, vehicle delivery window and dispatch conditions (checked December 7, 2026)", "url": "https://www.haloknights.com/pages/shipping-policy?ref=clsyyhxy"},
+        {"label": "HALO KNIGHT vehicle returns policy, non-quality freight and order-value fee (checked December 7, 2026)", "url": "https://www.haloknights.com/pages/returns-policy?ref=clsyyhxy"},
+        {"label": "HALO KNIGHT refund policy, 30-day request and return-label process (checked December 7, 2026)", "url": "https://www.haloknights.com/policies/refund-policy?ref=clsyyhxy"},
+        {"label": "HALO KNIGHT warranty policy, component periods and exclusions (checked December 7, 2026)", "url": "https://www.haloknights.com/pages/warranty-policy?ref=clsyyhxy"},
+        {"label": "HALO KNIGHT official manuals index; model manuals checked December 7, 2026", "url": "https://www.haloknights.com/pages/user-manuals?ref=clsyyhxy"},
+        {"label": "HALO KNIGHT EU withdrawal form, opened-item depreciation and return costs (checked December 7, 2026)", "url": "https://www.haloknights.com/pages/eu-withdrawal-form?ref=clsyyhxy"},
+        {"label": "HALO KNIGHT terms, jurisdiction-specific lawful-use requirement (checked December 7, 2026)", "url": "https://www.haloknights.com/pages/terms-conditions?ref=clsyyhxy"},
+        {"label": "German Federal Ministry of Justice, eKFV § 1: defined vehicle-class criteria (checked December 7, 2026)", "url": "https://www.gesetze-im-internet.de/ekfv/__1.html"},
+        {"label": "German Federal Ministry of Justice, eKFV § 2: approval and insurance-plaque conditions for that class (checked December 7, 2026)", "url": "https://www.gesetze-im-internet.de/ekfv/__2.html"},
+        {"label": "French Ministry for Ecological Transition, motorised personal mobility device rules (checked December 7, 2026)", "url": "https://www.ecologie.gouv.fr/politiques-publiques/trottinettes-electriques-edpm-reglementation-vigueur"},
+        {"label": "French public service, electric scooter circulation and insurance rules (verified August 11, 2026; checked December 7, 2026)", "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F308"}
+      ]
+    }
+  ]
+}
