@@ -1,0 +1,496 @@
+{
+  "type": "review",
+  "slug": "vitilan-h5-dual-motor-electric-bike-review",
+  "title": "H5 Dual Motor Electric Bike review: fit before speed",
+  "deck": "VITILAN's H5 specifications and purchase policies checked December 8, 2026 make lawful use, storage and return costs the decisions to settle before buying its dual-motor package.",
+  "tldr": "The VITILAN H5 offers a published 52V 25Ah removable battery, two nominal 1000W motors and hydraulic brakes at $1,199.00 USD for Blue / Bike Only. Its 83.3 lb listed bike weight, 40 mph advertising and unresolved charging and warranty details make it a conditional purchase, not a default commuter recommendation. Confirm where you can use the supplied configuration and get the missing H5 documents before paying.",
+  "categoryId": "tech",
+  "status": "draft",
+  "publishedAt": null,
+  "lastReviewedAt": "2026-12-08T00:00:00.000Z",
+  "isDemo": false,
+  "authorSlug": "duyan",
+  "authorByline": "Duy An Tran",
+  "reviewerSlug": null,
+  "heroImage": "/images/articles/vitilan-h5-dual-motor-electric-bike-review/hero-vitilan-review.jpg",
+  "heroAlt": "Blue and black VITILAN H5 electric bike in a front three-quarter view, with fat tires, fenders, lights and rear rack",
+  "heroCredit": "Official VITILAN photo; cutout and background by Duyan Blog.",
+  "readingMinutes": 21,
+  "tags": [
+    "Electric bikes",
+    "Dual motors",
+    "Fat tires",
+    "VITILAN"
+  ],
+  "scores": [
+    {
+      "label": "Drive and control documentation",
+      "score": 5.5,
+      "weight": 3,
+      "note": "Two 1000W nominal motors and five assist levels are listed; 40 mph throttle/PAS claims sit beside Class 3 marketing, without configuration proof.",
+      "order": 0
+    },
+    {
+      "label": "Battery and charging clarity",
+      "score": 5,
+      "weight": 3,
+      "note": "The removable pack is listed as 52V 25Ah/1300Wh; range, charge time and charger current differ across records, with no H5 battery manual located.",
+      "order": 1
+    },
+    {
+      "label": "Fit and equipment",
+      "score": 6.5,
+      "weight": 2,
+      "note": "24 ×4.0 tires, Shimano 7-speed, hydraulic brakes and a rack are documented; the listed 83.3 lb bike needs a realistic storage and lifting plan.",
+      "order": 2
+    },
+    {
+      "label": "Value for the intended job",
+      "score": 5.5,
+      "weight": 2,
+      "note": "Blue / Bike Only lists at $1,199.00 USD with battery and charger; lawful-use, fit and document checks remain necessary before this price has value.",
+      "order": 3
+    },
+    {
+      "label": "Support and purchase terms",
+      "score": 3.5,
+      "weight": 2,
+      "note": "H5's 12-month badge lacks a matching model entry in the warranty chart; non-quality returns cost $350 USD and warranty installation labor is buyer-paid.",
+      "order": 4
+    }
+  ],
+  "blocks": [
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "How we reviewed this — and what we did not do",
+      "text": "This is documented research from official VITILAN product pages, variant JS/JSON, purchase policies and CPSC guidance checked December 8, 2026. We did zero hands-on, lab, wear or road testing. Scores are editorial judgment on published specifications, documents and policies, not measurements of speed, range, braking or durability. We did not locate an exact H5 manual. We may earn commissions through referral links, including merchant source links. Prices and stock can change. Read our [methodology](/methodology) and [affiliate disclosure](/affiliate-disclosure)."
+    },
+    {
+      "type": "paragraph",
+      "text": "Cover image: one Blue VITILAN H5 in a front three-quarter view, showing the complete bike with fat tires, fenders, lights and rear rack, without a basket or bag. The clean official gallery photograph was cut out onto a warm paper background. This is an edited official product photograph, not a testing photograph; OWNER-REPORTED AUTHORIZATION was confirmed December 8, 2026; no written license, named signer or independent legal clearance is claimed. An approved affiliate partnership is not an image license."
+    },
+    {
+      "type": "stats",
+      "items": [
+        {
+          "value": "52V 25Ah / 1300Wh",
+          "label": "Battery, per VITILAN spec"
+        },
+        {
+          "value": "2 ×1000W",
+          "label": "Nominal motor ratings, per VITILAN spec"
+        },
+        {
+          "value": "24 ×4.0 inches",
+          "label": "Tire size, per VITILAN spec"
+        },
+        {
+          "value": "83.3 lb",
+          "label": "Bike weight, per VITILAN spec"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "The short version"
+    },
+    {
+      "type": "paragraph",
+      "text": "The **H5 Dual Motor Electric Bike** has a substantial equipment list for someone seeking a complete dual-motor bike: a removable 52V 25Ah battery, Shimano seven-speed gearing, front suspension, hydraulic brakes, lights, fenders and a rear rack. Our reservation starts before the ride. A bike advertised at 40 mph needs a confirmed lawful place to use its supplied configuration, and an 83.3 lb bike needs somewhere practical to live. Those checks matter more than the peak-power headline."
+    },
+    {
+      "type": "paragraph",
+      "text": "This review covers **Blue / Bike Only**, product **8461200949426**, variant **45292732383410**. Its official SKU field is blank; we have not substituted a made-up code. Captured JS, product JSON, catalog and HTML agree on **$1,199.00 USD**, with the selected variant available in JS, catalog and embedded HTML. The **$1,599.00 USD compare-at field is a reference price**, not an established historical selling price, MSRP or guaranteed saving. The store button below opens VITILAN's shared storefront, not a preselected checkout."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Who should consider it, and who should wait"
+    },
+    {
+      "type": "paragraph",
+      "text": "Consider the H5 if you want its documented dual-motor package, have confirmed permission and applicable rules for your intended riding area, and can store it at ground level or otherwise manage its listed weight. The removable battery is useful on paper when the bike cannot sit beside a charging outlet. That does not settle safe charging, battery extraction clearance or whether the frame fits you; ask for the current H5 instructions and check those details first."
+    },
+    {
+      "type": "paragraph",
+      "text": "Wait if you need a straightforward road-legal commuter, a bike you can routinely carry upstairs, or proven mileage for a route with no charging fallback. The documents do not give us the configuration evidence or testing needed for those recommendations. Our [review index](/reviews) holds individual verdicts; the [Tech section](/tech) is the starting point for wider equipment coverage. Use either to compare buying questions, not to infer H5 ride performance."
+    },
+    {
+      "type": "prosCons",
+      "title": "The trade-offs, plainly",
+      "pros": [
+        "A 52V 25Ah removable battery is documented, with 1300Wh published capacity; charging away from the whole bike is part of the stated design.",
+        "The published package combines two nominal 1000W motors, Shimano seven-speed gearing, front suspension and front/rear hydraulic brakes.",
+        "Lights, fenders, rear rack, kickstand, charger and assembly tools are listed; Bike Only does not mean a bare frame or a conversion kit."
+      ],
+      "cons": [
+        "40 mph throttle and PAS 5 claims appear alongside Class 3 marketing; the checked documents do not establish a compliant configuration for your roads.",
+        "Published range varies from 50–65 to 50–60 miles, while API copy separates 40–60 miles pedal assist and up to 40 throttle miles without a test protocol.",
+        "Charging claims differ: 8–9 versus 8–10 hours, and 58.8V 2.8A versus 3.0A; no exact H5 battery manual was located in the checked sources.",
+        "Listed bike weight is 83.3 lb and total length 70.86 inches; folding copy lacks a located H5 procedure or folded dimensions.",
+        "The H5 product badge says 12 months, the homepage says 18, and the warranty chart omits H5; installation labor is the customer's cost.",
+        "Non-quality returns carry $350 USD round-trip freight and a possible 6% repacking fee; shipped-cancellation terms also differ between policy pages."
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Motor figures add up; the configuration still needs answers"
+    },
+    {
+      "type": "paragraph",
+      "text": "The main power figures are reconcilable. VITILAN's banner lists **2000W rated and 3000W peak**; its specification gives **1000W ×2 nominal and 1500W ×2 peak**. Adding the two per-motor figures produces the banner totals. That arithmetic is ours, not an independent power measurement. The checked material does not establish the rating method, whether the figures describe electrical input or mechanical output, or how long peak output is maintained."
+    },
+    {
+      "type": "paragraph",
+      "text": "There is a separate wording problem: the narrative calls the pair brushless **rear hub** motors, while the official photograph shows hub housings at the front and rear wheels. VITILAN also publishes **75 ×2 Nm** of torque without a checked test method. We would ask it to confirm motor placement, per-motor ratings and the supplied control configuration in writing. We have no acceleration, climbing, traction or thermal result to infer from these claims."
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Do not buy on the Class 3 label alone",
+      "text": "VITILAN advertises up to 40 mph in electric-only throttle mode. Its FAQ lists PAS 1/2/3/4/5 top speeds of 10/15/20/30/40 mph, yet the feature copy also says Class 3. That label is not proof that the delivered H5 meets an applicable road-use class. Confirm the exact configuration, speed and power restrictions, riding location, and any registration, licensing, insurance or equipment requirements with the relevant authority before buying. We provide no speed-limit bypass instructions."
+    },
+    {
+      "type": "paragraph",
+      "text": "For context, CPSC's federal bicycle requirements describe an electric bicycle with fully operable pedals, a motor of **less than 750W**, and motor-only speed **less than 20 mph** on a paved level surface with a 170 lb rider. That federal product-safety definition is not a state or local road-access rule, and it does not decide this H5's legal status. CPSC separately advises following local traffic laws. Use our [TST ebike buying checks](/guides/how-to-choose-tst-ebike) to organize fit, range and rules questions, not as certification for another brand's bike."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Battery capacity is clearer than range or charging"
+    },
+    {
+      "type": "paragraph",
+      "text": "The battery specification is **52V 25Ah, 1300Wh**, removable; 52 ×25 also gives 1300Wh as a nominal arithmetic check. Capacity is not a range test. The visible page estimates **50–65 miles**, then says **50–60 miles** elsewhere. Its API description instead claims **40–60 miles with pedal assist or up to 40 miles on electric power alone**. We did not locate a protocol giving rider load, speed, assist level, terrain, temperature or motor usage for those claims. Do not plan a must-complete journey around the highest number."
+    },
+    {
+      "type": "paragraph",
+      "text": "Charging needs clarification too. The banner says **8–9 hours**, other page and API copy says **8–10 hours**, and the visible charger line is **58.8V 2.8A** versus **58.8V 3.0A** in the API description. The controller is described as **52V 26ah &52V 28ah** on the visible page and **52V / 26A+28A** in API copy. That ambiguous controller wording is not a second battery-capacity specification. Ask which charger and controller ship with this exact variant; do not buy a substitute charger from a matching voltage alone."
+    },
+    {
+      "type": "paragraph",
+      "text": "We found no exact H5 assembly or battery-care manual in the checked public material. The footer links manuals for other models and a 986 display, which do not establish H5 instructions. CPSC advises using the manufacturer-provided or recommended charger, staying present during charging, never charging while asleep or away, and unplugging when done. Get the H5's charging, storage, inspection and transport instructions before deciding where the bike and battery will live. We have not invented charge temperatures, storage percentages or service intervals."
+    },
+    {
+      "type": "paragraph",
+      "text": "The product table says **IPX6**, but the checked sources do not establish its tested component scope or supply a report we could validate. We did not locate an H5 UL 2849 system report or UL 2271 battery report either. This is a documentation limit, not proof that the bike has no certification. Ask for a report or verifiable listing tied to the actual bike, battery and charger; do not read the IP claim as permission to immerse the battery or pressure-wash the bike. The warranty excludes specified liquid/moisture damage and LCD water damage."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Fit, handling equipment and storage come before speed"
+    },
+    {
+      "type": "paragraph",
+      "text": "VITILAN recommends rider heights of **5 ft 3 in to 6 ft 5 in**, but that span is not an individual fit guarantee. Its geometry lists a **44.09-inch wheelbase**, **70.86-inch total length**, **31.1–38.1-inch seat-to-floor range**, **43.3-inch handlebar height**, **25.6-inch top tube** and **29.53-inch frame-to-ground height**. Use the drawing with your inseam, reach and storage doorway, and ask the seller how each dimension is measured. We would not substitute the frame-to-ground label for a verified standover measurement."
+    },
+    {
+      "type": "paragraph",
+      "text": "The listed **330 lb total payload** is a limit to clarify for rider and carried load, not a separate 330 lb rack rating. **83.3 lb bike weight** and **98.7 lb gross weight** are differently labelled figures; their difference is not, by itself, a contradiction. Gross weight is not defined in the checked table. Check your lifting plan and any carrier's limits against the supplied bike, and ask for the rack's own load rating rather than borrowing the whole-bike number."
+    },
+    {
+      "type": "paragraph",
+      "text": "The H5's documented running gear is **CHAOYANG 24 ×4.0-inch fat tires**, **Shimano seven-speed gearing**, a thumb throttle, **0–5 assist levels** in the specification, and cadence-sensor wording in the API. LOGAN **180 mm front and rear hydraulic disc brakes** are named in that description. The visible page calls the front fork air suspension with a lock; the API uses a 26-inch hydraulic dual-suspension-fork description. That is not evidence of a rear shock. Confirm the supplied fork and setup instructions; we cannot score stopping distance, comfort or rough-surface grip from the parts list."
+    },
+    {
+      "type": "paragraph",
+      "text": "Storage deserves a physical check. The H5 page contains a folding sentence, but we did not locate a corresponding H5 folding procedure or folded dimensions. We would not choose a car boot, apartment cupboard or daily stair carry on that sentence. The box list includes a front wheel, pedals and headlight among other parts, so arrange model-specific assembly instructions and a competent safety check rather than treating the pictured complete bike as ready to ride straight from its carton."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "The selected H5 and the details to confirm"
+    },
+    {
+      "type": "table",
+      "caption": "Blue / Bike Only H5; official records checked December 8, 2026. Specifications are VITILAN's claims, not our measurements.",
+      "head": [
+        "Item",
+        "Published record",
+        "What it means before checkout"
+      ],
+      "rows": [
+        [
+          "Exact identity",
+          "H5 Dual Motor Electric Bike; Blue / Bike Only; product 8461200949426; variant 45292732383410; official SKU blank",
+          "Use the variant ID, not an invented SKU. The accessory bag and basket variants are different purchases."
+        ],
+        [
+          "Price and stock",
+          "$1,199.00 USD selling price; $1,599.00 USD compare-at reference; selected variant available true",
+          "JS uses 119900/159900 cents; JSON/catalog use decimal strings. Reference is not established MSRP or historical saving; stock can change."
+        ],
+        [
+          "Motor ratings",
+          "2 ×1000W nominal; 2 ×1500W peak; banner 2000W rated / 3000W peak; 75 ×2 Nm claimed",
+          "Totals reconcile by addition. Rating basis, torque method and peak duration remain unverified; narrative rear-hub wording needs clarification."
+        ],
+        [
+          "Speed and controls",
+          "Up to 40 mph throttle; PAS 1–5: 10/15/20/30/40 mph; thumb throttle; spec says assist 0–5",
+          "Class 3 wording is marketing, not legal-configuration evidence. API describes cadence sensing; no ride/control-response test here."
+        ],
+        [
+          "Battery",
+          "Removable 52V 25Ah lithium-ion pack; 1300Wh published",
+          "52 ×25 =1300Wh is nominal arithmetic, not usable-energy or range testing. Confirm extraction clearance and current battery instructions."
+        ],
+        [
+          "Range claims",
+          "Page: 50–65 miles estimate and 50–60 miles; API: 40–60 miles pedal assist, up to 40 miles electric-only",
+          "Mode labels differ; no supporting test protocol was located. Do not use 65 miles as a trip guarantee."
+        ],
+        [
+          "Charging",
+          "8–9 hours in banner; 8–10 in other copy; charger 58.8V 2.8A on page versus 58.8V 3.0A in API",
+          "Ask which charger is supplied and obtain H5 charging/storage instructions. Use only the manufacturer-provided or recommended charger."
+        ],
+        [
+          "Controller wording",
+          "Page: 2-in-1, 52V 26ah &52V 28ah; API: 52V / 26A+28A",
+          "Units and basis need clarification. These lines do not replace the published 25Ah battery capacity."
+        ],
+        [
+          "Tires and drivetrain",
+          "CHAOYANG 24 ×4.0-inch fat tires; Shimano 7-speed; 1–7 thumb shifter; crankset 24/34/42T",
+          "Puncture-resistant is the seller's tire claim, not puncture-proofing. Confirm replacement tire, tube and drivetrain parts with the supplier."
+        ],
+        [
+          "Brakes",
+          "Front/rear hydraulic brakes; API names LOGAN 180 mm front and rear hydraulic discs",
+          "No stopping-distance, fade or wet-braking result here. Obtain adjustment and maintenance guidance for the supplied brakes."
+        ],
+        [
+          "Front suspension",
+          "Page: air suspension front fork with lock; API: lockable/adjustable front fork and 26-inch hydraulic dual-suspension-fork wording",
+          "Confirm fork model and setup. The API phrase does not establish rear suspension or replace the 24-inch tire specification."
+        ],
+        [
+          "Frame and geometry",
+          "Aluminum; wheelbase 44.09 in; total length 70.86 in; top tube 25.6 in; frame-to-ground 29.53 in",
+          "Check reach and storage space. Frame-to-ground is the merchant's label, not a verified standover measurement."
+        ],
+        [
+          "Rider fit",
+          "Recommended height 5 ft 3 in–6 ft 5 in; seat-to-floor 31.1–38.1 in; handlebar height 43.3 in",
+          "Compare the geometry with your inseam and reach. The height span is not a fit promise."
+        ],
+        [
+          "Mass and load",
+          "Bike weight 83.3 lb; gross weight 98.7 lb; total payload 330 lb",
+          "Different mass scopes, not a proven conflict. Gross scope and rack capacity need confirmation; do not infer a 330 lb rack limit."
+        ],
+        [
+          "Lights and display",
+          "Front/rear lights; rear light 52V LED; display 52V LCD; electric horn",
+          "The page describes speed, assist and battery indications. Visibility and display legibility were not tested."
+        ],
+        [
+          "Included equipment",
+          "Battery, charger, kickstand, fenders, rear rack, tools and user manual listed; box FAQ also lists front wheel, pedals, headlight, keys and saddle",
+          "Bike Only excludes the separately selected bag/basket bundle. Ask for the current H5 manual before assembly."
+        ],
+        [
+          "Folding and transport",
+          "H5 page includes folding copy; only unfolded geometry was located",
+          "No H5 folding procedure or folded dimensions located. Do not assume a folding mechanism, car fit or easy stair carry."
+        ],
+        [
+          "Water and certification",
+          "Product table: IPX6; no scoped IP report or H5 UL 2849/UL 2271 report located in checked sources",
+          "Manufacturer claim and document-search limit only. No waterproof or independently verified certification claim; request model-matched evidence."
+        ],
+        [
+          "Warranty term",
+          "H5 page: 12-month badge; homepage: 18-month badge; warranty chart names other models, not H5",
+          "Get the H5 bike/battery term in writing. Do not transfer another model's 18-month coverage."
+        ],
+        [
+          "Warranty costs and limits",
+          "Original-owner coverage; continental-U.S. parts-delivery scope; customer pays installation labor",
+          "Wear items, specified water/misuse/modification damage and battery aging/cold-related capacity decline are excluded. Parts coverage is not free servicing."
+        ],
+        [
+          "Ordinary returns",
+          "Start within 30 days of delivery, subject to approval; non-quality round-trip freight $350 USD; 6% repacking fee without original packaging",
+          "Keep packaging and obtain authorization. Personal returns have no prepaid label; the 30-day badge is not a free trial."
+        ],
+        [
+          "Return-policy ambiguity",
+          "Unrideable quality issues: no return freight; another clause deducts shipping if replacement parts are declined; later return/exchange refusal wording",
+          "Transport scratches/defective parts are not accepted return reasons in the policy. Ask which remedy and charges apply; the page is not internally clear."
+        ],
+        [
+          "Damage and delivery",
+          "Continental 48-state free-bike-shipping scope; no PO boxes/APO; 1–2 working days processing, estimated 5–7 working days transit; signature required",
+          "Alaska, Hawaii and Puerto Rico excluded. Report freight damage within the published 48-hour window; estimates are not arrival guarantees."
+        ],
+        [
+          "Cancellation",
+          "Return page: unshipped 5% fee except PayPal, shipped orders cannot be canceled; shipping page: 5% plus $250 USD for shipped cancellation",
+          "Shipping page also lists $250 USD rejection/address-related charges. Obtain written confirmation before canceling or refusing delivery."
+        ],
+        [
+          "Canada-specific terms",
+          "Shipping page lists $100 USD extra freight and about 1–3 business days processing; return page refuses Canadian refunds after receipt",
+          "Do not apply the continental-U.S. free-shipping/return expectation to Canada. Later return/exchange refusal wording has unclear scope; clarify before paying."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "The purchase policies can change the buying decision"
+    },
+    {
+      "type": "paragraph",
+      "text": "The H5 product page displays **12-Month Warranty**. The homepage displays **18-Month Warranty**, while the warranty page assigns 18 months to T7, U7, L5 and I7pro and 12 months to V3 and U3 without naming H5. We would get the H5 bike and battery term in writing, not borrow the longer badge. Published coverage is original-owner and nontransferable; parts delivery is scoped to the continental United States, and the customer pays installation labor. Wear items and specified misuse, modification, water damage and battery-capacity decline are excluded."
+    },
+    {
+      "type": "paragraph",
+      "text": "The return page says to start within **30 days of delivery** and obtain approval before sending anything. Non-quality returns carry **$350 USD round-trip shipping**, and returning without the original packaging attracts a **6% repacking fee**. Personal-reason returns have no prepaid label. Keep the carton, original parts, delivery record and photographs; a 30-day badge is not a cost-free opportunity to discover that the bike will not fit your hallway."
+    },
+    {
+      "type": "paragraph",
+      "text": "Read the exceptions before relying on that window. The page says quality problems that stop normal riding do not incur return freight, but another clause deducts shipping if you choose a return instead of replacement parts. It says transport scratches and defective parts are not return reasons, and excludes used-bike orders. Later Canadian refund restrictions lead into a broad return/exchange refusal whose scope is unclear. These are the merchant's published terms, not our judgment of their enforceability or your mandatory consumer rights; ask support for the applicable remedy in writing."
+    },
+    {
+      "type": "paragraph",
+      "text": "For delivery, free-bike-shipping wording is limited to the **continental 48 states**, with Alaska, Hawaii, Puerto Rico, PO boxes and APO addresses excluded. The policy allows **1–2 working days** processing and estimates **5–7 working days** in transit; signature is required. It demands freight-damage inspection and reporting within **48 hours** of receipt. Canada has a separate **$100 USD** freight charge and refund restrictions. Confirm the destination and final order total; we did not place an order or establish tax treatment for your address."
+    },
+    {
+      "type": "paragraph",
+      "text": "Cancellation language is inconsistent. The return page states a **5% fee** for unshipped orders with a PayPal exception and says shipped orders cannot be canceled. The shipping page instead lists **5% plus $250 USD** for shipped cancellation, with related rejection/address charges. Do not use refusal of delivery as an assumed free cancellation method. Get written confirmation of the available action and charges before the parcel moves."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "How the score is built"
+    },
+    {
+      "type": "paragraph",
+      "text": "These are editorial judgments on the documented purchase, using [our weighted scoring method](/methodology). Drive and control documentation is 5.5 ×3; battery and charging clarity 5.0 ×3; fit and equipment 6.5 ×2; value for the intended job 5.5 ×2; support and purchase terms 3.5 ×2. The numerator is **62.5**, divided by total weight **12**: **62.5/12 = 5.208333333333333**, displayed as **5.2/10**. Drive and charging receive the largest weights because an attractive equipment list cannot settle lawful operation or battery handling. No score is a road, braking, range or durability test result."
+    },
+    {
+      "type": "pick",
+      "rank": 1,
+      "name": "VITILAN H5 Dual Motor Electric Bike — Blue / Bike Only",
+      "badge": "The reviewed configuration",
+      "url": "https://www.vitilanebike.com/?ref=wqpqcmjj",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0624/2500/6258/files/a_4ff778ab-ad38-4883-a5cd-1f8e8c7ebf48.jpg?v=1772435453&width=600",
+      "blurb": "Blue / Bike Only, variant 45292732383410, listed at $1,199.00 USD and available on December 8, 2026; the official SKU is blank. VITILAN documents a removable 52V 25Ah battery, two nominal 1000W motors, Shimano seven-speed gearing and hydraulic brakes. Consider it only after confirming lawful use, fit, lifting/storage and the supplied charger; range, warranty and cancellation terms need clarification. This button opens the shared VITILAN storefront; select H5 Dual Motor Electric Bike and Blue / Bike Only there. Check current stock, destination, total charges and written return terms before payment."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Should you buy the H5?"
+    },
+    {
+      "type": "paragraph",
+      "text": "The equipment makes the H5 worth investigating if a complete dual-motor bike is your specific goal. At **$1,199.00 USD**, the reviewed package includes its battery, charger and practical rack/fender equipment. We would proceed only with a confirmed riding location, a workable fit and storage plan, and written answers on the exact charger, H5 instructions and warranty. None of those decisions should depend on the compare-at price."
+    },
+    {
+      "type": "paragraph",
+      "text": "We would pass for now if the seller cannot supply those answers, or if your main need is an uncomplicated daily commuter. Our [HALO KNIGHT buying guide](/guides/halo-knight-buying-guide) uses the same separation between vehicle type, fit and operating rules; it is a checklist comparison, not proof of H5 compliance. Buy the configuration you can use and support, not the speed number you cannot verify."
+    },
+    {
+      "type": "faq",
+      "title": "Questions to settle before checkout",
+      "items": [
+        {
+          "q": "Is the H5 a legal Class 3 commuter where I live?",
+          "a": "We have not established that. VITILAN uses Class 3 wording beside 40 mph throttle and PAS 5 claims, which is a material reason to ask about the delivered configuration. CPSC's less-than-750W/less-than-20-mph motor-only federal bicycle definition is not a state/local road-access ruling. Check your authority's rules for the actual power, speed, throttle and location, including any licensing, insurance or equipment requirements. We provide no bypass instructions."
+        },
+        {
+          "q": "Can I rely on 65 miles of range from the 1300Wh pack?",
+          "a": "No. The page estimates 50–65 miles and elsewhere 50–60; API copy says 40–60 miles with pedal assist or up to 40 on electric power alone. The published 52V ×25Ah equals 1300Wh nominally, but that does not establish usable energy or distance. We did not locate range-test conditions or perform a range test. Plan a fallback rather than a must-finish ride at the highest advertised distance."
+        },
+        {
+          "q": "Which charger is supplied, and is the battery independently certified?",
+          "a": "Ask VITILAN to identify the exact supplied charger: the page lists 58.8V 2.8A, API copy 58.8V 3.0A, and charge-time claims span 8–9 and 8–10 hours. We did not locate an H5 battery manual or a verifiable H5 UL 2849/UL 2271 report in the checked material. That is not proof of no certification. Request model-matched evidence and charging/storage instructions. CPSC says to use the manufacturer-provided or recommended charger, stay present and never charge while asleep or away."
+        },
+        {
+          "q": "Will it fit me, my stairs and my car?",
+          "a": "The listed rider range is 5 ft 3 in–6 ft 5 in, with seat-to-floor 31.1–38.1 inches, total length 70.86 inches and bike weight 83.3 lb. Compare the full geometry with your inseam, reach and storage route. The 98.7 lb gross figure has a different, undefined scope, and the 330 lb total payload is not a rack rating. Folding copy lacks a located H5 procedure or folded dimensions, so do not assume it folds or fits your car."
+        },
+        {
+          "q": "Is Bike Only complete, and what assembly or brake performance is established?",
+          "a": "It is a complete-bike offer, not a conversion kit: battery, charger, rack, fenders, kickstand and tools are listed. The box FAQ also lists a front wheel, pedals, headlight, keys and saddle; get H5-specific assembly instructions and a competent safety check. LOGAN 180 mm front/rear hydraulic discs and front suspension are published features, not our stopping or comfort results. The air-versus-hydraulic fork wording needs confirmation. Bike Only does not select the bag or basket bundle."
+        },
+        {
+          "q": "Does H5 have 12 or 18 months of warranty, including repair labor?",
+          "a": "The H5 product badge says 12 months, the homepage says 18, and the warranty page names other models without an H5 term. Get its bike and battery coverage in writing. The policy is original-owner/nontransferable, restricts parts-delivery scope and makes installation labor the customer's responsibility. Wear items, specified water/misuse/modification damage and capacity decline from use, aging or cold have exclusions. Do not assume free servicing or transfer another model's term."
+        },
+        {
+          "q": "Can I return it after a trial ride or if it arrives damaged?",
+          "a": "Do not assume a free trial. The return page requires approval and initiation within 30 days of delivery, with $350 USD non-quality round-trip freight and a possible 6% repacking fee without original packaging. It distinguishes unrideable quality issues from scratches/defective parts, has a clause deducting shipping when parts are declined, and excludes used-bike orders. The shipping page demands damage reports within 48 hours. Photograph delivery condition, keep the carton and ask for your remedy in writing; these published terms do not decide mandatory consumer rights."
+        },
+        {
+          "q": "What does the store button open, and what charges or cancellation terms need checking?",
+          "a": "It opens VITILAN's shared storefront, not a reserved H5 checkout. Select H5 Dual Motor Electric Bike, Blue / Bike Only, variant 45292732383410; its official SKU is blank and captured price was $1,199.00 USD with availability true on December 8, 2026. Continental-U.S. delivery has exclusions and estimates, while Canada has separate freight/refund terms. Unshipped cancellation has a published 5% fee with a PayPal exception; shipped cancellation is refused on one page but priced at 5% plus $250 USD on another. Confirm the destination, final total, stock and applicable policy before paying."
+        }
+      ]
+    },
+    {
+      "type": "sources",
+      "title": "Sources checked December 8, 2026",
+      "items": [
+        {
+          "label": "Duyan Blog methodology and weighted scoring; checked December 8, 2026",
+          "url": "/methodology"
+        },
+        {
+          "label": "VITILAN H5 product page, geometry, specification and PAS FAQ; checked December 8, 2026",
+          "url": "https://www.vitilanebike.com/products/vitilan-h5-dual-motor-fat-tire-electric-bike?ref=wqpqcmjj"
+        },
+        {
+          "label": "VITILAN H5 JS variant price, blank SKU, availability and description; checked December 8, 2026",
+          "url": "https://www.vitilanebike.com/products/vitilan-h5-dual-motor-fat-tire-electric-bike.js?ref=wqpqcmjj"
+        },
+        {
+          "label": "VITILAN H5 product JSON price and currency fields; checked December 8, 2026",
+          "url": "https://www.vitilanebike.com/products/vitilan-h5-dual-motor-fat-tire-electric-bike.json?ref=wqpqcmjj"
+        },
+        {
+          "label": "VITILAN captured catalog page 1, exact variant and broader selection; checked December 8, 2026",
+          "url": "https://www.vitilanebike.com/products.json?limit=250&page=1&ref=wqpqcmjj"
+        },
+        {
+          "label": "VITILAN homepage warranty badge; checked December 8, 2026",
+          "url": "https://www.vitilanebike.com/?ref=wqpqcmjj"
+        },
+        {
+          "label": "VITILAN H5 replacement battery specifications, not a battery-care manual; checked December 8, 2026",
+          "url": "https://www.vitilanebike.com/products/h5-ebike-battery?ref=wqpqcmjj"
+        },
+        {
+          "label": "VITILAN warranty model list, exclusions, parts-delivery scope and labor; checked December 8, 2026",
+          "url": "https://www.vitilanebike.com/pages/warranty?ref=wqpqcmjj"
+        },
+        {
+          "label": "VITILAN returns, authorization, freight, packaging and cancellation clauses; checked December 8, 2026",
+          "url": "https://www.vitilanebike.com/pages/return-refund-policy?ref=wqpqcmjj"
+        },
+        {
+          "label": "VITILAN shipping scope, estimates, damage deadline and cancellation fees; checked December 8, 2026",
+          "url": "https://www.vitilanebike.com/pages/shipping-policy?ref=wqpqcmjj"
+        },
+        {
+          "label": "VITILAN terms of service, including reproduction restrictions; checked December 8, 2026",
+          "url": "https://www.vitilanebike.com/pages/terms-of-service?ref=wqpqcmjj"
+        },
+        {
+          "label": "CPSC bicycle requirements and federal product-safety definition; checked December 8, 2026",
+          "url": "https://www.cpsc.gov/FAQ/Bicycles"
+        },
+        {
+          "label": "CPSC micromobility guidance on local laws, inspection and safe charging; checked December 8, 2026",
+          "url": "https://www.cpsc.gov/Safety-Education/Safety-Education-Centers/Micromobility-Information-Center"
+        }
+      ]
+    }
+  ]
+}
