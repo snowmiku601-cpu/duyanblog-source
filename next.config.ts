@@ -90,6 +90,33 @@ const nextConfig: NextConfig = {
         port: "",
         pathname: "/cdn/shop/files/**",
       },
+      {
+        // Merino Tech 250 Dark Charcoal thumbnail only.
+        // Owner-reported authorization confirmed 2026-12-08 (no written license claimed).
+        protocol: "https",
+        hostname: "merino.tech",
+        port: "",
+        pathname: "/cdn/shop/files/M_Set-250_DarkCharcoal-1.webp",
+        search: "?v=1795426237&width=600",
+      },
+      {
+        // VITILAN H5 clean gallery16 thumbnail only.
+        // Owner-reported authorization confirmed 2026-12-08 (no written license claimed).
+        protocol: "https",
+        hostname: "cdn.shopify.com",
+        port: "",
+        pathname: "/s/files/1/0624/2500/6258/files/a_4ff778ab-ad38-4883-a5cd-1f8e8c7ebf48.jpg",
+        search: "?v=1772435453&width=600",
+      },
+      {
+        // Yose Power A3pro kit thumbnail only.
+        // Owner-reported authorization confirmed 2026-12-08 (no written license claimed).
+        protocol: "https",
+        hostname: "yosepower.com",
+        port: "",
+        pathname: "/cdn/shop/files/E-BikeConversionKit36V250W28RearCassetteMotorKitwith36V7AhBottleBatterySamungCellandIntegratedTorquePASSensorModelA3pro-1.jpg",
+        search: "?v=1747471387&width=600",
+      },
     ],
   },
   async headers() {
