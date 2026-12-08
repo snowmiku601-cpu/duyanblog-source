@@ -82,6 +82,14 @@ const nextConfig: NextConfig = {
         port: "",
         pathname: "/cdn/shop/files/**",
       },
+      {
+        // Official Aurzen photography; verified resources and owner-reported
+        // authorization (2026-12-08) are recorded in the local review ledger.
+        protocol: "https",
+        hostname: "aurzen.com",
+        port: "",
+        pathname: "/cdn/shop/files/**",
+      },
     ],
   },
   async headers() {
