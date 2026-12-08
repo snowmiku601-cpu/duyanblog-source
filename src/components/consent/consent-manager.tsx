@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useState, useSyncExternalStore } from "react";
+import { useCallback, useEffect, useState, useSyncExternalStore } from "react";
 import { Button } from "@/components/ui/button";
 import { Dialog, DialogContent, DialogDescription, DialogFooter, DialogHeader, DialogTitle } from "@/components/ui/dialog";
 import { Label } from "@/components/ui/label";
@@ -26,15 +26,16 @@ export function ConsentManager() {
   const [draft, setDraft] = useState({ analytics: false, advertising: false });
   const [settingsOpen, setSettingsOpen] = useState(false);
 
-  useEffect(() => {
-    const open = () => {
-      const current = getConsentSnapshot();
-      setDraft({ analytics: current?.analytics ?? false, advertising: current?.advertising ?? false });
-      setSettingsOpen(true);
-    };
-    window.addEventListener(CONSENT_OPEN_EVENT, open);
-    return () => window.removeEventListener(CONSENT_OPEN_EVENT, open);
+  const openSettings = useCallback(() => {
+    const current = getConsentSnapshot();
+    setDraft({ analytics: current?.analytics ?? false, advertising: current?.advertising ?? false });
+    setSettingsOpen(true);
   }, []);
+
+  useEffect(() => {
+    window.addEventListener(CONSENT_OPEN_EVENT, openSettings);
+    return () => window.removeEventListener(CONSENT_OPEN_EVENT, openSettings);
+  }, [openSettings]);
 
   const decideAll = (value: boolean) => {
     saveConsent({ analytics: value, advertising: value });
@@ -48,7 +49,7 @@ export function ConsentManager() {
 
   if (!mounted) return null;
 
-  const showBanner = consent === null;
+  const showBanner = consent === null && !settingsOpen;
 
   return (
     <>
@@ -56,7 +57,7 @@ export function ConsentManager() {
         <div
           role="region"
           aria-label="Cookie consent"
-          className="fixed inset-x-3 bottom-3 z-[90] sm:inset-x-auto sm:right-4 sm:bottom-4 sm:max-w-md border border-border bg-card text-card-foreground shadow-lg rounded-md p-4"
+          className="fixed inset-x-3 bottom-3 z-[45] sm:inset-x-auto sm:right-4 sm:bottom-4 sm:max-w-md border border-border bg-card text-card-foreground shadow-lg rounded-md p-4"
         >
           <p className="font-display text-base font-semibold">A quick word on cookies</p>
           <p className="mt-1.5 text-sm leading-relaxed text-muted-foreground">
@@ -69,47 +70,49 @@ export function ConsentManager() {
           <div className="mt-3 flex flex-wrap gap-2">
             <Button size="sm" onClick={() => decideAll(true)}>Accept all</Button>
             <Button size="sm" variant="outline" onClick={() => decideAll(false)}>Only necessary</Button>
-            <Button size="sm" variant="ghost" onClick={() => setSettingsOpen(true)}>Manage</Button>
+            <Button size="sm" variant="ghost" onClick={openSettings}>Manage</Button>
           </div>
         </div>
       )}
 
       <Dialog open={settingsOpen} onOpenChange={setSettingsOpen}>
-        <DialogContent className="sm:max-w-md">
-          <DialogHeader>
+        <DialogContent className="sm:max-w-md bg-card text-card-foreground">
+          <DialogHeader className="text-left">
             <DialogTitle className="font-display">Cookie settings</DialogTitle>
             <DialogDescription>
               Necessary cookies keep the site working and are always on. Everything else is your call.
             </DialogDescription>
           </DialogHeader>
-          <div className="space-y-4 py-2">
-            <div className="flex items-center justify-between gap-4">
-              <Label htmlFor="consent-necessary" className="flex flex-col gap-0.5">
+          <div className="divide-y divide-border/70 py-1">
+            <div className="flex items-start justify-between gap-4 py-3 first:pt-1 last:pb-1">
+              <Label htmlFor="consent-necessary" className="flex flex-1 flex-col items-start gap-1 text-left cursor-default">
                 Necessary
-                <span className="text-xs font-normal text-muted-foreground">Required for the site to function.</span>
+                <span className="text-xs font-normal leading-snug text-muted-foreground">Required for the site to function.</span>
               </Label>
-              <Switch id="consent-necessary" checked disabled aria-readonly />
+              <Switch id="consent-necessary" checked disabled aria-readonly className="mt-0.5" />
             </div>
-            <div className="flex items-center justify-between gap-4">
-              <Label htmlFor="consent-analytics" className="flex flex-col gap-0.5">
+            <div className="flex items-start justify-between gap-4 py-3 first:pt-1 last:pb-1">
+              <Label htmlFor="consent-analytics" className="flex flex-1 flex-col items-start gap-1 text-left cursor-pointer">
                 Analytics
-                <span className="text-xs font-normal text-muted-foreground">Allows Google Analytics measurement on public pages. Off by default.</span>
+                <span className="text-xs font-normal leading-snug text-muted-foreground">Allows Google Analytics measurement on public pages. Off by default.</span>
               </Label>
               <Switch
                 id="consent-analytics"
                 checked={draft.analytics}
                 onCheckedChange={(v) => setDraft((d) => ({ ...d, analytics: v }))}
+                className="mt-0.5"
               />
             </div>
-            <div className="flex items-center justify-between gap-4">
-              <Label htmlFor="consent-advertising" className="flex flex-col gap-0.5">
+            <div className="flex items-start justify-between gap-4 py-3 first:pt-1 last:pb-1">
+              <Label htmlFor="consent-advertising" className="flex flex-1 flex-col items-start gap-1 text-left cursor-pointer">
                 Advertising
-                <span className="text-xs font-normal text-muted-foreground">Allows advertising measurement providers to load and use permitted storage. Off by default.</span>
+                <span className="text-xs font-normal leading-snug text-muted-foreground">Allows advertising measurement providers to load and use permitted storage. Off by default.</span>
               </Label>
               <Switch
                 id="consent-advertising"
                 checked={draft.advertising}
                 onCheckedChange={(v) => setDraft((d) => ({ ...d, advertising: v }))}
+                className="mt-0.5"
               />
             </div>
           </div>
