@@ -1,0 +1,278 @@
+{
+  "type": "review",
+  "slug": "aurzen-eazze-d1-max-review",
+  "title": "Aurzen EAZZE D1 MAX review: apps before pixels",
+  "deck": "Official specs and policies checked December 8, 2026 put the EAZZE D1 MAX's built-in streaming ahead of its unresolved installation details.",
+  "tldr": "The Aurzen EAZZE D1 MAX is worth considering at $349.99 USD if built-in Google TV and licensed streaming apps matter more than native 4K. Its published 1080p specification fits that brief, but conflicting throw and mounting guidance deserve answers before you buy a screen or ceiling mount.",
+  "categoryId": "tech",
+  "status": "draft",
+  "publishedAt": null,
+  "lastReviewedAt": "2026-12-08T00:00:00.000Z",
+  "isDemo": false,
+  "authorSlug": "duyan",
+  "authorByline": "Duy An Tran",
+  "reviewerSlug": null,
+  "heroImage": "/images/articles/aurzen-eazze-d1-max-review/hero-aurzen-review.jpg",
+  "heroAlt": "Brown Aurzen EAZZE D1 MAX projector viewed from the front and right on a warm paper background",
+  "heroCredit": "Official Aurzen product photo; cutout and background by Duyan Blog.",
+  "readingMinutes": 16,
+  "tags": ["Projectors", "Home theater", "Google TV", "Aurzen"],
+  "scores": [
+    {
+      "label": "Picture specification",
+      "score": 7,
+      "weight": 3,
+      "note": "Aurzen lists 1000 ANSI lumens and native 1080p; 4K is input support, and its throw-distance documents conflict. Brightness is not independently measured here.",
+      "order": 0
+    },
+    {
+      "label": "Streaming & audio features",
+      "score": 8,
+      "weight": 3,
+      "note": "Google TV 14.0, licensed streaming apps and two 10W Dolby Audio speakers are documented; casting has copyright limits and Gemini for TV is U.S.-only.",
+      "order": 1
+    },
+    {
+      "label": "Setup & connectivity",
+      "score": 6.5,
+      "weight": 2,
+      "note": "Auto focus, auto keystone and dual-band Wi-Fi are listed, but there is one HDMI input, no 1/4-inch bottom thread and conflicting M4/M5 mount instructions.",
+      "order": 2
+    },
+    {
+      "label": "Value at the listed price",
+      "score": 7.5,
+      "weight": 2,
+      "note": "The Brown / United States variant lists at $349.99 USD with Google TV and 20W speaker hardware; native 1080p and unverified checkout costs limit the case.",
+      "order": 3
+    },
+    {
+      "label": "Support & purchase policies",
+      "score": 6,
+      "weight": 1,
+      "note": "D1 MAX has 12 months of standard warranty and an extra year with registration; non-defect return shipping is buyer-paid and warranty coverage is country-restricted.",
+      "order": 4
+    }
+  ],
+  "blocks": [
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "How we reviewed this — and what we did not do",
+      "text": "This is documented research from official Aurzen product pages, variant JSON, the English manual and purchase policies checked December 8, 2026. Duyan did not measure ANSI lumens, contrast ratio, input lag, speaker loudness or fan noise. Scores are editorial judgment on published specs, documentation, features and policies, not lab measurements of brightness, contrast, audio or noise. We may earn a commission through the referral links, including merchant source links. Prices and stock can change. Read our [methodology](/methodology) and [affiliate disclosure](/affiliate-disclosure)."
+    },
+    {
+      "type": "paragraph",
+      "text": "Cover image: one Brown Aurzen EAZZE D1 MAX projector, viewed from the front and right, cut out from an official product photo onto a warm paper background with a new shadow under owner-reported authorization. No remote, screen or mounting hardware is pictured. This is an edited product image, not a photograph from our testing. OWNER-REPORTED AUTHORIZATION was confirmed December 8, 2026; no written license, named signer or independent legal clearance is claimed."
+    },
+    {
+      "type": "stats",
+      "items": [
+        { "value": "1920 × 1080", "label": "Native resolution, per Aurzen spec" },
+        { "value": "1000 ANSI lumens", "label": "High-mode brightness, per Aurzen spec" },
+        { "value": "2 × 10W", "label": "Speaker power, per Aurzen spec" }
+      ]
+    },
+    { "type": "heading", "level": 2, "text": "The short version" },
+    {
+      "type": "paragraph",
+      "text": "The **EAZZE D1 MAX** makes its clearest case as a streaming-first home projector. Aurzen lists Google TV 14.0, Netflix and other licensed apps, auto focus, and two 10W speakers. That is a useful package for someone who would otherwise add a streaming stick and separate speakers. It is not evidence of picture quality: the display is native 1080p, even when a listing says it supports 4K."
+    },
+    {
+      "type": "paragraph",
+      "text": "Our verdict covers the **Brown / United States** variant, SKU **AU-PJ-AD003U-USBW0**. On December 8, 2026, its product page and variant data agreed on **$349.99 USD**, with availability marked true. The $499.99 USD compare-at field is a reference price, not proof of a past selling price or guaranteed saving. The store button later in this review opens Aurzen's shared storefront, not a product-specific checkout."
+    },
+    { "type": "heading", "level": 2, "text": "Who it is for — and who should skip it" },
+    {
+      "type": "paragraph",
+      "text": "Consider it for an evening movie setup where you want apps on the projector itself and can control room light. Aurzen's support center recommends an 80–120-inch image; that is a more useful starting point than treating the advertised 200-inch maximum as the target. We would plan the room and power outlet before choosing the screen."
+    },
+    {
+      "type": "paragraph",
+      "text": "Skip it if native 4K is a requirement. Hold off if your purchase depends on a known gaming latency, a guaranteed quiet fan, or a ceiling mount you already own: those decisions need measurements or compatibility answers this research cannot supply. Our [review index](/reviews) separates single-product verdicts from buying guides, while the [Tech section](/tech) collects the wider coverage."
+    },
+    {
+      "type": "prosCons",
+      "title": "The trade-offs, plainly",
+      "pros": [
+        "Google TV 14.0 and licensed streaming apps are documented in Aurzen's product and support pages; a streaming stick is not required for those apps.",
+        "Aurzen documents auto focus, auto keystone and obstacle avoidance, with manual adjustment paths in its support center.",
+        "Two 10W Dolby Audio speakers and two-way Bluetooth are listed, including a documented Bluetooth speaker mode."
+      ],
+      "cons": [
+        "Native resolution is 1920 × 1080. The advertised 4K support does not make the projected image native 4K.",
+        "The port list has one HDMI input. Aurzen also says there is no 1/4-inch bottom mounting thread.",
+        "The product distance range conflicts with the manual's large-screen distances; the manual itself says M4 screws in one place and M5 in another.",
+        "Non-defect returns require buyer-paid shipping, and the limited warranty is restricted to the country of purchase."
+      ]
+    },
+    { "type": "heading", "level": 2, "text": "Optics, brightness, resolution and throw" },
+    {
+      "type": "paragraph",
+      "text": "The published optical setup is LCD with an LED light source and a native 1920 × 1080 panel. Aurzen advertises HDR10 and 4K input through HDMI, then states that content is displayed at native 1080p. Its input-signal table, repeated in the manual, stops at 1080p. Treat 4K acceptance as Aurzen's HDMI claim, not a verified list of supported source refresh rates, HDR behavior or HDMI bandwidth. We found no HDMI version or input-lag figure in the documents checked."
+    },
+    {
+      "type": "paragraph",
+      "text": "Aurzen publishes three brightness modes: **1000 ANSI lumens High, 800 Standard and 680 Eco**. It describes them as SGS-certified to ANSI/ISO 21118. We did not obtain the underlying test report or independently validate that certification, and these remain manufacturer figures here. The support center gives the setting path as Settings > Projector > Energy & Performance > Brightness Mode. The manual says ambient darkness improves image clarity; we would start with curtains closed rather than buy on a promise of daylight viewing."
+    },
+    {
+      "type": "paragraph",
+      "text": "The listed **2000:1 contrast ratio** and **≤40 dB at 1 m** noise level are also Aurzen claims. We did not verify the contrast test method, black level, color accuracy or fan tone. A power rating on the speakers and a maximum noise figure do not establish whether dialogue will remain comfortable at your seating position. Those limits are why our picture score assesses the documented offer rather than ranking measured image quality."
+    },
+    {
+      "type": "paragraph",
+      "text": "Throw guidance needs care. The product specification says **1.28:1** throw ratio, **1.1–3.3 m** projection distance and up to **200 inches**. The English V1.03 manual instead diagrams **80 inches at 2.24 m, 100 inches at 2.77 m, 120 inches at 3.47 m and 200 inches at 5.42 m**. The support FAQ recommends 80–120 inches at 2.24–3.47 m. The 120-inch recommendation already exceeds the product table's 3.3 m upper distance. Do not assume the 200-inch image fits that shorter range; ask Aurzen to confirm the current unit's lens-to-screen distance before fixing its position."
+    },
+    { "type": "heading", "level": 2, "text": "Google TV, Netflix, casting and audio" },
+    {
+      "type": "paragraph",
+      "text": "Aurzen lists **Google TV 14.0, 2 GB RAM and 8 GB NAND storage**. Its product FAQ names Netflix, YouTube, Disney+, Prime Video and Hulu, while the support center explicitly calls the pre-installed streaming apps licensed. That is better evidence for using the built-in apps than assuming a generic Android projector can play every service. We did not log into those services, verify a Widevine level or establish the resolution available from each subscription in each region. The Gemini for TV headline is marked **U.S. Only**; we would not buy a non-U.S. variant expecting that feature."
+    },
+    {
+      "type": "paragraph",
+      "text": "Casting is not a workaround for every protected video. Aurzen says Google Cast needs the phone and projector on the same Wi-Fi and a Cast-supported app. Its iPhone screen-mirroring instructions call for AirScreen on the projector; the manual instead names AirPin Pro, so the app guidance differs by document. Its Android instructions use Google Home. The same FAQ warns that copyright restrictions prevent some content from being cast and directs readers to licensed apps instead. Confirm your particular service rather than treating a casting logo as universal DRM compatibility."
+    },
+    {
+      "type": "paragraph",
+      "text": "Audio hardware is listed as **two 10W speakers with Dolby Audio**. Two-way Bluetooth supports external headphones or speakers, and Aurzen documents a mode that receives audio from a phone so the projector acts as a Bluetooth speaker. Bluetooth 5.4 appears in the product FAQ, but the main spec table only says two-way Bluetooth. We did not assess delay, bass extension, loudness or whether you would prefer an external speaker. Dolby Audio is a documented feature, not a surround-sound measurement."
+    },
+    { "type": "heading", "level": 2, "text": "Ports, setup, mounting and portability" },
+    {
+      "type": "paragraph",
+      "text": "The product page and manual list **HD IN ×1, USB ×1 and Audio Out ×1**. One HDMI source fits that port count; multiple wired sources would need you to swap cables or add a separate switch. The specifications list dual-band 2.4 GHz/5 GHz Wi-Fi. Neither document establishes an HDMI version, ARC/eARC support or a USB power budget, so we would not assume compatibility with an audio system or a power-hungry streaming accessory."
+    },
+    {
+      "type": "paragraph",
+      "text": "Auto focus and auto keystone are documented, along with electric/manual adjustments. The support center says automatic adjustment activates at power-on or when the unit detects shaking or rapid movement; obstacle avoidance has its own Auto Avoid setting. These are convenience features on the published record, not evidence that every off-center placement will produce an equally sharp image. Aurzen also says MEMC frame interpolation is enabled by default and can be adjusted under Display > Expert Settings > MEMC. We have no latency result to turn that into a gaming recommendation."
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Confirm the ceiling hardware before ordering it",
+      "text": "Aurzen's product page says four M5 screws, 7 mm mounting-hole depth, screws not included, and no 1/4-inch threaded hole on the bottom. The English manual's specification page agrees on M5, but its installation page says M4 ×4. That conflict is unresolved. Ask Aurzen which hardware fits your exact unit and mount; do not force either screw size."
+    },
+    {
+      "type": "paragraph",
+      "text": "The listed chassis is **285 × 250 × 110 mm** and **2.71 kg**, which makes this a room-to-room device in our buying advice rather than a pocket projector. The manual specifies a 35 V DC input and an adapter rated at 149.8 W output with 100–240 V AC input. That is an adapter rating, not our measured wall consumption. We found no internal-battery capacity or runtime specification, so do not plan a battery-powered screening on this evidence. The page lists a projector, power cord, manual and remote in the box; the manual says the remote needs two AAA batteries, not included."
+    },
+    {
+      "type": "paragraph",
+      "text": "There is another documentation mismatch: the product table calls the remote IR, while Aurzen's support center provides Bluetooth pairing instructions and the page advertises a voice button. We would follow the current setup instructions rather than infer an IR-only remote. If accounts, app permissions and household setup matter to you, our [aosu camera guide](/guides/how-to-choose-aosu-security-cameras) shows how we separate documented features from assumptions in another connected-device category."
+    },
+    { "type": "heading", "level": 2, "text": "Verified variant and the unresolved details" },
+    {
+      "type": "table",
+      "caption": "Aurzen EAZZE D1 MAX Brown / United States; official records checked December 8, 2026. Manufacturer specifications, not Duyan measurements.",
+      "head": ["Item", "Published record", "What to check before buying"],
+      "rows": [
+        ["Selected variant", "Brown / United States; SKU AU-PJ-AD003U-USBW0; variant 51271712047396", "Availability true in captured catalog and product JS; not a stock reservation."],
+        ["Listed USD price", "$349.99 USD current price; $499.99 USD compare-at field", "Checked December 8, 2026. No checkout total or saving guaranteed."],
+        ["Optics and brightness", "LCD / LED; native 1920 × 1080; 1000 / 800 / 680 ANSI lumens by mode", "Aurzen's figures; underlying SGS report not independently validated here."],
+        ["Throw and screen size", "1.28:1; product table 1.1–3.3 m / up to 200 inches", "Manual: 120 inches at 3.47 m; 200 at 5.42 m. Placement guidance conflicts."],
+        ["Streaming and sound", "Google TV 14.0; 2 GB RAM / 8 GB storage; 2 ×10W Dolby Audio", "Licensed-app claim from Aurzen; per-service DRM quality unverified. Gemini U.S.-only."],
+        ["Connections", "1 HDMI, 1 USB, 1 audio out; 2.4/5 GHz Wi-Fi; two-way Bluetooth", "HDMI version, ARC/eARC, input lag and USB power budget not found in checked docs."],
+        ["Mounting", "Product and manual spec page: 4 × M5; 7 mm hole depth; screws excluded", "Manual installation page says M4 ×4; no 1/4-inch bottom thread per product page."],
+        ["Size and power", "285 ×250 ×110 mm; 2.71 kg; adapter rated 149.8 W output", "Adapter rating is not wall consumption; no internal-battery runtime found."],
+        ["Warranty", "12 months standard; another year with registration", "Country-limited; software-caused failures excluded; not unconditional two-year coverage."],
+        ["Returns and delivery", "Non-quality returns: 30 days from purchase; buyer pays shipping", "Quality refund/exchange: 30 days from delivery. Cancellation fees and destination exclusions apply."]
+      ]
+    },
+    { "type": "heading", "level": 2, "text": "Warranty, returns, shipping and policy fine print" },
+    {
+      "type": "paragraph",
+      "text": "For the D1 MAX, Aurzen's warranty chart specifies **12 months**, matching the product page's one year included plus an extra year with registration. The policy asks buyers to register immediately after receiving the product. It limits coverage to the country of purchase and says taking the unit outside that country voids the limited warranty. A replacement may be a factory-refurbished unit of equal value; a partial refund based on usage is another possible remedy. Failures caused by software programs are among the exclusions. That matters for a projector whose buying case rests on apps: the hardware warranty is not a promise of indefinite app support."
+    },
+    {
+      "type": "paragraph",
+      "text": "The 30-day badge needs its conditions. The warranty policy allows undamaged products back within **30 days of purchase**, with all accessories, but the buyer pays shipping for non-quality returns. It also lists buyer-paid international shipping for defective returns. The return/refund page separately offers a full refund or exchange for quality issues within **30 days of delivery**. Those are different starting points and circumstances; ask support to confirm the deadline and label costs for your case. Keep the packaging, receipt and return authorization rather than mailing the unit without approval."
+    },
+    {
+      "type": "paragraph",
+      "text": "Cancellation can have a cost too. The return policy offers a full refund if you contact Aurzen within **24 hours of ordering**. After 24 hours but before delivery, it states transaction fees of **2.6% for credit-card users or 3.6% for PayPal users**. The warranty page asks that damaged-package claims be raised within seven days of delivery and suspected lost packages within seven days of the expected delivery date. These are published deadlines, not our promise about a claim outcome."
+    },
+    {
+      "type": "paragraph",
+      "text": "The product page says shipping begins in **1–3 days**, excluding preorders, and estimates **3–7 business days** for U.S. delivery. Its EU estimate is **5–15 business days**, while the general shipping policy says 3–7 business days without that regional split. The policy explicitly excludes Alaska, Hawaii, Rhode Island, Puerto Rico and several U.S. territories and military addresses. A United States variant is therefore not proof of delivery to every U.S. address. The page also says shipping is calculated at checkout alongside a free-delivery badge. Confirm destination eligibility, shipping and any tax before payment; the listed price is not a delivered-price quote."
+    },
+    { "type": "heading", "level": 2, "text": "How the score is built" },
+    {
+      "type": "paragraph",
+      "text": "The five rows use the weighted-average method in [our scoring rules](/methodology): picture specification 7.0 ×3, streaming and audio features 8.0 ×3, setup and connectivity 6.5 ×2, value at the listed price 7.5 ×2, and support and purchase policies 6.0 ×1. That is 79 divided by 11, or **7.2/10 when displayed to one decimal place**. The greater weights reflect this review's intended job: a home projector for built-in streaming. These scores judge the published offer and its documentation; they do not substitute for brightness, contrast, sound, fan-noise or gaming tests."
+    },
+    {
+      "type": "pick",
+      "rank": 1,
+      "name": "Aurzen EAZZE D1 MAX Gemini AI Google TV Projector — Brown / United States",
+      "badge": "The reviewed configuration",
+      "url": "https://aurzen.com/?ref=wlbtacna",
+      "imageUrl": "https://aurzen.com/cdn/shop/files/aurzen-d1-max-gold-metallic-projector.webp?v=1774420224&width=600",
+      "blurb": "The reviewed Brown / United States variant, SKU AU-PJ-AD003U-USBW0, listed at $349.99 USD and available on December 8, 2026. Aurzen documents native 1080p, Google TV 14.0, licensed apps and two 10W Dolby Audio speakers. You give up native 4K, have one HDMI input, and need Aurzen to resolve the throw and mounting conflicts for a fixed installation. This button opens the shared Aurzen storefront; select this model and region there. Check the current price, stock, destination, coupon eligibility and return costs before paying."
+    },
+    { "type": "heading", "level": 2, "text": "Should you buy it?" },
+    {
+      "type": "paragraph",
+      "text": "Put the EAZZE D1 MAX on your shortlist if $349.99 USD fits your budget, native 1080p is enough, and built-in licensed streaming is the reason you are shopping. We would choose a controllable-light room and settle the projection distance first. We would not order ceiling hardware until Aurzen resolves the M4/M5 conflict for the supplied unit."
+    },
+    {
+      "type": "paragraph",
+      "text": "Pass if your decision depends on measured black levels, low-latency gaming or a fan you know will be quiet: this review cannot establish those things. If your next purchase is for the desk rather than the living room, our [ProtoArc ergonomic gear guide](/best/best-protoarc-ergonomic-gear) applies the same fit-before-checkout approach. In either category, an attractive feature list is only useful when the setup and return terms work for you."
+    },
+    {
+      "type": "faq",
+      "title": "Questions to settle before checkout",
+      "items": [
+        {
+          "q": "Does the EAZZE D1 MAX have licensed Netflix, or do I need a stick?",
+          "a": "Aurzen's product FAQ lists Netflix and its support center describes pre-installed streaming apps as licensed, so its documented setup does not require a stick for those apps. We did not test sign-in, Widevine level or per-service playback quality. Copyright restrictions can block casting; use the supported built-in app and confirm your service and region."
+        },
+        {
+          "q": "Is 1000 ANSI lumens a Duyan measurement, and will it replace a daytime TV?",
+          "a": "No. Aurzen claims 1000 ANSI lumens in High, 800 in Standard and 680 in Eco, with SGS/ANSI/ISO 21118 wording. We did not obtain the underlying report or measure the projector. The manual says ambient darkness improves clarity. We would plan for controlled room light, not promise TV-like daylight visibility."
+        },
+        {
+          "q": "Is this a native 4K projector?",
+          "a": "No. The product page and manual specify native 1920 ×1080. Aurzen advertises HDMI 4K input with HDR10 but says the image is displayed at native 1080p. The input-signal table stops at 1080p, and we did not verify HDMI version or source-format compatibility."
+        },
+        {
+          "q": "How far away does it need to be for an 80–120-inch screen?",
+          "a": "The manual diagrams 80 inches at 2.24 m, 100 at 2.77 m and 120 at 3.47 m, and the support center recommends the 80–120-inch range. The product table instead gives 1.1–3.3 m with a 1.28:1 ratio. Ask Aurzen to confirm the current unit's placement before buying a fixed screen; the manual's 200-inch diagram uses 5.42 m."
+        },
+        {
+          "q": "Can I put it on my tripod or connect several HDMI devices?",
+          "a": "Aurzen says there is no 1/4-inch bottom thread. The product page specifies four M5 screws with 7 mm hole depth, excluded from the box, but the manual's installation page says M4. Confirm the mount and screws with Aurzen before installation. The documented port count is one HDMI, one USB and one audio output, so simultaneous wired HDMI sources would require a separate switch."
+        },
+        {
+          "q": "Is the warranty two years, and are returns free?",
+          "a": "Standard D1 MAX coverage is 12 months; another year requires registration. Coverage is country-restricted and exclusions apply. Undamaged non-quality returns are described as within 30 days of purchase with buyer-paid shipping; quality-issue refund/exchange uses 30 days from delivery. The policy also assigns international defective-return shipping to the buyer. Confirm your case with support before returning anything."
+        },
+        {
+          "q": "Can I assume it ships to any U.S. address without extra charges?",
+          "a": "No. The shipping policy excludes Alaska, Hawaii, Rhode Island, Puerto Rico and additional territories and military addresses. The product page estimates 1–3 days before shipping and 3–7 business days for U.S. transit, excluding preorders. It combines a free-delivery badge with shipping calculated at checkout. Confirm your address, shipping and taxes; we did not establish a delivered total."
+        },
+        {
+          "q": "Can I count on a coupon or the listed price at checkout?",
+          "a": "No. We did not verify a model-specific coupon entitlement or checkout total. Aurzen's Discount Code FAQ says codes cannot be combined and only one code applies per order; it also lists item exclusions and expiry as reasons for rejection. Prices and stock can change. Check any code's eligibility, exclusions, expiry, shipping and taxes in the final order summary before paying."
+        }
+      ]
+    },
+    {
+      "type": "sources",
+      "title": "Sources checked December 8, 2026",
+      "items": [
+        { "label": "Duyan Blog methodology and weighted scoring; checked December 8, 2026", "url": "/methodology" },
+        { "label": "Aurzen EAZZE D1 MAX product page, specs and FAQ; checked December 8, 2026", "url": "https://aurzen.com/products/eazze-d1-max-google-tv-projector?ref=wlbtacna" },
+        { "label": "Aurzen EAZZE D1 MAX variant data and stock; checked December 8, 2026", "url": "https://aurzen.com/products/eazze-d1-max-google-tv-projector.js?ref=wlbtacna" },
+        { "label": "Aurzen live product catalog; checked December 8, 2026", "url": "https://aurzen.com/products.json?ref=wlbtacna" },
+        { "label": "Aurzen D1 MAX support center: licensed apps, casting and setup; checked December 8, 2026", "url": "https://aurzen.com/pages/eazze-d1-max-google-tv-smart-projector-support-center?ref=wlbtacna" },
+        { "label": "Aurzen English manual V1.03, PDF pages 8, 19, 20 and 22; checked December 8, 2026", "url": "https://cdn.shopify.com/s/files/1/0720/5109/7892/files/EAZZE_D1_MAX_Manual-English_V1.03.pdf?v=1767680962" },
+        { "label": "Aurzen warranty, non-quality returns and claim exclusions; checked December 8, 2026", "url": "https://aurzen.com/pages/warranty-policy?ref=wlbtacna" },
+        { "label": "Aurzen cancellation fees and quality-issue refunds; checked December 8, 2026", "url": "https://aurzen.com/pages/return-refund-policy?ref=wlbtacna" },
+        { "label": "Aurzen shipping times, destination exclusions and tax terms; checked December 8, 2026", "url": "https://aurzen.com/pages/shipping-policy?ref=wlbtacna" },
+        { "label": "Aurzen warranty registration page; checked December 8, 2026", "url": "https://aurzen.com/pages/extend-warranty?ref=wlbtacna" },
+        { "label": "Aurzen Discount Code FAQ: one code per order and invalid-code reasons; checked December 8, 2026", "url": "https://aurzen.com/pages/discount-code-faq?ref=wlbtacna" },
+        { "label": "Aurzen affiliate FAQ, including conditional asset access; checked December 8, 2026", "url": "https://aurzen.com/pages/become-an-affiliate?ref=wlbtacna" },
+        { "label": "Aurzen terms of use and intellectual-property restrictions; checked December 8, 2026", "url": "https://aurzen.com/pages/terms-of-use?ref=wlbtacna" }
+      ]
+    }
+  ]
+}
