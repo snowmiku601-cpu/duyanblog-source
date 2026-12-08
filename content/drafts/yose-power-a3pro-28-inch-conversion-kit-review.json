@@ -1,0 +1,489 @@
+{
+  "type": "review",
+  "slug": "yose-power-a3pro-28-inch-conversion-kit-review",
+  "title": "Yose Power A3pro 28-inch review: donor-bike checks",
+  "deck": "Official records checked December 8, 2026 make the A3pro's integrated torque sensor appealing, but donor-bike fit and conflicting documents need answers before a conversion.",
+  "tldr": "The Yose Power A3pro 28-inch kit lists at EUR 469.00 with a 36V 7Ah battery, charger, integrated motor torque sensor, display and front light. It is a conversion project for a suitable donor bicycle, not a ready-to-ride bike or a guaranteed 60 km commute. Get an installer to settle cassette, axle, brake and battery-removal clearance before buying; the checked documents leave important fit and component conflicts unresolved.",
+  "categoryId": "tech",
+  "status": "draft",
+  "publishedAt": null,
+  "lastReviewedAt": "2026-12-08T00:00:00.000Z",
+  "isDemo": false,
+  "authorSlug": "duyan",
+  "authorByline": "Duy An Tran",
+  "reviewerSlug": null,
+  "heroImage": "/images/articles/yose-power-a3pro-28-inch-conversion-kit-review/hero-yose-review.jpg",
+  "heroAlt": "Yose Power A3pro kit with rear hub wheel, bottle battery, holder, lamp, display, cables and charger",
+  "heroCredit": "Official Yose Power photo; cutout and background by Duyan Blog.",
+  "readingMinutes": 20,
+  "tags": [
+    "E-bike conversion",
+    "Rear hub motors",
+    "Battery safety",
+    "Yose Power"
+  ],
+  "scores": [
+    {
+      "label": "Donor-bike fit clarity",
+      "score": 5,
+      "weight": 3,
+      "note": "8/9/10-speed cassette fit is listed, but 138 mm text and a 135–142 mm drawing differ; exact axle, rim and brake clearance still need confirmation.",
+      "order": 0
+    },
+    {
+      "label": "Assist & included hardware",
+      "score": 7,
+      "weight": 2,
+      "note": "Motor-integrated torque PAS, a color display and a front light are documented; assist response and the published 56 Nm have no independent test here.",
+      "order": 1
+    },
+    {
+      "label": "Battery & charging practicality",
+      "score": 5.5,
+      "weight": 2,
+      "note": "A 252 Wh battery and 42V 2A charger are listed; sleep may require battery removal, and monthly versus three-month storage advice conflicts.",
+      "order": 2
+    },
+    {
+      "label": "Value at the listed price",
+      "score": 6.5,
+      "weight": 2,
+      "note": "EUR 469.00 includes the listed battery and charger, but installation and donor-bike compatibility remain separate jobs; no discount baseline is established.",
+      "order": 3
+    },
+    {
+      "label": "Documentation & purchase terms",
+      "score": 5,
+      "weight": 1,
+      "note": "M200C/M210C and IP claims conflict; the exact assembly guide was not found, and non-defect returns require unused condition and buyer-paid shipping.",
+      "order": 4
+    }
+  ],
+  "blocks": [
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "How we reviewed this — and what we did not do",
+      "text": "This is documented research from official Yose Power product pages, variant JSON, manuals and purchase policies checked December 8, 2026, with public CPSC charging guidance. We did no hands-on, lab, wear or road testing and did not assemble a kit. Scores are editorial judgment on published specs, documentation and policies, not measured motor performance or customer ratings. We may earn referral commissions through the links, including merchant source links. Prices and stock can change. Read our [methodology](/methodology) and [affiliate disclosure](/affiliate-disclosure)."
+    },
+    {
+      "type": "paragraph",
+      "text": "Cover image: the Yose Power A3pro kit's rear hub wheel, bottle battery, holder/controller, lamp, display, photographed cable assemblies and charger, kept in the official photograph's layout on a warm paper background. No bicycle, tire, cassette, brake disc or tools are pictured. Pictured cables do not establish guaranteed box contents. This is an edited official product photograph, not a testing photograph; OWNER-REPORTED AUTHORIZATION was confirmed December 8, 2026; no written license, named signer or independent legal clearance is claimed. An approved affiliate partnership is not an image license."
+    },
+    {
+      "type": "stats",
+      "items": [
+        {
+          "value": "36V / 250W",
+          "label": "Rear motor rating, per Yose Power spec"
+        },
+        {
+          "value": "7Ah / 252Wh",
+          "label": "Battery capacity, per Yose Power spec"
+        },
+        {
+          "value": "8/9/10-speed",
+          "label": "Cassette compatibility, per Yose Power spec"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "The conversion case, in brief"
+    },
+    {
+      "type": "paragraph",
+      "text": "The **A3pro** is worth considering when you already have a bicycle you want to keep and can get its conversion checked before ordering. Yose Power lists a 36V 250W geared rear motor with its torque pedal-assist sensor inside the motor, plus a bottle battery and integrated controller. The Pro additions are a color display, front light and 2in1 cable. The buying question is whether this documented package fits your existing bicycle, not whether a complete new bike rides well."
+    },
+    {
+      "type": "paragraph",
+      "text": "Our selected configuration is the **28-inch rear-cassette A3pro**, variant **Default Title**, ID **42652474212487**, SKU **2120100290G**. On December 8, 2026, the page, product JS, product JSON and catalog agreed on **EUR 469.00**. The compare-at field is **0.00**, supplying no positive reference price and supporting no saving claim. Selected-variant availability was true in JS, catalog and embedded HTML data; product JSON does not expose that field. This was a stock snapshot, not a reservation or a checkout total."
+    },
+    {
+      "type": "paragraph",
+      "text": "Put the donor bicycle in front of a qualified installer before putting the kit in a cart. A freewheel hub, unsuitable axle interface or insufficient battery-removal space can stop the project before assist quality matters. If you are deciding between conversion and a complete bike, our [TST buying guide](/guides/how-to-choose-tst-ebike) provides a separate fit, range and rules checklist; it does not establish compatibility with this kit."
+    },
+    {
+      "type": "prosCons",
+      "title": "The trade-offs, plainly",
+      "pros": [
+        "The published design puts the torque pedal-assist sensor inside the rear motor, rather than specifying a separate crank sensor for this A3pro kit.",
+        "The written bundle includes a 36V 7Ah battery, 42V 2A charger, integrated controller, color display, front light and 2in1 cable.",
+        "Official A3/A3pro replacement-battery and M210C display listings exist; both have model-specific compatibility restrictions to check."
+      ],
+      "cons": [
+        "Cassette compatibility is limited to the published 8/9/10-speed list; the text's 138 mm dropout requirement differs from the graphic's 135–142 mm label.",
+        "The visible page names M200C and IP65, while API copy names M210C and IPX6. Those conflicts do not establish the supplied display or a whole-kit water-resistance certificate.",
+        "The visible page says 9 kg including packaging; API copy calls it 9 kg for the kit with battery. Installed added weight is not established.",
+        "The page's 12-hour sleep instructions require removing the battery to reach its indicator button; API copy shortens this to pressing the power button.",
+        "No A3pro-specific assembly manual was found in the checked download center and documents; the generic rear-cassette guide uses a different sensor and cable arrangement.",
+        "Non-defect returns require unused, undamaged condition and original packaging, with buyer-paid shipping; the refund policy also excludes sale items."
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Check the donor bicycle before choosing the wheel"
+    },
+    {
+      "type": "paragraph",
+      "text": "Start at the rear drivetrain. Yose Power specifies **8/9/10-speed cassettes**, and the wheel graphic says cassette freehubs only. Do not order this as a screw-on freewheel replacement or infer 11-speed compatibility from a customer review. Have the installer identify your cassette and freehub interface, then confirm spacers and gear alignment with Yose Power for this exact motor."
+    },
+    {
+      "type": "paragraph",
+      "text": "Product text requires **138 mm** between dropouts, while the graphic labels **135–142 mm**. A range containing 138 mm is not an axle-standard drawing and does not prove 142 mm thru-axle compatibility. Get the current axle dimensions, dropout type, retention hardware and frame suitability confirmed in writing. Do not spread a frame or improvise axle hardware to reconcile the labels."
+    },
+    {
+      "type": "paragraph",
+      "text": "Treat **28-inch** as the selected nominal label, not a promise that every tire sold as 700C fits. The wheel diagram prints **634.5 mm/28inch**, but the checked specification and drawing do not establish an ETRTO bead-seat diameter or internal rim width. Ask the installer to confirm the rim marking, tire size, rim tape, tube/valve fit and frame clearance. The listed double-wall rim and 12G spokes do not settle those interfaces."
+    },
+    {
+      "type": "paragraph",
+      "text": "Yose Power lists **V-brake and disc-brake compatibility**, without establishing the exact rotor interface, rotor offset, caliper clearance or rim-braking dimensions in the checked A3pro specification. Your installer must verify brakes, wheel alignment, axle retention and cable routing together. The published **56 Nm** is a motor-torque claim, not an axle-nut tightening instruction. We found no A3pro-specific axle tightening value or torque-arm requirement in the checked material."
+    },
+    {
+      "type": "paragraph",
+      "text": "Battery fit needs more than two bottle-cage bolts. The official drawing labels **294 mm** assembly height and **85 mm** width, a **195 mm** holder, and **23/42/23 mm** mounting-slot dimensions. It does not establish extraction space on your frame. Check mounting suitability, bolt positions, key access, removal path and cable reach with the installer, including the access needed for the page's sleep-wake procedure."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Torque assist, wiring and the assembly-guide gap"
+    },
+    {
+      "type": "paragraph",
+      "text": "The integrated torque sensor is the main reason to shortlist this design. Yose Power locates it in the motor; we have no road result for pickup, low-speed control, climbing, motor noise or assistance cut-off. The packing list names a rear motor with 28-inch rim, battery, charger, integrated controller, display, front light, 2in1 cable and tools. It does not name a tire, cassette or brake rotor. An installation graphic labels a motor-extension cable, but the written list names only the 2in1 cable: confirm inclusion and length. The lamp's **2W/30 lux** rating is not our beam or visibility test."
+    },
+    {
+      "type": "paragraph",
+      "text": "The download center offers a generic rear-cassette manual and an **M210C display manual marked for A3pro**, not an exact A3pro motor-assembly guide we could identify. The generic guide diagrams a separate crank PAS sensor, throttle, replacement brake levers and 4in1 cable. This kit specifies motor-integrated torque PAS and a 2in1 display/light connection. Do not transplant that guide's crank or Hollowtech restrictions, tightening values, throttle assumptions or electronic settings. Obtain instructions for the supplied hardware and have a qualified installer complete the work."
+    },
+    {
+      "type": "paragraph",
+      "text": "The generic manual's safety advice is useful within that limit: remove the battery before component or cable installation, avoid system modifications, and check wheel and tire installation. It warns that improperly tightened fasteners or damaged components can cause serious injury. We are not providing an assembly procedure or a substitute for the exact kit's instructions."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "The battery is 252 Wh, not a route promise"
+    },
+    {
+      "type": "paragraph",
+      "text": "The bottle pack is listed as **36V 7Ah, 252Wh**, with Samsung cells. The nominal arithmetic is 36 ×7 =252 Wh, not a measured usable-energy result. Yose Power advertises **up to 60 km** and says performance varies with temperature, road conditions and rider weight. We have no repeatable route test or measured reserve, so do not commit to a commute on the assumption that its upper range is available in your conditions."
+    },
+    {
+      "type": "paragraph",
+      "text": "The published **25 km/h** maximum speed and **56 Nm** torque have not been verified here. The power/speed labels do not certify a finished conversion as road-legal in your location. Its controller is listed as 36V integrated sine-wave, **7A rated and 12A maximum**, with 29V low-voltage protection. Those are controller current specifications, not measured peak mechanical motor output; we do not turn them into a higher wattage headline or provide limit-changing instructions."
+    },
+    {
+      "type": "paragraph",
+      "text": "The visible page says the battery sleeps after **12 hours** and must be removed before pressing its battery-level button to reactivate it. API copy says press the power button without the removal step. Confirm the supplied pack's procedure and leave access for it. An official A3/A3pro 7Ah replacement battery exists, but it comes **without a holder** and is restricted to those kits; a generic 36V bottle battery is not a confirmed substitute."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Charging, storage and water-resistance limits"
+    },
+    {
+      "type": "paragraph",
+      "text": "The kit lists a **42V 2A charger**. The battery manual requires a matching charger and gives **0–45°C for charging**, separately from **−20–55°C for discharge**; the latter is not permission to charge below freezing. It warns about fire and explosion, prohibits opening the pack during warranty, and says stop using a battery that is hot, smells bad or smokes. Stop charging if the charger has not turned green after ten hours: that is a fault-stop instruction, not a normal charge-time estimate."
+    },
+    {
+      "type": "paragraph",
+      "text": "Plan a supervised charging location. CPSC's micromobility guidance says to be present, never charge asleep or away, use the supplied or manufacturer-recommended charger, and unplug when done. Yose Power's battery safety page also says not to charge in bedrooms, near exits or beside combustible materials. These are general precautions, not a CPSC endorsement or certification of this kit."
+    },
+    {
+      "type": "paragraph",
+      "text": "Storage instructions conflict. The battery PDF says remove the pack, store it separately in a dry, ventilated place and charge to about **60% every three months**. The warranty page instead says charge **at least once a month** during long non-use to avoid performance and warranty loss. Request one written storage and warranty schedule for this battery. The English manual prohibits passenger-aircraft transport and says cargo aircraft only; do not plan to take it on a passenger flight or treat this review as dangerous-goods shipping approval."
+    },
+    {
+      "type": "paragraph",
+      "text": "The visible product page says **IP65** for battery and components; API text claims **IPX6** for the whole kit. The M210C component manual gives the display **IP65**, not certification for the assembled conversion. The generic cassette manual warns against immersion and high-pressure washing. We did not find an exact-kit IP report or certificate in the checked product page, download center and linked documents, so we would not buy on a whole-kit waterproof guarantee."
+    },
+    {
+      "type": "paragraph",
+      "text": "The visible page also names an **M200C** display, while API copy, the A3pro-labelled download and replacement listing point to **M210C**. It says **9 kg including packaging**, while API copy describes **9 kg for the kit with battery**. Confirm the supplied display and net installed mass rather than promising how much heavier your bike will be. The FAQ's broad CE claim and the display manual's EN15194 application wording are not an exact-kit certificate or a legal assessment of the completed bicycle."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "The exact offer and unresolved checks"
+    },
+    {
+      "type": "table",
+      "caption": "Yose Power A3pro 28-inch rear-cassette kit, checked December 8, 2026; manufacturer records, not independent measurements.",
+      "head": [
+        "Item",
+        "Published record",
+        "Before paying"
+      ],
+      "rows": [
+        [
+          "Commercial identity",
+          "Default Title; variant 42652474212487; SKU 2120100290G",
+          "Select the 36V 250W 28-inch rear-cassette A3pro with 7Ah bottle battery, not another kit."
+        ],
+        [
+          "EUR price and stock",
+          "EUR 469.00; compare-at 0.00; selected availability true in JS, catalog and HTML",
+          "No positive reference price or discount established; product JSON omits availability. Price and stock can change."
+        ],
+        [
+          "Motor and assist",
+          "36V 250W geared rear motor; integrated torque PAS; claimed 56 Nm / 25 km/h",
+          "No motor or legal-compliance test; controller 7A rated / 12A max is not peak mechanical output."
+        ],
+        [
+          "Wheel and cassette",
+          "28-inch nominal; double-wall rim; 12G spokes; 8/9/10-speed cassettes",
+          "Drawing says 634.5 mm/28inch; confirm ETRTO, rim width, cassette interface and tire fit."
+        ],
+        [
+          "Dropouts and brakes",
+          "138 mm text; 135–142 mm graphic; V-brake and disc-brake labels",
+          "Confirm axle standard, retention/torque-arm needs, tightening instructions, rotor interface and brake clearance."
+        ],
+        [
+          "Battery and charger",
+          "36V 7Ah / 252Wh; Samsung-cell claim; included 42V 2A charger",
+          "Up to 60 km is unverified; establish a supervised charging location and journey reserve."
+        ],
+        [
+          "Battery mounting",
+          "Diagram: 294 ×85 mm assembly; 195 mm holder; 23/42/23 mm slot labels",
+          "Confirm mounting suitability and the full removal path, not only whether the pack fits inside the frame."
+        ],
+        [
+          "Display and light",
+          "Visible M200C versus API M210C; color display; 2W/30 lux lamp; 2in1 cable",
+          "Download and replacement list M210C; confirm display, protocol, mounting and cable lengths."
+        ],
+        [
+          "Water resistance",
+          "Visible IP65 versus API whole-kit IPX6; M210C manual IP65 for display",
+          "Exact-kit report/certificate not found in checked documents; no immersion or pressure washing."
+        ],
+        [
+          "Mass and sleep",
+          "Visible 9 kg including packaging versus API kit-with-battery 9 kg; sleep after 12 hours",
+          "Installed added mass unknown; visible wake instruction requires removal, unlike API shorthand."
+        ],
+        [
+          "Installation and contents",
+          "List includes battery, charger, controller, display, lamp, 2in1 cable and tools",
+          "Exact A3pro assembly guide not found; generic crank-PAS/throttle guide is different. Extension inclusion uncertain."
+        ],
+        [
+          "Warranty",
+          "Motor/battery 18 months; other components 12 months; purchase-date clock",
+          "Original purchaser; inspect within three days. Display PDF says 18 months; confirm seller bundle terms."
+        ],
+        [
+          "Storage",
+          "Battery PDF: about 60% every three months; warranty: charge at least monthly",
+          "Get written reconciliation; charge-temperature range is 0–45°C."
+        ],
+        [
+          "Refund eligibility",
+          "30 days from purchase; unused/undamaged; original packaging/receipt; sale items excluded",
+          "Return page separately says send within seven days after return information and address confirmation."
+        ],
+        [
+          "Return costs",
+          "Buyer pays non-defect returns; wrong, damaged or defective items use a separate label process",
+          "Warranty page assigns shipping to owner; component FAQ offers warranty labels. Confirm your case."
+        ],
+        [
+          "Warehouse and delivery",
+          "FAQ: German warehouse for batteries/kits; shipping: next-day dispatch; Germany 2–4 / elsewhere 4–8 working days",
+          "Product says dispatch within two working days; component FAQ says elsewhere 3–5. Confirm estimates and destination eligibility."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Warranty and returns make a trial conversion costly"
+    },
+    {
+      "type": "paragraph",
+      "text": "The selected kit lists **18 months for motor and battery, 12 months for other components**. Warranty starts at purchase, is limited to the original purchaser through official channels and covers defects present at delivery. Inspect immediately: the policy sets a maximum **three-day** inspection window and asks for photo/video evidence. It covers labor and parts for claims within 30 days of purchase but separately assigns shipping costs to the owner. A component FAQ offers warranty return labels; confirm the remedy and shipping arrangement for your case."
+    },
+    {
+      "type": "paragraph",
+      "text": "The M210C PDF states 18 months, while the seller bundle lists 12 months for other components; confirm which term covers the supplied display. General warranty exclusions include unauthorized circuit/configuration changes, non-original parts, misuse and battery soaking or external damage. Keep the receipt and ask how the supplied display, battery and installer work are covered before changing anything."
+    },
+    {
+      "type": "paragraph",
+      "text": "The refund policy uses **30 days from original purchase**, not from completion of a conversion. Goods must be unused, undamaged, in original packaging, with proof of purchase; sale items are excluded. The return page separately requires sending back all contents within **seven days after confirming return information and address**. These are different clocks. An installed trial is not a promised return entitlement: seek approval, the address and any RMN number first. Compare-at zero does not establish whether support will treat your order as a sale item."
+    },
+    {
+      "type": "paragraph",
+      "text": "For a wrong purchase or change of mind, refund terms put shipping costs and transit risk on the buyer. Wrong items, transit damage and defects use a separate label process; the product page offers a free label for wrong or damaged goods. That is not a blanket free-return promise. Discovering a fit mistake after mounting the motor and battery can be costly."
+    },
+    {
+      "type": "paragraph",
+      "text": "The FAQ says batteries and conversion kits ship from a **German warehouse**: a public class-wide statement, not our physical audit of a warehouse or this SKU. Shipping policy says next-day dispatch after payment, excluding weekends, with **2–4 working days in Germany and 4–8 outside Germany**, longer for remote areas. The product page says dispatch within two working days; component FAQs quote **3–5 working days outside Germany**. These are differing estimates, so confirm your address and delivery window."
+    },
+    {
+      "type": "paragraph",
+      "text": "Free shipping across European regions is advertised, alongside a request to contact support if destination eligibility is uncertain. That is not a delivery promise to every island, remote address or country. Separate complete-bike restrictions should not be transplanted to this kit. Confirm shipping, taxes, stock and the final total. We did not test a coupon, place an order or establish an after-code price."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "How the score is built"
+    },
+    {
+      "type": "paragraph",
+      "text": "These are editorial judgments on the documented offer under [our scoring method](/methodology), not motor tests or customer-rating averages. Donor-bike fit clarity is 5.0 ×3, assist and included hardware 7.0 ×2, battery and charging practicality 5.5 ×2, value at the listed price 6.5 ×2, and documentation and purchase terms 5.0 ×1. The numerator is 15 +14 +11 +13 +5 =58; the weights total 10. That is **58 divided by 10, or 5.8/10 displayed to one decimal**. Fit carries the greatest weight because an incompatible conversion is unusable however attractive the component list looks."
+    },
+    {
+      "type": "pick",
+      "rank": 1,
+      "name": "Yose Power A3pro 36V 250W 28-inch rear-cassette kit — Default Title / 7Ah battery",
+      "badge": "The reviewed conversion kit",
+      "url": "https://yosepower.com/?ref=zitakzlo",
+      "imageUrl": "https://yosepower.com/cdn/shop/files/E-BikeConversionKit36V250W28RearCassetteMotorKitwith36V7AhBottleBatterySamungCellandIntegratedTorquePASSensorModelA3pro-1.jpg?v=1747471387&width=600",
+      "blurb": "SKU 2120100290G, variant 42652474212487, listed at EUR 469.00 and available on December 8, 2026. The documented bundle pairs a 36V 250W rear motor and integrated torque PAS with a 7Ah/252Wh bottle battery, charger, color display and front light. It needs a compatible donor bike, installer checks and answers on axle/brake fit, supplied display and battery removal. This button opens the shared Yose Power storefront, not the product checkout; select the exact 28-inch rear-cassette A3pro / Default Title kit there. Recheck stock, total costs and return eligibility."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Who should proceed, and who should wait"
+    },
+    {
+      "type": "paragraph",
+      "text": "Proceed to a compatibility enquiry if you want to keep a suitable cassette-equipped bicycle and value the documented motor-integrated torque sensor, bottle format and Pro light/display package. Send Yose Power your axle, cassette, brake and mounting details, and ask an installer to confirm the missing interfaces before buying. Keep the decision conditional until the display, water-resistance wording and exact assembly instructions are resolved."
+    },
+    {
+      "type": "paragraph",
+      "text": "Wait if you need a ready bike, guaranteed 60 km journey, compatibility with an unlisted drivetrain or a returnable road trial. This review supplies none of those assurances. Our [Tech coverage](/tech) and [review index](/reviews) are starting points for other purchase decisions; compare the whole conversion job, including fitting and support, rather than the motor rating alone."
+    },
+    {
+      "type": "faq",
+      "title": "Eight questions to settle before checkout",
+      "items": [
+        {
+          "q": "Will this fit my 700C, 11-speed or thru-axle bicycle?",
+          "a": "Do not assume so. This is the 28-inch nominal rear-cassette kit, and Yose Power lists only 8/9/10-speed cassettes. Text requires 138 mm dropouts; the graphic says 135–142 mm and 634.5 mm/28inch, not an axle-standard or ETRTO fit certificate. Ask for the rim marking, axle drawing, cassette interface, brake dimensions and retention instructions, then have an installer check your frame. The label does not establish 11-speed or 142 mm thru-axle compatibility."
+        },
+        {
+          "q": "Is the battery included, and can I mount it like an ordinary bottle?",
+          "a": "The bundle includes a 36V 7Ah/252Wh battery, integrated controller and 42V 2A charger. The drawing labels a 294 ×85 mm assembly and 195 mm holder but does not establish your frame's mounting suitability or extraction space. Check bolt positions, key access and cable reach with an installer. The separate A3/A3pro replacement battery is listed without a holder; do not assume another 36V pack is compatible."
+        },
+        {
+          "q": "Can I use the generic cassette manual and fit a crank PAS or throttle?",
+          "a": "The checked rear-cassette guide is generic and depicts a separate crank PAS, throttle, brake levers and 4in1 cable. A3pro specifies motor-integrated torque PAS and a 2in1 display/light cable, with no throttle named in its packing list. We did not find an exact A3pro motor-assembly manual. Request instructions for your supplied kit and use a qualified installer; do not copy crank restrictions, torque values, electronic settings or throttle assumptions from another architecture."
+        },
+        {
+          "q": "Will it deliver 60 km and be road-legal because it says 250W and 25 km/h?",
+          "a": "Neither is established here. Up to 60 km, 56 Nm and 25 km/h are Yose Power claims; the page says range varies with temperature, road conditions and rider weight. We have no route or motor test. The 252Wh capacity is nominal, and 7A/12A are controller currents, not peak mechanical motor power. Check local rules and the completed conversion's requirements; the broad CE FAQ and component manual are not an exact-kit legal-compliance certificate."
+        },
+        {
+          "q": "Which display and water rating will I get, and what does the kit weigh?",
+          "a": "The visible page names M200C and IP65, while API copy names M210C and whole-kit IPX6. The A3pro download and replacement listing point to M210C; its manual says IP65 for that display only. Visible copy says 9 kg including packaging; API copy says kit with battery 9 kg. Ask for the supplied display, water-resistance evidence and net installed mass. We did not find an exact-kit IP report in the checked documents; no immersion or pressure-washing assurance follows."
+        },
+        {
+          "q": "How do I wake, charge and store the battery safely?",
+          "a": "Visible copy says remove the battery after its 12-hour sleep and press the battery-level button; API copy only says press the power button. Confirm the procedure and leave removal space. Use the matching supplied charger, stay present, never charge asleep or away, and unplug when done. The manual says charge at 0–45°C, not the −20–55°C discharge range. Storage conflicts: about 60% every three months in the PDF versus at least monthly in warranty. Get a written schedule, and do not plan passenger-aircraft transport against the English manual's restriction."
+        },
+        {
+          "q": "Can I install it, try it and return it free if the fit is wrong?",
+          "a": "No such trial entitlement is established. Refund terms use 30 days from original purchase and require unused, undamaged goods, original packaging and proof of purchase; sale items are excluded. The return page separately requires dispatch within seven days after return information and address confirmation. Non-defect shipping is buyer-paid. Wrong, damaged or defective goods have a label process. The kit lists 18 months for motor/battery and 12 for other parts, starts warranty at purchase, and requires inspection within three days. Seek approval and case-specific costs first."
+        },
+        {
+          "q": "Is EUR 469.00 a discount, and can I count on German dispatch and free delivery?",
+          "a": "EUR 469.00 was the selected price on December 8, 2026; compare-at 0.00 supplies no positive reference price or saving. Availability was true in JS, catalog and HTML, not a reservation; product JSON omits it. The German-warehouse statement is class-wide, not a physical audit. Next-day versus within-two-working-days dispatch and 3–5 versus 4–8 working days outside Germany differ by page. Confirm your address and final total rather than treating free-European-shipping marketing as universal delivery. No coupon eligibility, after-code price or checkout total was verified."
+        }
+      ]
+    },
+    {
+      "type": "sources",
+      "title": "Sources checked December 8, 2026",
+      "items": [
+        {
+          "label": "Duyan Blog methodology and editorial weighted scoring; checked December 8, 2026",
+          "url": "/methodology"
+        },
+        {
+          "label": "Yose Power A3pro 28-inch product page, visible specs and packing list; checked December 8, 2026",
+          "url": "https://yosepower.com/products/e-bike-conversion-kit-36v-250w-28-rear-cassette-motor-kit-with-36v-7ah-bottle-battery-samung-cell-and-integrated-torque-pas-sensor-model-a3pro?ref=zitakzlo"
+        },
+        {
+          "label": "Yose Power A3pro product JS: variant, availability and differing description; checked December 8, 2026",
+          "url": "https://yosepower.com/products/e-bike-conversion-kit-36v-250w-28-rear-cassette-motor-kit-with-36v-7ah-bottle-battery-samung-cell-and-integrated-torque-pas-sensor-model-a3pro.js?ref=zitakzlo"
+        },
+        {
+          "label": "Yose Power A3pro product JSON: decimal EUR price, SKU and zero reference field; checked December 8, 2026",
+          "url": "https://yosepower.com/products/e-bike-conversion-kit-36v-250w-28-rear-cassette-motor-kit-with-36v-7ah-bottle-battery-samung-cell-and-integrated-torque-pas-sensor-model-a3pro.json?ref=zitakzlo"
+        },
+        {
+          "label": "Yose Power public catalog, page 1, selected variant and availability; checked December 8, 2026",
+          "url": "https://yosepower.com/products.json?limit=250&page=1&ref=zitakzlo"
+        },
+        {
+          "label": "Yose Power download center, generic cassette guide and A3pro display link; checked December 8, 2026",
+          "url": "https://yosepower.com/pages/download?ref=zitakzlo"
+        },
+        {
+          "label": "Yose Power battery manual, English pages 2–3: charging, storage and transport; checked December 8, 2026",
+          "url": "https://cdn.shopify.com/s/files/1/0378/5506/8295/files/yosepower_battery_user_manual_39fb5473-758b-457b-9a33-ed67de087093.pdf?v=1760425101&ref=zitakzlo"
+        },
+        {
+          "label": "Yose Power generic rear-cassette manual, not an exact A3pro assembly guide; checked December 8, 2026",
+          "url": "https://cdn.shopify.com/s/files/1/0378/5506/8295/files/rear_motor_kit_for_cassette_612abcd9-3f2a-481e-a7a1-ebab641d2d81.pdf?v=1760425166&ref=zitakzlo"
+        },
+        {
+          "label": "M210C component manual A01: display-only IP65, application and warranty; checked December 8, 2026",
+          "url": "https://cdn.shopify.com/s/files/1/0378/5506/8295/files/M210C_CXDL_5S_20250610_1.pdf?v=1760425383&ref=zitakzlo"
+        },
+        {
+          "label": "Yose Power A3/A3pro replacement battery, holder exclusion and FAQ; checked December 8, 2026",
+          "url": "https://yosepower.com/products/36v-rear-li-ion-battery-wall-e-phylion-e-bike?ref=zitakzlo"
+        },
+        {
+          "label": "Yose Power M210C replacement display, compatibility and delivery FAQ; checked December 8, 2026",
+          "url": "https://yosepower.com/products/m210c-display-only-compatible-with-yose-power-a3-a3pro-motor-kits?ref=zitakzlo"
+        },
+        {
+          "label": "Yose Power FAQ: warehouse statement, broad certification and returns; checked December 8, 2026",
+          "url": "https://yosepower.com/pages/faqs?ref=zitakzlo"
+        },
+        {
+          "label": "Yose Power warranty: purchase clock, inspection, shipping, storage and exclusions; checked December 8, 2026",
+          "url": "https://yosepower.com/pages/warranty?ref=zitakzlo"
+        },
+        {
+          "label": "Yose Power refund policy: 30-day clock, unused condition, shipping and sale items; checked December 8, 2026",
+          "url": "https://yosepower.com/policies/refund-policy?ref=zitakzlo"
+        },
+        {
+          "label": "Yose Power returns: seven-day post-confirmation clock and defect labels; checked December 8, 2026",
+          "url": "https://yosepower.com/pages/returns?ref=zitakzlo"
+        },
+        {
+          "label": "Yose Power shipping: dispatch, delivery estimates and destination check; checked December 8, 2026",
+          "url": "https://yosepower.com/pages/shipping?ref=zitakzlo"
+        },
+        {
+          "label": "Yose Power battery safety: charging location and original charger; checked December 8, 2026",
+          "url": "https://yosepower.com/blogs/news/power-up-safely-your-essential-guide-to-e-bike-battery-safety?ref=zitakzlo"
+        },
+        {
+          "label": "CPSC micromobility guidance: attended charging and compatible equipment; checked December 8, 2026",
+          "url": "https://www.cpsc.gov/Safety-Education/Safety-Education-Centers/Micromobility-Information-Center"
+        },
+        {
+          "label": "Yose Power affiliate program: materials, not blanket photo permission; checked December 8, 2026",
+          "url": "https://yosepower.com/pages/affiliate-marketing?ref=zitakzlo"
+        },
+        {
+          "label": "Yose Power terms: copying requires permission and prices can change; checked December 8, 2026",
+          "url": "https://yosepower.com/pages/terms-and-conditions?ref=zitakzlo"
+        }
+      ]
+    }
+  ]
+}
