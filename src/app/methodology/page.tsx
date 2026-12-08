@@ -21,9 +21,9 @@ const FALLBACK_SECTIONS: { title: string; body: string[] }[] = [
     ],
   },
   {
-    title: "2 · Two names on every review",
+    title: "2 · Named authorship and review",
     body: [
-      "Every review has a named author who does the research-and-reasoning and a second editor who verifies the claims against the cited sources. Both names appear on the page. If we can't put two names behind a piece, it doesn't run as a review.",
+      "Every article carries a named author who does the research and reasoning. Where a review has been checked by a second editor against the cited sources, we identify that reviewer on the page.",
     ],
   },
   {

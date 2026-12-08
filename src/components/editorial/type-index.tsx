@@ -11,7 +11,7 @@ import Link from "next/link";
 const intros: Record<string, { title: string; deck: string }> = {
   review: {
     title: "Reviews",
-    deck: "One product, tested properly: the score, the breakdown, the trade-offs, and who should buy it instead. Every review links to the methodology behind it.",
+    deck: "One product, examined on its published specs, policies and real trade-offs: the score, the breakdown and who should buy it instead. Every review links to the methodology behind it.",
   },
   roundup: {
     title: "Best picks",

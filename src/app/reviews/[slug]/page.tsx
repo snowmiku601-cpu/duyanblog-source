@@ -100,7 +100,7 @@ export default async function ReviewPage({ params }: Params) {
       <ArticleHeader article={article} />
 
       <div className="mx-auto grid max-w-6xl gap-10 px-4 py-10 lg:grid-cols-12 lg:px-6">
-        <div className="space-y-8 lg:col-span-8">
+        <div className="min-w-0 space-y-8 lg:col-span-8">
           {article.heroImage && (
             <figure className="overflow-hidden rounded-md border border-border">
               <div className="relative aspect-[16/9] bg-muted">
