@@ -65,6 +65,7 @@ server.log
 
 # scratch dir (evidence captures with dates, disposable)
 /_scratch/
+/tmp/
 
 # Claude Code workspace configuration (local machine state, never shared)
 # settings.local.json holds machine-specific permissions — do not commit it.
