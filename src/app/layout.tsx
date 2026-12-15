@@ -54,6 +54,12 @@ export default function RootLayout({
 }: Readonly<{ children: React.ReactNode }>) {
   return (
     <html lang="en" suppressHydrationWarning data-scroll-behavior="smooth">
+      <head>
+        <meta
+          name="impact-site-verification"
+          {...({ value: "057243c6-e234-4773-b3fe-ea1156a477dd" } as Record<string, string>)}
+        />
+      </head>
       <body
         className={`${fraunces.variable} ${inter.variable} font-sans antialiased bg-background text-foreground min-h-screen flex flex-col`}
       >
