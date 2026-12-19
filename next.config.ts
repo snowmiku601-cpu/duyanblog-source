@@ -117,6 +117,69 @@ const nextConfig: NextConfig = {
         pathname: "/cdn/shop/files/E-BikeConversionKit36V250W28RearCassetteMotorKitwith36V7AhBottleBatterySamungCellandIntegratedTorquePASSensorModelA3pro-1.jpg",
         search: "?v=1747471387&width=600",
       },
+      {
+        // BERNY AMT163MS-B1 thumbnail only.
+        // Owner-reported authorization confirmed 2026-12-19 (no written license claimed).
+        protocol: "https",
+        hostname: "cdn.shopify.com",
+        port: "",
+        pathname: "/s/files/1/0574/1333/7297/files/AMT163MS-B1.webp",
+        search: "?v=1742191075&width=600",
+      },
+      {
+        // SVBONY SV580 OTA thumbnail only.
+        // Owner-reported authorization confirmed 2026-12-19 (no written license claimed).
+        protocol: "https",
+        hostname: "res.svbony.com",
+        port: "",
+        pathname: "/s_file/20260911/1_20260911174446_0638.webp",
+        search: "",
+      },
+      {
+        // WTFudge UK Pick 1 thumbnail only.
+        // Owner-reported authorization confirmed 2026-12-19 (no written license claimed).
+        protocol: "https",
+        hostname: "cdn.shopify.com",
+        port: "",
+        pathname: "/s/files/1/1125/2694/files/IMG_7160.jpg",
+        search: "?v=1793864530&width=600",
+      },
+      {
+        // WTFudge UK Pick 2 thumbnail only.
+        // Owner-reported authorization confirmed 2026-12-19 (no written license claimed).
+        protocol: "https",
+        hostname: "cdn.shopify.com",
+        port: "",
+        pathname: "/s/files/1/1125/2694/products/image_8a4b58dd-db17-4381-a2eb-0644dc5e59dd.jpg",
+        search: "?v=1636034123&width=600",
+      },
+      {
+        // WTFudge UK Pick 3 thumbnail only.
+        // Owner-reported authorization confirmed 2026-12-19 (no written license claimed).
+        protocol: "https",
+        hostname: "cdn.shopify.com",
+        port: "",
+        pathname: "/s/files/1/1125/2694/products/image_07bbbcf9-c284-4c3b-8e4c-8b575f76ccb6.jpg",
+        search: "?v=1635633125&width=600",
+      },
+      {
+        // WTFudge UK Pick 4 thumbnail only.
+        // Owner-reported authorization confirmed 2026-12-19 (no written license claimed).
+        protocol: "https",
+        hostname: "cdn.shopify.com",
+        port: "",
+        pathname: "/s/files/1/1125/2694/files/15EC42A8-071B-437D-BFF5-6EB72F848EAB.jpg",
+        search: "?v=1758902893&width=600",
+      },
+      {
+        // WTFudge UK Pick 5 thumbnail only.
+        // Owner-reported authorization confirmed 2026-12-19 (no written license claimed).
+        protocol: "https",
+        hostname: "cdn.shopify.com",
+        port: "",
+        pathname: "/s/files/1/1125/2694/files/028D0E7B-2800-4200-8C86-7D8397A603E0.jpg",
+        search: "?v=1789375340&width=600",
+      },
     ],
   },
   async headers() {
