@@ -1,0 +1,394 @@
+{
+  "type": "review",
+  "slug": "svbony-sv580-astrograph-review",
+  "title": "SVBONY SV580 80mm f/4.5 Astrograph review: optics and gaps",
+  "deck": "SVBONY's SV580 80mm f/4.5 Petzval APO specifications and policies checked December 19, 2026 pair an ambitious full-frame imaging train with unpublished OTA weight, box contents and manuals.",
+  "tldr": "At $1,699.99 USD for the OTA configuration (SKU F9395B), the SVBONY SV580 combines an 80 mm aperture, 360 mm focal length, f/4.5 sextuplet Petzval APO layout, full-frame coverage, 55 mm back focus, 360-degree CAA rotator and M48/M54 camera threads. Before buying, astrophotographers must resolve major documentation omissions: SVBONY does not publish OTA weight, an explicit box checklist or any downloadable manual on the product page, and shipping timelines differ between the product page and its Hong Kong shipping policy. Confirm payload weight, carrying-case inclusion and DHL remote-area fees in writing first.",
+  "categoryId": "tech",
+  "status": "draft",
+  "publishedAt": null,
+  "lastReviewedAt": "2026-12-19T00:00:00.000Z",
+  "isDemo": false,
+  "authorSlug": "duyan",
+  "authorByline": "Duy An Tran",
+  "reviewerSlug": null,
+  "heroImage": "/images/articles/svbony-sv580-astrograph-review/hero-svbony-review.jpg",
+  "heroAlt": "SVBONY SV580 80mm f/4.5 Petzval APO astrograph optical tube assembly on a warm paper background",
+  "heroCredit": "Official SVBONY photo; cutout by Duyan Blog.",
+  "readingMinutes": 15,
+  "tags": [
+    "Astrographs",
+    "Telescopes",
+    "Astrophotography",
+    "SVBONY"
+  ],
+  "scores": [
+    {
+      "label": "Optical design and full-frame coverage",
+      "score": 8.5,
+      "weight": 3,
+      "note": "80 mm f/4.5 sextuplet Petzval APO with two ED elements, FCD100 Super ED claim, FMC coatings, full-frame circle and 55 mm back focus; no raw optical test data published.",
+      "order": 0
+    },
+    {
+      "label": "Mechanical train, focuser and rotation",
+      "score": 8,
+      "weight": 3,
+      "note": "Fine-thread helical focuser, reserved EAF bracket, 360-degree graduated CAA, M93/M76/M54/M48 threads, built-in 2-inch filter thread and 254 mm Vixen dovetail are well specified.",
+      "order": 1
+    },
+    {
+      "label": "Documentation, weight and kit clarity",
+      "score": 5,
+      "weight": 2,
+      "note": "OTA weight and full box contents are unpublished, case inclusion is not stated in text, and the Relevant Documents tab explicitly shows zero manuals available.",
+      "order": 2
+    },
+    {
+      "label": "Value for full-frame imaging specs",
+      "score": 7.5,
+      "weight": 2,
+      "note": "$1,699.99 USD is competitive on paper for a fast 80 mm full-frame Petzval OTA, assuming mount, camera, guide kit and optional SV242 EAF are budgeted separately.",
+      "order": 3
+    },
+    {
+      "label": "Shipping, returns and warranty terms",
+      "score": 5.5,
+      "weight": 2,
+      "note": "Delivery claims vary across pages, Hong Kong DHL shipping carries an ~$30 USD remote fee, box-damage claims allow 3 days, and warranty return postage is buyer-paid.",
+      "order": 4
+    }
+  ],
+  "blocks": [
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "How we reviewed this — and what we did not do",
+      "text": "This is documented research from the official SVBONY SV580 product page, structured JSON-LD, gallery diagrams and published shipping and return policies checked December 19, 2026. We did zero hands-on, bench interferometry, star-field, tilt, chromatic-aberration or autofocus testing. Scores reflect editorial judgment on published optical and mechanical specifications, missing documentation and purchase terms, not measured corner star shapes. Merchant links and source citations carry our referral code, and purchases may earn us a commission. Prices and stock can change. Read our [methodology](/methodology) and [affiliate disclosure](/affiliate-disclosure)."
+    },
+    {
+      "type": "paragraph",
+      "text": "Cover image: the SVBONY SV580 80 mm f/4.5 Petzval APO optical tube assembly (SKU F9395B) with tube rings, carrying handle and Vixen-style dovetail plate, isolated from the official transparent-background gallery image onto a warm paper canvas. This is an edited official product image, not a field-testing photograph. OWNER-REPORTED AUTHORIZATION was confirmed December 19, 2026; no written license, named signer or independent legal clearance is claimed. An approved affiliate partnership is not an image license."
+    },
+    {
+      "type": "stats",
+      "items": [
+        {
+          "value": "80 mm / 360 mm",
+          "label": "Aperture and focal length, per SVBONY spec"
+        },
+        {
+          "value": "f/4.5",
+          "label": "Focal ratio, per SVBONY spec"
+        },
+        {
+          "value": "6 elements (2 ED)",
+          "label": "Sextuplet Petzval APO, per SVBONY spec"
+        },
+        {
+          "value": "55 mm",
+          "label": "Back focus, per SVBONY spec"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "The short version"
+    },
+    {
+      "type": "paragraph",
+      "text": "The **SVBONY SV580** is a dedicated deep-sky imaging telescope — not a visual beginner scope with eyepieces and a tripod. At **$1,699.99 USD** for the **OTA** variant (**SKU F9395B**, internal product ID **1000822**), it packs a fast **80 mm f/4.5** optical formula (**360 mm focal length**) built around a **sextuplet Petzval APO** lens train with two ED elements, full-frame sensor coverage, a built-in flattener at **55 mm back focus**, a **360-degree Camera Angle Adjuster (CAA)** and both **M48 and M54** camera threads."
+    },
+    {
+      "type": "paragraph",
+      "text": "On December 19, 2026, the official SVBONY product page displayed **In Stock**, an available OTA swatch, an active Add To Cart control and Product JSON-LD matching **$1,699.99 USD** and `InStock`. That is a dated page capture, not reserved inventory. What holds this review back from a higher score is not the optical brief — it is what SVBONY left off the page: **no published OTA weight**, **no itemized box checklist**, and an empty documents tab with **zero user manuals**. The store button below opens SVBONY's shared storefront, where you search or select SKU F9395B."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Who should consider it, and who should wait"
+    },
+    {
+      "type": "paragraph",
+      "text": "Consider the SV580 if you already run an equatorial or harmonic-drive imaging mount, an astronomical or mirrorless camera (APS-C or full-frame), and a guiding setup, and you want a wide-field **360 mm f/4.5** astrograph that eliminates external field-flattener spacing guesswork. The dual **M54 and M48** camera threads, built-in **2-inch filter thread** and **254 mm Vixen-style dovetail plate** give experienced imagers clean mechanical attachment points straight out of the specification sheet."
+    },
+    {
+      "type": "paragraph",
+      "text": "Wait if you are shopping for a visual stargazing telescope (no eyepiece, star diagonal, finder optics or tripod thread is supplied or documented), if your mount sits near its payload ceiling and requires a confirmed OTA weight before purchasing, or if you need a full mechanical drawing and back-focus spacing diagram prior to ordering adapters. You can compare how we audit technical hardware gaps across our [review index](/reviews) or browse wider gear coverage in the [Tech section](/tech)."
+    },
+    {
+      "type": "prosCons",
+      "title": "The trade-offs, plainly",
+      "pros": [
+        "Fast 80 mm f/4.5 sextuplet Petzval APO design (360 mm focal length, six elements with two ED elements) supports full-frame sensors with a built-in flattener.",
+        "Standardized 55 mm back focus, dual M48 and M54 camera threads, built-in 2-inch filter thread and M93 × 1 objective filter thread simplify imaging trains.",
+        "360-degree stepless CAA rotator with graduated scale, 254 mm Vixen dovetail, top metal handle and reserved EAF bracket cover key astrophotography ergonomics."
+      ],
+      "cons": [
+        "OTA net weight and loaded tube-ring weight are not published on the product page, complicating mount payload planning.",
+        "No itemized packing list is published in text and the Relevant Documents section states zero manuals or drawings are available.",
+        "Electronic auto focuser is not included (official imagery explicitly notes SV242 EAF Not Included), and no visual accessories or tripod mount exist.",
+        "Shipping windows conflict between 3–7 or 4–9 business days on product/FAQ copy and Hong Kong DHL 7–15 days (>2 kg) in the Shipping Policy, plus an ~$30 USD remote-area fee.",
+        "Transit box-damage claims require photo proof within 3 days of receipt, warranty return shipping is buyer-paid, and the linked warranty URL was not present on the product page."
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Optical and mechanical anatomy: six zones of the SV580"
+    },
+    {
+      "type": "image",
+      "src": "/images/articles/svbony-sv580-astrograph-review/anatomy-svbony-optics.jpg",
+      "alt": "Annotated optical and mechanical anatomy diagram of the SVBONY SV580 80mm f/4.5 Petzval APO astrograph detailing objective threads, dovetail, carrying handle, helical focuser, 360-degree CAA rotator and M48/M54 camera train",
+      "caption": "SVBONY SV580 optical and mechanical anatomy across six documented zones checked December 19, 2026. All specifications reflect SVBONY's official product records, not bench measurements.",
+      "credit": "Official SVBONY photo; anatomy diagram by Duyan Blog."
+    },
+    {
+      "type": "paragraph",
+      "text": "Reading the **SV580** from objective to camera flange clarifies why Petzval astrographs cost more than doublet or triplet refractors of the same aperture. At the front sits an **80 mm clear aperture** with a **360 mm focal length** (**f/4.5**) and an **M93 × 1 objective filter thread**. SVBONY describes a **sextuplet Petzval APO** layout — six lens elements including **two ED elements**, with feature copy naming an **FCD100 Super ED** glass element and **FMC broadband coatings**. Because the rear optical group acts as an integrated field flattener, imagers work around a fixed **55 mm back focus** rather than shimming an external flattener by fractions of a millimeter. SVBONY does not publish glass-melt certificates, independent star-field corner metrics or coating transmission graphs, so optical performance remains manufacturer-claimed rather than lab-verified."
+    },
+    {
+      "type": "paragraph",
+      "text": "Moving down the black-anodized, sandblasted barrel (**M76 × 1 main tube thread**), dual tube rings clamp onto a long **254 mm Vixen-style dovetail plate** that provides generous fore-and-aft balance travel when hanging a heavy cooled full-frame camera and filter wheel off the back. Up top, official photography shows a rigid **metal carrying handle** plus a **side Vixen-style finder/guide shoe** for a guide scope or mini PC bracket. No standard camera-tripod thread is documented; plan on a Vixen saddle mount."
+    },
+    {
+      "type": "paragraph",
+      "text": "At the rear, SVBONY uses a **fine-thread helical focusing mechanism** paired with a **360-degree stepless Camera Angle Adjuster (CAA)** marked with a graduated scale for framing nebulae without re-squaring the rings. Official product visuals also highlight a reserved mounting interface for an electronic focuser — explicitly stamped **SV242 EAF Not Included**. That honest label matters: if you run unattended automated focus routines overnight, add an EAF and bracket confirmation to your total project cost."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Camera interfaces, retracted footprint and what is unpublished"
+    },
+    {
+      "type": "image",
+      "src": "/images/articles/svbony-sv580-astrograph-review/detail-svbony-kit.jpg",
+      "alt": "Technical detail panel of the SVBONY SV580 showing M48 and M54 dual camera interface, 55 mm back focus, retracted 114 by 365 mm optical tube dimensions and 530 by 380 by 230 mm carrying case",
+      "caption": "Left: dual M48 and M54 camera interface and 55 mm back focus. Right: Φ114 × 365 mm retracted tube and 530 × 380 × 230 mm case shown in official visuals (confirm case inclusion in SKU F9395B).",
+      "credit": "Official SVBONY images; technical panel by Duyan Blog."
+    },
+    {
+      "type": "paragraph",
+      "text": "The SV580's rear adapter specification is well thought out on paper. Including both **M54** (preferred for minimizing vignetting on 36 × 24 mm full-frame sensors) and **M48** camera threads alongside a **built-in 2-inch filter thread** removes the immediate hunt for custom step-down rings. Retracted tube dimensions are published at **Φ114 × 365 mm**, making the optical tube compact enough for dark-site road trips. Official imagery also illustrates a fitted hard-shell or padded **530 × 380 × 230 mm carrying case**."
+    },
+    {
+      "type": "paragraph",
+      "text": "Here is where careful pre-order verification pays off. Despite displaying the carrying case in gallery graphics, SVBONY's captured product page **does not publish an itemized In-the-Box list**, **does not publish the OTA's weight in kilograms or pounds**, and explicitly reads **\"There are currently no documents available for this product\"** inside its Relevant Documents tab. Waterproofing or environmental sealing is not stated either — do not infer weatherproofing from outdoor astrophotography imagery. Before paying **$1,699.99 USD**, email SVBONY support citing SKU **F9395B** to confirm exact OTA weight (with rings and dovetail), whether the 530 × 380 × 230 mm case ships inside the OTA box, and the exact thread-to-sensor back-focus drawing."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Verified specifications and policy checks"
+    },
+    {
+      "type": "table",
+      "caption": "SVBONY SV580 OTA (SKU F9395B); official product page and policies checked December 19, 2026. Specifications are SVBONY's claims, not our measurements.",
+      "head": [
+        "Item",
+        "Published record",
+        "What it means before checkout"
+      ],
+      "rows": [
+        [
+          "Exact identity",
+          "SVBONY SV580 80mm f/4.5 Petzval APO Super ED Full-Frame Astrograph; variant OTA; SKU F9395B; product ID 1000822",
+          "Optical Tube Assembly only. Camera bundles and electronic focusers are separate purchases."
+        ],
+        [
+          "Price and stock",
+          "$1,699.99 USD; product page shows In Stock, available OTA swatch and Add To Cart; JSON-LD shows InStock",
+          "Dated storefront capture from December 19, 2026, not a completed cart hold; verify live checkout price and stock."
+        ],
+        [
+          "Aperture and focal length",
+          "80 mm clear aperture; 360 mm focal length; f/4.5 focal ratio",
+          "Fast wide-field imaging format. Field of view depends on your camera sensor size; no visual magnification applies."
+        ],
+        [
+          "Optical formula",
+          "Sextuplet Petzval APO (6 elements, including 2 ED elements); feature copy names FCD100 Super ED and FMC broadband coating",
+          "Built-in flattener eliminates external reducer spacing chase, but no independent spot diagram or optical report was verified."
+        ],
+        [
+          "Image circle and back focus",
+          "Full-frame supported (44 mm class shown in official graphics); 55 mm back focus",
+          "Confirm exact adapter reference plane for 55 mm back focus with support before ordering custom spacers."
+        ],
+        [
+          "Dimensions and finish",
+          "Φ114 × 365 mm (fully retracted); black anodized and sandblasted finish",
+          "Compact travel length retracted. Extended dew-shield length is not stated in the specification table."
+        ],
+        [
+          "Focusing and rotation",
+          "Threaded (helical) focusing; 360-degree stepless Camera Angle Adjuster with graduated scale; reserved EAF mount",
+          "Official imagery explicitly labels SV242 EAF Not Included. Confirm compatible EAF couplers if automating focus."
+        ],
+        [
+          "Thread interfaces",
+          "Objective M93 × 1; main tube M76 × 1; camera adapters M48 and M54; built-in 2-inch filter thread",
+          "Full-frame cameras generally benefit from the wider M54 path to limit mechanical vignetting."
+        ],
+        [
+          "Mounting hardware",
+          "254 mm Vixen-style dovetail plate; top metal handle and side Vixen finder shoe pictured",
+          "No 1/4-inch or 3/8-inch photo tripod socket is documented; use a Vixen equatorial or alt-az imaging saddle."
+        ],
+        [
+          "Weight and sealing",
+          "OTA net weight not published; waterproofing or IP rating not stated on product page",
+          "Get exact OTA mass with rings and dovetail in writing before matching it to a compact harmonic or portable mount."
+        ],
+        [
+          "Box list and manuals",
+          "No itemized box checklist in page text; Relevant Documents tab states no documents are currently available",
+          "Gallery shows a 530 × 380 × 230 mm carrying case; confirm in writing whether the case is included with SKU F9395B."
+        ],
+        [
+          "Shipping dispatch and transit",
+          "Product/FAQ mentions 3–7 or 4–9 business days; Shipping Policy cites Hong Kong dispatch, DHL 7–15 days (>2 kg)",
+          "Under-2 kg options run 15–45 days; in-stock orders ship next business day. Confirm actual carrier and transit estimate at checkout."
+        ],
+        [
+          "Remote-area fees",
+          "Shipping Policy states DHL remote-area addresses incur an extra fee of about $30 USD",
+          "Shipping preview only appears after entering your full address in checkout; check for remote surcharges before paying."
+        ],
+        [
+          "DOA and transit damage",
+          "30-day DOA quality inspection and replacement; 3-day photo window for outer-package deformation or damage",
+          "Inspect the shipping carton immediately on arrival and photograph any crushing or impact within 3 days with proof of receipt."
+        ],
+        [
+          "Warranty returns",
+          "Normal warranty repair or replacement requires the user to pay return shipping; links separate Warranties-Guarantee page",
+          "Dedicated warranty terms page was not captured here; request full warranty duration and optical coverage details before checkout."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Shipping contradictions and the 3-day parcel check"
+    },
+    {
+      "type": "paragraph",
+      "text": "SVBONY's delivery language shifts depending on which page you read. Product-page copy references **4–9 business days** expedited shipping and homepage FAQ copy mentions **3–7 business days** usual delivery, while structured Product JSON-LD lists a `0.00 USD` shipping rate across multiple regions. The governing `/pages/shipping` policy tells a different story: SVBONY ships globally from **Hong Kong, China**, uses **DHL (7–15 days)** for parcels over 2 kg, takes 15–25 days expedited or 25–45 days economy below 2 kg, and warns that **DHL remote-area addresses pay an extra remote fee of about $30 USD**. Never rely on structured-data snippets as a free-shipping guarantee; always inspect the live checkout quote for your exact postal code."
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Photograph the outer carton within 3 days of delivery",
+      "text": "Under SVBONY's official Return and Exchange Policy, **Dead on Arrival (DOA) quality problems** must be reported within **30 days of receipt** with invoice and evidence for inspection and replacement, while **outer-package transportation damage** (deformation, bubbling or crushing) requires submitting photos of the outer box and proof of receipt within **3 days**. For standard warranty repairs or replacements later on, the buyer pays return shipping."
+    },
+    {
+      "type": "paragraph",
+      "text": "One more operational detail: SVBONY's Return Policy directs buyers to a separate warranty page (`/Warranties-Guarantee`) that was not linked in the product specifications or captured in this check, and notes that orders cannot have their delivery address changed after dispatch. Just as we recommend confirming missing documentation before buying high-ticket hardware like the [VITILAN H5 electric bike](/reviews/vitilan-h5-dual-motor-electric-bike-review), getting SVBONY's written confirmation on box contents, warranty duration and courier terms takes one email and protects a **$1,699.99 USD** optical purchase."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "How the score is built"
+    },
+    {
+      "type": "paragraph",
+      "text": "These scores are editorial judgments on the documented astrograph and purchase terms using [our weighted scoring method](/methodology). Optical design and full-frame coverage is 8.5 × 3; mechanical train, focuser and rotation 8.0 × 3; documentation, weight and kit clarity 5.0 × 2; value for full-frame imaging specs 7.5 × 2; shipping, returns and warranty terms 5.5 × 2. The weighted numerator is **85.5**, divided by total weight **12**: **85.5/12 = 7.125**, displayed as **7.1/10**. Optical design and mechanical interfaces carry the largest weights because full-frame illumination, Petzval flatness and rigid threading define an astrograph's core job, while unpublished weight, missing manuals and shipping-policy friction pull the final score down. No score here is a star-field, tilt or transmission test result."
+    },
+    {
+      "type": "pick",
+      "rank": 1,
+      "name": "SVBONY SV580 80mm f/4.5 Petzval APO Astrograph — OTA",
+      "badge": "The reviewed optical tube",
+      "url": "https://www.svbony.com/?ref=NGUYENTHIDUYAN",
+      "imageUrl": "https://res.svbony.com/s_file/20260911/1_20260911174446_0638.webp",
+      "blurb": "SV580 OTA, SKU F9395B (product ID 1000822), listed at $1,699.99 USD and In Stock on December 19, 2026. Documented highlights include an 80 mm aperture, 360 mm focal length, f/4.5 sextuplet Petzval APO design (6 elements / 2 ED), full-frame image circle, 55 mm back focus, helical focuser, 360-degree CAA, M48/M54 adapters, built-in 2-inch filter thread and 254 mm Vixen dovetail. OTA weight, box checklist and manuals are unpublished; SV242 EAF is not included. This button opens SVBONY's shared storefront; locate SV580 (SKU F9395B) and confirm case inclusion, weight, shipping fees and warranty terms before payment."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Should you buy the SVBONY SV580?"
+    },
+    {
+      "type": "paragraph",
+      "text": "On paper, the **SVBONY SV580** ticks nearly every hardware box deep-sky imagers ask for at **$1,699.99 USD**: fast **f/4.5** speed, **80 mm** aperture, integrated full-frame Petzval flattening at **55 mm back focus**, dual **M54/M48** camera interfaces and a graduated **360-degree CAA**. If you already own a capable equatorial mount and cooled camera, those mechanical specifications make it a serious candidate for wide-field emission nebulae and galaxy mosaics."
+    },
+    {
+      "type": "paragraph",
+      "text": "Hold payment until SVBONY support confirms three missing facts in writing: total OTA weight with rings and dovetail, exact box contents (specifically whether the pictured 530 × 380 × 230 mm carrying case is included), and full warranty plus back-focus documentation. If you want a visual observing kit out of the box, pass — this is a pure imaging optical tube."
+    },
+    {
+      "type": "faq",
+      "title": "Questions to settle before checkout",
+      "items": [
+        {
+          "q": "Can I use the SVBONY SV580 for visual stargazing right out of the box?",
+          "a": "No. The SV580 OTA (SKU F9395B) is documented as an imaging astrograph with M48 and M54 camera threads and 55 mm back focus. No eyepiece, star diagonal, visual back, finder scope or tripod mount is supplied or documented on the product page."
+        },
+        {
+          "q": "How much does the SV580 OTA weigh for mount payload planning?",
+          "a": "SVBONY did not publish the OTA weight on the captured product page as of December 19, 2026. Because mount stability depends on total imaging-train mass, email SVBONY support for the exact tube, rings and dovetail weight before matching it to a compact harmonic or portable mount."
+        },
+        {
+          "q": "Is the SV242 Electronic Auto Focuser included with SKU F9395B?",
+          "a": "No. Official SV580 gallery graphics show a reserved mounting position for an electronic focuser and explicitly note SV242 EAF Not Included. Budget separately for an EAF if you want automated focus routines."
+        },
+        {
+          "q": "Does the $1,699.99 USD OTA include the 530 × 380 × 230 mm carrying case?",
+          "a": "Official gallery images depict a 530 × 380 × 230 mm carrying case, but the captured product page does not publish a written In-the-Box checklist. Confirm carrying-case and adapter inclusion in writing before placing your order."
+        },
+        {
+          "q": "Do I need an external field flattener for a full-frame camera?",
+          "a": "SVBONY specifies a sextuplet Petzval APO optical design with full-frame sensor support and 55 mm back focus, meaning flattening is built into the six-element tube rather than requiring a separate flattener. Request a mechanical back-focus diagram from support because no PDF manual was published on the product page."
+        },
+        {
+          "q": "What camera threads and filters fit the SV580?",
+          "a": "The specification table lists M48 and M54 camera adapter threads, an M76 × 1 main tube thread and an M93 × 1 objective filter thread, while feature text describes a built-in 2-inch filter thread. Full-frame imagers typically favor M54 threading to minimize mechanical vignetting."
+        },
+        {
+          "q": "How long does SVBONY shipping take, and could extra DHL fees apply?",
+          "a": "Product and FAQ copy cite 3–7 or 4–9 business days, but SVBONY's official Shipping Policy states worldwide dispatch from Hong Kong with DHL taking 7–15 days for parcels over 2 kg (and slower economy/expedited tiers under 2 kg). If DHL classifies your address as remote, the policy states an additional fee of about $30 USD applies."
+        },
+        {
+          "q": "What are the deadlines if the SV580 arrives damaged or defective?",
+          "a": "SVBONY's Return and Exchange Policy requires outer-package transit-damage photos and proof of receipt within 3 days of delivery, and Dead on Arrival quality reports within 30 days of receipt for inspection and replacement. For normal warranty repairs or replacements, the buyer bears return shipping costs."
+        }
+      ]
+    },
+    {
+      "type": "sources",
+      "title": "Sources checked December 19, 2026",
+      "items": [
+        {
+          "label": "Duyan Blog methodology and weighted scoring; checked December 19, 2026",
+          "url": "/methodology"
+        },
+        {
+          "label": "SVBONY official storefront and homepage SV580 feature; checked December 19, 2026",
+          "url": "https://www.svbony.com/?ref=NGUYENTHIDUYAN"
+        },
+        {
+          "label": "SVBONY SV580 80mm f/4.5 Petzval APO product page, specs, SKU F9395B and JSON-LD; checked December 19, 2026",
+          "url": "https://www.svbony.com/products/sv580-80mm-f4-5-petzval-apo-full-frame-astrograph?ref=NGUYENTHIDUYAN"
+        },
+        {
+          "label": "SVBONY Shipping Policy — Hong Kong dispatch, DHL transit windows and remote-area fee; checked December 19, 2026",
+          "url": "https://www.svbony.com/pages/shipping?ref=NGUYENTHIDUYAN"
+        },
+        {
+          "label": "SVBONY Return and Exchange Policy — 30-day DOA, 3-day transit damage window and buyer warranty postage; checked December 19, 2026",
+          "url": "https://www.svbony.com/pages/return-exchange-policy?ref=NGUYENTHIDUYAN"
+        },
+        {
+          "label": "SVBONY Terms of Service; checked December 19, 2026",
+          "url": "https://www.svbony.com/pages/terms-of-service?ref=NGUYENTHIDUYAN"
+        },
+        {
+          "label": "SVBONY Privacy Policy; checked December 19, 2026",
+          "url": "https://www.svbony.com/pages/privacy-policy?ref=NGUYENTHIDUYAN"
+        }
+      ]
+    }
+  ]
+}
