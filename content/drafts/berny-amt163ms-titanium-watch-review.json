@@ -1,0 +1,413 @@
+{
+  "type": "review",
+  "slug": "berny-amt163ms-titanium-watch-review",
+  "title": "BERNY AMT163MS Titanium Field Watch review: specs and terms",
+  "deck": "BERNY's AMT163MS titanium automatic specifications and return terms checked December 19, 2026 pair an unusually complete 90 g hardware sheet with a strict 24-hour defect reporting window.",
+  "tldr": "At $148.99 USD for the White / Orange configuration, the BERNY AMT163MS pairs a titanium case and bracelet, a 90 g net watch weight, an AR-coated sapphire crystal, 10 ATM water resistance and a Miyota 8215 automatic movement. Its published trade-offs sit in documentation and post-delivery rules: BERNY does not specify titanium grade or crown lock style, states a 24-hour window to claim seller-paid defect returns and leaves international duties to the buyer. Confirm sizing against its 190 mm maximum wearable length and inspect the watch on arrival before cutting tags.",
+  "categoryId": "travel",
+  "status": "draft",
+  "publishedAt": null,
+  "lastReviewedAt": "2026-12-19T00:00:00.000Z",
+  "isDemo": false,
+  "authorSlug": "duyan",
+  "authorByline": "Duy An Tran",
+  "reviewerSlug": null,
+  "heroImage": "/images/articles/berny-amt163ms-titanium-watch-review/hero-berny-review.jpg",
+  "heroAlt": "BERNY AMT163MS automatic titanium field watch in White and Orange on a warm paper background",
+  "heroCredit": "Official BERNY photo; cutout by Duyan Blog.",
+  "readingMinutes": 15,
+  "tags": [
+    "Field watches",
+    "Titanium watches",
+    "Automatic watches",
+    "BERNY"
+  ],
+  "scores": [
+    {
+      "label": "Case, crystal and water rating",
+      "score": 8,
+      "weight": 3,
+      "note": "Titanium case and bracelet, AR-coated sapphire crystal, solid caseback and 10 ATM rating are published; titanium grade, surface hardening and crown lock style are not specified.",
+      "order": 0
+    },
+    {
+      "label": "Movement and service documentation",
+      "score": 7,
+      "weight": 3,
+      "note": "Miyota 8215 21-jewel automatic is named on the page and engraved on the caseback; BERNY does not publish daily accuracy, power reserve or a linked AMT163MS service manual.",
+      "order": 1
+    },
+    {
+      "label": "Sizing, bracelet and legibility",
+      "score": 7.5,
+      "weight": 2,
+      "note": "40.5 mm diameter, 47 mm lug-to-lug, 12.0 mm thickness, 20 mm lugs and 90 g net weight are clear; 190 mm maximum wearable length can exclude larger wrists.",
+      "order": 2
+    },
+    {
+      "label": "Value for the stated hardware",
+      "score": 7.5,
+      "weight": 2,
+      "note": "White / Orange lists at $148.99 USD with titanium bracelet and sapphire crystal; compare-at $299.99 USD is only a reference figure and international buyers pay customs duties.",
+      "order": 3
+    },
+    {
+      "label": "Warranty, returns and duties clarity",
+      "score": 4.5,
+      "weight": 2,
+      "note": "Non-quality returns allow 30 calendar days at buyer expense, but seller-paid defect claims expire after 24 hours from delivery and the 1-Year Warranty badge lacks linked terms.",
+      "order": 4
+    }
+  ],
+  "blocks": [
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "How we reviewed this — and what we did not do",
+      "text": "This is documented research from the official BERNY AMT163MS product page, variant JS/JSON records and published shipping and refund policies checked December 19, 2026. We did zero hands-on, wear, timegrapher, pressure or lume-decay testing. Scores reflect editorial judgment on published specifications, omissions and purchase terms, not measured accuracy or durability. Merchant links and source citations carry our referral code, and purchases may earn us a commission. Prices, stock and optional promo codes can change. Read our [methodology](/methodology) and [affiliate disclosure](/affiliate-disclosure)."
+    },
+    {
+      "type": "paragraph",
+      "text": "Cover image: one BERNY AMT163MS automatic titanium field watch in White / Orange (SKU AMT163MS-B1) on a titanium bracelet, isolated from the official gallery photograph onto a warm paper background. This is an edited official product photograph, not a hands-on or wrist-test photograph. OWNER-REPORTED AUTHORIZATION was confirmed December 19, 2026; no written license, named signer or independent legal clearance is claimed. An approved affiliate partnership is not an image license."
+    },
+    {
+      "type": "stats",
+      "items": [
+        {
+          "value": "40.5 × 47 mm",
+          "label": "Diameter and lug-to-lug, per BERNY spec"
+        },
+        {
+          "value": "90 g",
+          "label": "Watch net weight, per BERNY spec"
+        },
+        {
+          "value": "Miyota 8215",
+          "label": "Automatic movement, per BERNY spec"
+        },
+        {
+          "value": "10 ATM (100 m)",
+          "label": "Water resistance, per BERNY spec"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "The short version"
+    },
+    {
+      "type": "paragraph",
+      "text": "The **BERNY AMT163MS** puts an unusual combination of published watch hardware into a **$148.99 USD** listing: a titanium case, a matching 20 mm titanium bracelet, an internal anti-reflective sapphire crystal, 10 ATM (100 m) water resistance and a **Miyota 8215** automatic movement at a listed **90 g** net weight. For travelers and everyday-carry buyers who want mechanical simplicity without the heft of a steel bracelet, the dimensions are disciplined at 40.5 mm wide, 47 mm lug-to-lug and 12.0 mm thick."
+    },
+    {
+      "type": "paragraph",
+      "text": "This review examines the exact **White / Orange** configuration, product **7585482571985**, variant **43482650575057**, SKU **AMT163MS-B1**. Captured Shopify JS, product JSON and rendered HTML on December 19, 2026 agree on **$148.99 USD** with availability **true**. The **$299.99 USD compare-at figure is a merchant reference price**, not an established retail selling history or guaranteed saving. The store button below opens BERNY's shared storefront, where you select the AMT163MS model and White / Orange option."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Who should consider it, and who should wait"
+    },
+    {
+      "type": "paragraph",
+      "text": "Consider the AMT163MS if you want a lightweight mechanical field watch on a full titanium bracelet, your wrist fits inside the published **190 mm maximum wearable length**, and you value sapphire glass and 10 ATM water resistance over a dressy case profile. Its 20 mm strap width also makes aftermarket nylon, rubber or leather straps straightforward if you prefer to rotate off the bracelet on hot trips."
+    },
+    {
+      "type": "paragraph",
+      "text": "Wait if your wrist exceeds 190 mm without confirmation of extra links, if you require a documented screw-down crown and hardened titanium coating before buying, or if you cannot inspect the watch within **24 hours of delivery** to preserve seller-paid defect returns. Buyers ordering outside the domestic fulfillment zone should also budget for import taxes and customs duties, which BERNY's shipping policy assigns to the consignee. You can compare how we weigh documented gear compromises across our [review index](/reviews) or browse related packing picks in the [Travel section](/travel)."
+    },
+    {
+      "type": "prosCons",
+      "title": "The trade-offs, plainly",
+      "pros": [
+        "Titanium case and matching 20 mm titanium bracelet keep the published net watch weight down to 90 g.",
+        "Internal AR-coated sapphire crystal, 10 ATM water resistance and a Miyota 8215 automatic movement sit together at $148.99 USD.",
+        "Compact 40.5 mm case diameter and 47 mm lug-to-lug span suit travel and daily wear without long overhanging lugs."
+      ],
+      "cons": [
+        "BERNY's refund policy limits seller-paid quality-issue return requests to 24 hours from logistics delivery.",
+        "Titanium alloy grade, hardened surface coating, crown lock mechanism and Miyota 8215 accuracy or power-reserve specs are not stated on the page.",
+        "Maximum wearable bracelet length is listed as 190 mm, which can exclude larger wrists unless extra links are confirmed.",
+        "International shipments make the buyer responsible for customs duties and taxes in addition to the checkout price.",
+        "The product page shows a 1-Year Warranty badge but does not link detailed warranty coverage or exclusion terms."
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Watch anatomy: eight hardware zones to inspect"
+    },
+    {
+      "type": "image",
+      "src": "/images/articles/berny-amt163ms-titanium-watch-review/anatomy-berny-watch.jpg",
+      "alt": "Annotated watch anatomy diagram of the BERNY AMT163MS showing sapphire crystal, super luminous field dial, 4:30 date window with red-tipped second hand, 40.5 mm titanium case, 20 mm titanium bracelet, 90 g weight, Miyota 8215 and 10 ATM rating",
+      "caption": "BERNY AMT163MS anatomy across eight documented zones from official specs checked December 19, 2026. Dimensions and materials are manufacturer claims, not our lab measurements.",
+      "credit": "Official BERNY photo; anatomy diagram by Duyan Blog."
+    },
+    {
+      "type": "paragraph",
+      "text": "Breaking a field watch into its physical zones makes the **AMT163MS** easier to evaluate before checkout. Up front, BERNY fits a **sapphire crystal with internal anti-reflective coating** over a white dial laid out with orange Arabic 12-hour numerals, an inner **24-hour military track**, a dedicated outer minute rail, orange-filled hour and minute hands, a **red-tipped second hand** and a circular **date window tucked at 4:30**. Placing the date at 4:30 keeps the 3 o'clock numeral intact so the field dial stays balanced at a glance."
+    },
+    {
+      "type": "paragraph",
+      "text": "Around the midcase, the **40.5 mm diameter** pairs with a **47 mm lug-to-lug distance** and **12.0 mm thickness**. For field-watch ergonomics, lug-to-lug matters more than case width alone because 47 mm stays inside the top surface of most medium wrists without overhang. The knurled crown sits at 3 o'clock without bulky guards; however, BERNY does not specify whether that crown is screw-down or push-pull, so confirm how the 10 ATM rating is sealed before swimming with it."
+    },
+    {
+      "type": "paragraph",
+      "text": "Inside the **solid screw-down caseback** runs the **Miyota 8215** automatic caliber, a widely serviced 21-jewel mechanical movement whose identity is corroborated by the caseback engraving (`AUTOMATIC 21 JEWELS`) in BERNY's official gallery. BERNY omits power-reserve hours, beat rate, hacking behavior and daily accuracy tolerance from the AMT163MS listing. We do not import third-party datasheet numbers as if BERNY warranted them on this specific watch; ask support if you need factory regulation targets."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Caseback, clasp, low-light lume and real wear weight"
+    },
+    {
+      "type": "image",
+      "src": "/images/articles/berny-amt163ms-titanium-watch-review/detail-berny-specs.jpg",
+      "alt": "Side-by-side detail of the BERNY AMT163MS solid titanium caseback, safety folding clasp and official studio luminous dial photograph with six verified specifications",
+      "caption": "Left: official view of the solid engraved titanium caseback and folding safety clasp. Right: official studio lume photo (not a timed overnight legibility test).",
+      "credit": "Official BERNY photos; comparison panel by Duyan Blog."
+    },
+    {
+      "type": "paragraph",
+      "text": "One practical catch in Shopify watch feeds is separating **watch weight** from **parcel weight**. In BERNY's product JSON and JS variant records, Shopify lists `weight: 220` grams — that is the boxed shipping weight used for freight calculations. The official specification block on the product page explicitly lists **Weight: 90 g** for the watch itself. That 90 g figure is the core appeal of pairing titanium with a full link bracelet, though we did not place a sample on a scale to verify whether 90 g includes all removable links."
+    },
+    {
+      "type": "paragraph",
+      "text": "Official gallery photography shows a **solid screw-down caseback** engraved `SAPPHIRE · 10ATM · AUTOMATIC 21 JEWELS · TITANIUM · BERNY AMT163M`, alongside a **folding clasp with a flip-lock safety bail**. BERNY rates the luminous compound as **Super Luminous** and publishes a dark-room studio lume image showing glowing hour numerals, indices and hands. A freshly charged studio photo shows where luminous paint is applied, not how long it stays readable at 4 a.m. Because BERNY does not name the luminous pigment grade or publish decay timing, treat night legibility as unmeasured."
+    },
+    {
+      "type": "paragraph",
+      "text": "Material transparency has one more gap. BERNY describes **premium grade titanium** without naming Grade 2 versus Grade 5 titanium or stating whether a scratch-hardening treatment is applied. Uncoated Grade 2 titanium resists corrosion and sheds weight well, yet it marks more easily on desk clasps than hardened titanium or steel. Knowing that upfront prevents disappointment after the first week of travel wear, much like checking fabric care before buying the [Merino Tech 250 thermal set](/reviews/mens-merino-thermal-set-250-dark-charcoal-review)."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Verified specifications and policy checks"
+    },
+    {
+      "type": "table",
+      "caption": "BERNY AMT163MS White / Orange; official product records and policies checked December 19, 2026. Specifications are BERNY's claims, not our measurements.",
+      "head": [
+        "Item",
+        "Published record",
+        "What it means before checkout"
+      ],
+      "rows": [
+        [
+          "Exact identity",
+          "BERNY-Men Automatic Titanium Field Watch-AMT163MS; White / Orange; product 7585482571985; variant 43482650575057; SKU AMT163MS-B1",
+          "Select Dial: White and Hour Marker: Orange on the storefront. Five other colorways share this product page."
+        ],
+        [
+          "Price and stock",
+          "$148.99 USD selling price; $299.99 USD compare-at reference; available true across JS, JSON and HTML",
+          "JS records 14899 and 29999 cents. Compare-at is not proven historical MSRP or guaranteed saving; stock can change."
+        ],
+        [
+          "Movement",
+          "Miyota 8215 automatic; solid caseback engraving reads AUTOMATIC 21 JEWELS",
+          "Widely used mechanical caliber, but BERNY omits accuracy tolerance, power reserve and service interval specs."
+        ],
+        [
+          "Case material",
+          "Titanium case; described as premium grade titanium",
+          "Alloy grade (Grade 2 vs Grade 5) and any scratch-resistant coating are unpublished; confirm if desk-mark resistance matters."
+        ],
+        [
+          "Case dimensions",
+          "40.5 mm diameter; 47 mm lug-to-lug; 12.0 mm case thickness",
+          "Compact lug-to-lug footprint for a 40.5 mm automatic watch; 12.0 mm height reflects an automatic movement and solid back."
+        ],
+        [
+          "Crystal",
+          "Sapphire crystal with internal anti-reflective (AR) coating",
+          "Internal AR reduces glare without exposing an outer AR coat to surface scratches; optical reflectance was not tested."
+        ],
+        [
+          "Luminous markings",
+          "Luminous Level: Super; official dark-room studio image shows lit numerals, markers and hands",
+          "Pigment brand and overnight brightness duration are not published; studio photos do not establish real-world decay."
+        ],
+        [
+          "Water resistance",
+          "100 Meters (10 ATM); solid caseback",
+          "Suitable on paper for everyday water exposure and swimming, but crown seal design (screw-down vs push-pull) is unstated."
+        ],
+        [
+          "Bracelet and sizing",
+          "Titanium strap; 20 mm strap width; 190 mm maximum wearable length; folding clasp with safety shown",
+          "Measure your wrist before buying. Wrists above 190 mm need confirmation of extra links; 20 mm lugs take standard straps."
+        ],
+        [
+          "Weight reconciliation",
+          "Product spec: 90 g watch weight; Shopify variant feed: 220 g shipping weight",
+          "Do not confuse boxed parcel weight (220 g) with net watch mass (90 g). Unclear whether 90 g includes all bracelet links."
+        ],
+        [
+          "Dial layout",
+          "White dial with orange 12-hour Arabic numerals, inner 24-hour track, outer minute rail, red-tipped second hand and 4:30 date window",
+          "Keeping the date aperture at 4:30 preserves the 3 o'clock numeral; five sibling dial/marker combinations share this page."
+        ],
+        [
+          "Warranty badge",
+          "Product page displays a 1-Year Warranty badge",
+          "No standalone warranty policy page with exclusions, shipping costs or repair turnaround was linked; request terms in writing."
+        ],
+        [
+          "Non-quality returns",
+          "30 calendar days from logistics receipt; buyer pays return shipping; original unused condition required",
+          "Do not tape or attach shipping labels directly to the watch box; place it inside an outer parcel and return any bonus gifts."
+        ],
+        [
+          "Defect returns",
+          "24 hours from logistics receipt to report defective, damaged, wrong or missing-on-delivery items",
+          "After 24 hours BERNY considers the watch received in perfect condition. Seller-paid return postage requires 24-hour notice and verification."
+        ],
+        [
+          "In-transit cancellation",
+          "Once shipped with tracking, refund requires waiting for receipt and returning the parcel at buyer cost",
+          "Confirm your variant choice and shipping address carefully before payment; shipped orders cannot be stopped cleanly."
+        ],
+        [
+          "Shipping and PO Boxes",
+          "PO Boxes ship via USPS only with no expedited option; wrong address losses are buyer responsibility",
+          "Double-check apartment numbers and street abbreviations. BERNY reserves the right to change carriers at any time."
+        ],
+        [
+          "International duties",
+          "Consignee authorizes import and pays all customs taxes and duties on top of the purchase price",
+          "International buyers should add local VAT, tariff and brokerage costs to $148.99 USD before comparing local retail watches."
+        ],
+        [
+          "Optional referral code",
+          "Partner offer record lists code HONORABLEJAGUAR (10%); homepage also shows 8% newsletter prompt",
+          "Code eligibility, stacking rules and checkout savings are never guaranteed; verify your exact final total before paying."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "The 24-hour defect rule and import terms matter most"
+    },
+    {
+      "type": "paragraph",
+      "text": "The sharpest risk on BERNY's storefront sits in its published **Refund Policy**, not on the watch head. While the top banner highlights **30 Days Returns**, those 30 calendar days apply to **non-quality returns** — changing your mind, wrong size or finding another price — where **the buyer pays return shipping**. The watch must remain unused and unaltered, and BERNY explicitly instructs buyers never to stick tape or shipping labels directly on the watch box, requiring an outer box or bag plus the return of any free promotional gifts."
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Inspect the watch within 24 hours of carrier delivery",
+      "text": "BERNY's Refund Policy states that quality-issue returns, wrong items, transit damage and missing parcels marked delivered must be reported within **24 hours of the logistics receipt date**, adding that after the initial 24-hour period BERNY considers the product received in perfect condition. Open the parcel immediately on delivery, photograph the outer box and watch, verify crown winding and date changeover, and keep protective films intact until you are certain nothing is defective."
+    },
+    {
+      "type": "paragraph",
+      "text": "Shipping and warranty rules require two further checks. First, BERNY's **Shipping Policy** states that for international orders, the buyer authorizes BERNY or its customs broker to import the goods on the buyer's behalf and **the consignee pays taxes and duties in addition to the purchase price**. Second, while the product page displays a **1-Year Warranty** badge, no full warranty terms document was linked from the footer policy block we captured. These are the merchant's published terms, not legal advice on statutory consumer rights in your jurisdiction; ask support to confirm warranty coverage and return shipping instructions in writing if you need certainty."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "How the score is built"
+    },
+    {
+      "type": "paragraph",
+      "text": "These scores are editorial judgments on the documented watch and purchase terms using [our weighted scoring method](/methodology). Case, crystal and water rating is 8.0 × 3; movement and service documentation 7.0 × 3; sizing, bracelet and legibility 7.5 × 2; value for the stated hardware 7.5 × 2; warranty, returns and duties clarity 4.5 × 2. The weighted sum is **84**, divided by total weight **12**: **84/12 = 7**, displayed as **7.0/10**. Case hardware and movement documentation carry the highest weights because titanium fit, crystal durability and serviceability define a field watch, while the 24-hour defect deadline and missing warranty terms keep the overall rating from scoring higher. No score here is a timegrapher, pressure or wear measurement."
+    },
+    {
+      "type": "pick",
+      "rank": 1,
+      "name": "BERNY AMT163MS Automatic Titanium Field Watch — White / Orange",
+      "badge": "The reviewed configuration",
+      "url": "https://www.bernywatch.com/?ref=xpplfmsb",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0574/1333/7297/files/AMT163MS-B1.webp?v=1742191075&width=600",
+      "blurb": "White / Orange, variant 43482650575057, SKU AMT163MS-B1, listed at $148.99 USD (compare-at $299.99 USD reference) and available on December 19, 2026. Published specs include a 40.5 mm titanium case, 47 mm lug-to-lug span, 12.0 mm thickness, 90 g net watch weight, 20 mm titanium bracelet (190 mm max length), internal AR sapphire crystal, 10 ATM rating and Miyota 8215 automatic movement. Confirm wrist fit, international duties and inspect within 24 hours of delivery. This button opens BERNY's shared storefront; select AMT163MS and White / Orange there. Partner notes list optional code HONORABLEJAGUAR (10%), though checkout eligibility is never guaranteed; check final totals before paying."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Should you buy the BERNY AMT163MS?"
+    },
+    {
+      "type": "paragraph",
+      "text": "On published specifications alone, **$148.99 USD** for a full titanium automatic field watch with internal AR sapphire glass, 10 ATM water resistance and a Miyota 8215 movement is a compelling paper package. Provided your wrist sits comfortably under **190 mm** and you accept uncoated-titanium wear expectations, the AMT163MS solves the exact weight complaint that pushes many travelers back to resin or nylon-strap watches."
+    },
+    {
+      "type": "paragraph",
+      "text": "Proceed only if you plan to inspect the parcel on delivery day — respecting BERNY's **24-hour defect reporting clock** — and factor any local import taxes into your budget. If you need written Grade 5 titanium specs, guaranteed factory timing sheets or prepaid 30-day try-on returns, keep looking before placing an order."
+    },
+    {
+      "type": "faq",
+      "title": "Questions to settle before checkout",
+      "items": [
+        {
+          "q": "Why does BERNY list both 90 g and 220 g for the AMT163MS?",
+          "a": "They measure two different things. BERNY's specification block states 90 g for the watch itself, whereas Shopify's variant shipping-weight field stores 220 g for the packaged watch box and parcel freight. We did not weigh a physical unit to confirm whether 90 g includes every removable bracelet link."
+        },
+        {
+          "q": "Will the AMT163MS titanium bracelet fit a larger wrist?",
+          "a": "BERNY lists a maximum wearable length of 190 mm (about 7.48 inches). Measure your wrist snugly before ordering; if you are close to or above 190 mm, ask BERNY support whether spare links are available or plan to wear the watch on an aftermarket 20 mm strap."
+        },
+        {
+          "q": "Does the AMT163MS have a screw-down crown for its 10 ATM water rating?",
+          "a": "BERNY confirms 100 Meters (10 ATM) water resistance and a solid caseback, and official gallery images show a threaded solid caseback, but the product page does not state whether the crown is screw-down or push-pull. Ask support to confirm crown construction before swimming or water sports."
+        },
+        {
+          "q": "What titanium grade and surface coating does BERNY use?",
+          "a": "The product page refers to titanium and premium grade titanium without stating Grade 2 versus Grade 5 or naming a hardened scratch-resistant coating. Treat the finish as standard brushed titanium unless support confirms a hardening treatment in writing."
+        },
+        {
+          "q": "Is the Miyota 8215 accuracy or power reserve specified on the page?",
+          "a": "No. BERNY names the Miyota 8215 automatic caliber and the caseback engraving confirms 21 jewels, but daily rate tolerances, power reserve and hacking specifications are not published on the AMT163MS page. We did not timegrapher-test a sample."
+        },
+        {
+          "q": "How do BERNY's 30-day return and 24-hour defect policies work together?",
+          "a": "Non-quality returns (change of mind or fit) can be requested within 30 calendar days of logistics receipt, with the buyer paying return shipping and packing the unused watch box inside an outer carton. Defective, damaged, wrong or missing-while-marked-delivered claims must be reported within 24 hours of receipt to qualify for seller-paid return postage after verification."
+        },
+        {
+          "q": "Will I pay extra customs taxes or duties on international delivery?",
+          "a": "Yes, where applicable in your country. BERNY's Shipping Policy explicitly states that international goods are imported on behalf of the consignee and the buyer pays taxes and duties in addition to the purchase price. PO Boxes ship via USPS only with no expedited service."
+        },
+        {
+          "q": "What does the store button open, and does the promo code always apply?",
+          "a": "The button opens BERNY's shared storefront with our referral parameter, not a locked cart. Navigate to AMT163MS and choose White / Orange (SKU AMT163MS-B1, variant 43482650575057). Partner records list optional code HONORABLEJAGUAR (10%) and the homepage displays an 8% newsletter prompt, but code eligibility and final checkout pricing are never guaranteed."
+        }
+      ]
+    },
+    {
+      "type": "sources",
+      "title": "Sources checked December 19, 2026",
+      "items": [
+        {
+          "label": "Duyan Blog methodology and weighted scoring; checked December 19, 2026",
+          "url": "/methodology"
+        },
+        {
+          "label": "BERNY official storefront and currency context; checked December 19, 2026",
+          "url": "https://www.bernywatch.com/?ref=xpplfmsb"
+        },
+        {
+          "label": "BERNY AMT163MS product page, specifications and warranty badge; checked December 19, 2026",
+          "url": "https://www.bernywatch.com/products/berny-men-automatic-titanium-field-watch-amt163ms?ref=xpplfmsb"
+        },
+        {
+          "label": "BERNY AMT163MS JS variant pricing, SKU, availability and parcel weight; checked December 19, 2026",
+          "url": "https://www.bernywatch.com/products/berny-men-automatic-titanium-field-watch-amt163ms.js?ref=xpplfmsb"
+        },
+        {
+          "label": "BERNY AMT163MS JSON product record and USD currency confirmation; checked December 19, 2026",
+          "url": "https://www.bernywatch.com/products/berny-men-automatic-titanium-field-watch-amt163ms.json?ref=xpplfmsb"
+        },
+        {
+          "label": "BERNY Refund Policy — 30-day non-quality returns and 24-hour defect reporting rule; checked December 19, 2026",
+          "url": "https://www.bernywatch.com/policies/refund-policy?ref=xpplfmsb"
+        },
+        {
+          "label": "BERNY Shipping Policy — USPS PO Box limits and buyer-paid international duties; checked December 19, 2026",
+          "url": "https://www.bernywatch.com/policies/shipping-policy?ref=xpplfmsb"
+        }
+      ]
+    }
+  ]
+}
