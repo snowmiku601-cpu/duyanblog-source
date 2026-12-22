@@ -59,6 +59,7 @@ export default function RootLayout({
           name="impact-site-verification"
           {...({ value: "057243c6-e234-4773-b3fe-ea1156a477dd" } as Record<string, string>)}
         />
+        <link rel="alternate" type="text/plain" title="LLMs directory" href="/llms.txt" />
       </head>
       <body
         className={`${fraunces.variable} ${inter.variable} font-sans antialiased bg-background text-foreground min-h-screen flex flex-col`}
