@@ -1,0 +1,369 @@
+{
+  "type": "versus",
+  "slug": "yose-power-kit-vs-bodywel-ebike",
+  "title": "Yose Power Kit vs Bodywel E-Bike: €429 vs €420 Shock",
+  "deck": "The €429.00 EUR Yose kit faces a €419.99 EUR complete Bodywel folder, but donor costs and battery-label conflicts matter on December 22, 2026.",
+  "tldr": "The €429.00 EUR Yose Power rear cassette kit lists an 18Ah battery and 58 N·m hub, but it needs a compatible donor bike and installation. Bodywel's €419.99 EUR T16 Pro is a complete folding bike with 360 Wh nominal by 36V × 10Ah, despite its 250Wh badge. The €789.99 EUR F20 Pro lists 960 Wh nominal and weighs 39.35 kg; these are different kinds of purchase, not direct performance equivalents.",
+  "categoryId": "tech",
+  "status": "draft",
+  "publishedAt": null,
+  "lastReviewedAt": "2026-12-22T00:00:00.000Z",
+  "isDemo": false,
+  "authorSlug": "duyan",
+  "authorByline": "Duy An Tran",
+  "reviewerSlug": null,
+  "heroImage": "/images/articles/yose-power-kit-vs-bodywel-ebike/hero-yose-vs-bodywel.jpg",
+  "heroAlt": "Yose Power conversion wheel and battery beside Bodywel T16 Pro folding and F20 Pro fat-tire complete electric bicycles",
+  "heroCredit": "Official Yose Power and Bodywel photos; editorial composite by Duyan Blog.",
+  "readingMinutes": 15,
+  "tags": [
+    "Yose Power",
+    "Bodywel e-bikes",
+    "E-bike comparison",
+    "Battery capacity"
+  ],
+  "blocks": [
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Three purchases, three different jobs",
+      "text": "We did zero hands-on, riding, charging, range, braking or installation testing. This is a comparison of official product listings and policies captured December 22, 2026; figures are merchant claims or arithmetic from labels. For the A3pro's separate documented review and score, see [our existing Yose Power A3pro review (5.8/10)](/reviews/yose-power-a3pro-28-inch-conversion-kit-review). See also [methodology](/methodology), [affiliate disclosure](/affiliate-disclosure) and the [comparison index](/compare)."
+    },
+    {
+      "type": "paragraph",
+      "text": "Cover image: Yose Power rear hub conversion kit beside Bodywel T16 Pro folding and F20 Pro fat-tire electric bicycles, composited from official product imagery onto a warm paper background. This is an edited official product graphic, not a hands-on or road-test photograph. OWNER-REPORTED AUTHORIZATION was confirmed December 22, 2026 for Bodywel (Yose Power reaffirmed December 22, 2026; originally confirmed December 8, 2026); no written license, named signer or independent legal clearance is claimed. An approved affiliate partnership is not an image license."
+    },
+    {
+      "type": "stats",
+      "items": [
+        {
+          "value": "€429.00 EUR",
+          "label": "Yose 250W rear cassette kit"
+        },
+        {
+          "value": "€419.99 EUR",
+          "label": "Bodywel T16 Pro without rack"
+        },
+        {
+          "value": "€789.99 EUR",
+          "label": "Bodywel F20 Pro complete bike"
+        },
+        {
+          "value": "648 / 360 / 960 Wh",
+          "label": "Nominal label arithmetic"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Why does a complete e-bike cost less than a DIY kit?"
+    },
+    {
+      "type": "paragraph",
+      "text": "The T16 Pro's €419.99 EUR listing is €9.01 EUR below the Yose kit's €429.00 EUR listing, but one price buys a complete folding bicycle while the other buys hub-conversion parts for a donor bike, so the sticker comparison excludes the kit buyer's bicycle and installation. The kit's 36V × 18Ah label gives 648 Wh nominal; the T16 Pro's 36V × 10Ah label gives 360 Wh nominal. Those are arithmetic comparisons of listed batteries, not tested usable energy, range or total ownership cost.\n\nThe other Bodywel option answers a different brief. The F20 Pro is €789.99 EUR with a stated 48V 20Ah pack (960 Wh nominal) and a listed mass of 39.35 kg. It has fat tires and a complete-bike format; the smaller T16 Pro is a folding model with 14×2.5-inch tires. Neither result can be compressed into a single winner without knowing the rider's storage, transport, fit and legal needs.\n\nOur short answer: buy the T16 Pro if a complete, compact fold is the aim and its listed battery and specs meet your needs; consider the Yose kit only with a suitable donor bicycle, a verified interface and a complete cost quote; consider the F20 Pro if its larger nominal capacity and fat-tire form suit your use and you can accept its weight and policy uncertainties. We have no road-test evidence to claim one goes farther or rides better."
+    },
+    {
+      "type": "image",
+      "src": "/images/articles/yose-power-kit-vs-bodywel-ebike/compare-yose-vs-bodywel-grid.jpg",
+      "alt": "Comparison grid separating a Yose donor-bike conversion kit from Bodywel's complete T16 Pro folding bike and F20 Pro fat-tire bike",
+      "caption": "Price, nominal battery arithmetic, and what is included are separate columns; no performance test is shown.",
+      "credit": "Editorial comparison graphic from official Yose Power and Bodywel imagery; Duyan Blog."
+    },
+    {
+      "type": "table",
+      "caption": "Prices and seller specifications captured December 22, 2026. Battery energy is nominal voltage-times-Ah arithmetic, not tested usable energy.",
+      "head": [
+        "Option",
+        "Dated EUR price",
+        "Battery label / nominal arithmetic",
+        "Included purchase type",
+        "Key listed detail"
+      ],
+      "rows": [
+        [
+          "Yose 28-inch 250W rear cassette kit",
+          "€429.00 EUR",
+          "36V × 18Ah = 648 Wh; standalone battery page separately says 666 Wh",
+          "Conversion parts and battery; donor bicycle and labor are extra",
+          "58 N·m; 8/9/10-speed cassette; 138 mm spacing"
+        ],
+        [
+          "Bodywel T16 Pro, no rack, Black",
+          "€419.99 EUR",
+          "36V × 10Ah = 360 Wh; product badge says 250Wh",
+          "Complete mini folding e-bike",
+          "250W; 25 km/h limit; 14×2.5-inch tire listed"
+        ],
+        [
+          "Bodywel T16 Pro, with rack",
+          "€479.99 EUR",
+          "36V × 10Ah = 360 Wh label arithmetic",
+          "Complete folding bike with rack variant",
+          "€60.00 EUR above no-rack listed price"
+        ],
+        [
+          "Bodywel F20 Pro Green",
+          "€789.99 EUR",
+          "48V × 20Ah = 960 Wh",
+          "Complete fat-tire touring e-bike",
+          "39.35 kg; BAFANG 250W; 65 Nm"
+        ],
+        [
+          "Yose A3pro catalog snapshot",
+          "€459.00 EUR on Dec 22",
+          "36V × 7Ah = 252 Wh listed in Dec 8 review",
+          "Conversion kit with torque-sensing system per existing review",
+          "Earlier Dec 8 capture said €469.00 EUR; dates differ"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "What is the real cost per nominal watt-hour?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Dividing the listed product price by voltage-times-Ah yields roughly €0.66 EUR/Wh for the Yose kit, €1.17 EUR/Wh for the T16 Pro and €0.82 EUR/Wh for the F20 Pro, but this measure excludes donor-bike and labor costs for the kit and says nothing about tested usable capacity, lifetime or distance. It is a label-based arithmetic comparison, not a value verdict.\n\nFor the Yose bundle: 36V × 18Ah = 648 Wh nominal, and €429.00 EUR / 648 Wh ≈ €0.66 EUR/Wh. Its standalone replacement battery page calls 36V 18Ah “666Wh,” so that discrepancy stays visible: by that separate seller figure, €429.00 EUR / 666 Wh ≈ €0.64 EUR/Wh. The retailer listing and battery label arithmetic are not made consistent by choosing the more favorable divisor.\n\nFor the T16 Pro: 36V × 10Ah = 360 Wh nominal, so €419.99 EUR / 360 Wh ≈ €1.17 EUR/Wh. Its product page also badges the battery as 250Wh; that figure does not match the basic label multiplication. For the F20 Pro: 48V × 20Ah = 960 Wh nominal, so €789.99 EUR / 960 Wh ≈ €0.82 EUR/Wh. None of these calculations predicts range, which depends on conditions and cannot be verified from the captured specs."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "What does the €9.01 EUR price gap leave out?"
+    },
+    {
+      "type": "paragraph",
+      "text": "The €9.01 EUR sticker gap leaves out the Yose buyer's donor bicycle and installation, so comparing €429.00 EUR for conversion parts with €419.99 EUR for a complete T16 Pro does not establish the cheaper finished project or account for any approved parts needed for compatibility. A kit buyer may need a donor bicycle, compatible wheel and cassette, installation, adjustments and any approved parts not in the bundle. We have no verified labor quote or donor cost. A complete-bike price is therefore not a fair all-in comparison until those missing costs are known.\n\nThe F20 Pro's listed €789.99 EUR is €360.99 EUR above the kit price and €370.00 EUR above the T16 Pro without a rack: €789.99 EUR − €429.00 EUR = €360.99 EUR and €789.99 EUR − €419.99 EUR = €370.00 EUR. These arithmetic gaps do not control for included hardware. The with-rack T16 Pro lists at €479.99 EUR, exactly €60.00 EUR above the no-rack version in this capture. The page marks a rack variant but does not prove that a rack is the only difference between all configurations."
+    },
+    {
+      "type": "callout",
+      "variant": "note",
+      "title": "Affiliate storefront buttons",
+      "text": "We may earn commission from buttons and merchant source links. Buttons open the store front doors, not preselected variants: Yose uses ref=zitakzlo and Bodywel uses ref=NGUYENTHIDUYAN. Confirm the exact product and EUR total there. Bodywel has no supplied coupon. Yose’s NGUYENTHIDUYAN is optional and unverified at checkout; no saving is included. See our [affiliate disclosure](/affiliate-disclosure)."
+    },
+    {
+      "type": "pick",
+      "rank": 1,
+      "name": "Yose Power 28\" Rear Cassette 250W + 18Ah Kit",
+      "blurb": "€429.00 EUR, SKU 2120100215G-1, available in the capture. It lists 58 N·m, 8/9/10-speed cassette fit and 138 mm spacing. Budget separately for a donor bicycle and installation, then check PAS, axle and battery fit. Its 648 Wh label arithmetic is not a range result.",
+      "badge": "Conversion project",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0378/5506/8295/files/E-Bike_Conversion_Kit_36V_250W_28_Rear_Motor_Kit_for_Cassette_with_36V_18Ah_Battery_and_Charger-1_eaac853e-48c6-4f8f-b91d-abf747c4a862.jpg?v=1782805359&width=600",
+      "url": "https://yosepower.com/?ref=zitakzlo"
+    },
+    {
+      "type": "pick",
+      "rank": 2,
+      "name": "Bodywel T16 Pro Mini Folding E-Bike — No Rear Rack / Black",
+      "blurb": "€419.99 EUR; SKU L-T16PRO-BK, variant 41738860363866, marked available in the capture. The complete bike lists 36V 10Ah battery, 250W motor and 25 km/h speed limit. Label multiplication gives 360 Wh nominal, unlike a page badge reading 250Wh. The lower sticker price than the Yose kit does not include the conversion buyer's donor and labor needs because the T16 is already a complete bicycle.",
+      "badge": "Complete folding bike",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0642/5296/9050/files/9_865b6dac-831c-4754-971d-1f40ec7de0c4.png?v=1787120304&width=600",
+      "url": "https://bodywel.com/?ref=NGUYENTHIDUYAN"
+    },
+    {
+      "type": "pick",
+      "rank": 3,
+      "name": "Bodywel F20 Pro Fat Tire Touring E-Bike — Green",
+      "blurb": "€789.99 EUR; SKU L-F20PRO-GN, variant 42237346414682, marked available in the capture. Its 48V × 20Ah label yields 960 Wh nominal and Bodywel lists 39.35 kg, a 250W BAFANG hub and 65 Nm. The listing combines 'Preorder' wording with 'Add to Cart'; confirm timing. Weight, range and policy conflicts remain material.",
+      "badge": "Complete fat-tire bike",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0642/5296/9050/files/4_3.png?v=1787121152&width=600",
+      "url": "https://bodywel.com/?ref=NGUYENTHIDUYAN"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Which option gives more battery for its price?"
+    },
+    {
+      "type": "paragraph",
+      "text": "On the label-based ratios only, the Yose conversion package has the lowest listed price per nominal Wh, followed by the F20 Pro and then the T16 Pro, but this ordering omits both the donor bicycle and installation from the kit side and makes no allowance for real usable capacity or battery condition. The calculation should help identify a question, not decide the purchase.\n\nAn 18Ah replacement pack is not automatically an upgrade for every Yose kit. Its listing describes five round gold-plated contacts rather than four pins and gives a separate 666Wh figure. The plug, holder, controller limits and charger must match the exact system. The T16's 250Wh badge versus the 360 Wh from its voltage and capacity illustrates why buyers should retain raw labels and arithmetic in their notes. The F20's 960 Wh result is likewise nominal, not a range guarantee.\n\nBodywel product pages have other unresolved issues. The F20 says 110 km in one marketing area and up to 90 km with PAS in another, and pairs 120 kg with 165.35 lb even though 120 kg is about 264.6 lb. The T16 has range figures of 45 km and 50 km in different product text, plus payload statements of 100 kg and 120 kg. These conflicts are reasons to verify the seller's exact variant and conditions. They are not results we can settle by dividing Wh by an invented consumption number."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Which policy regime is harder to live with?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Neither regime offers an uncomplicated purchase trial: Yose's policy combines sale-item exclusions with buyer-paid both-way freight and an early inspection requirement, while Bodywel's combines a Hong Kong return address, a sale-item exclusion and separate EU cooling-off wording that needs transaction-specific clarification before payment. Bodywel advertises free UK or EU warehouse shipping, yet its captured return page gives a Hong Kong return address, a 15-day window, excludes sale items and separately describes an EU 14-day cooling-off period. Neither policy summary removes the need to read the actual order terms.\n\nThe relevant difference is the exposure after the buyer discovers a fit or documentation issue. Yose says returned goods must be unused and sale items are not returnable under the voluntary policy; the buyer also carries both-way shipping charges and risk. The kit's sale label and your right to return a specific transaction should be clarified in writing. Bodywel's free outbound shipping does not solve the destination, cost or sale-item conflict for an unwanted e-bike. We make no legal ruling about either policy; ask the seller or a qualified consumer adviser about your purchase and jurisdiction."
+    },
+    {
+      "type": "table",
+      "caption": "Side-by-side policy wording captured December 22, 2026. This is not legal advice and does not determine rights for an individual order.",
+      "head": [
+        "Policy area",
+        "Yose Power",
+        "Bodywel"
+      ],
+      "rows": [
+        [
+          "Dispatch",
+          "Motor kits from Berlin; policy says 2–4 working days DE, 3–5 other EU",
+          "UK or EU warehouse; product-specific route and address may vary"
+        ],
+        [
+          "Return window",
+          "30 days, subject to policy conditions",
+          "15-day general wording; separate EU 14-day cooling-off text"
+        ],
+        [
+          "Sale items",
+          "Sale items excluded from voluntary returns",
+          "Sale items excluded in refund policy"
+        ],
+        [
+          "Return destination / freight",
+          "Contact for address; buyer pays both-way shipping and assumes transit risk",
+          "Hong Kong address is listed; confirm costs and procedure"
+        ],
+        [
+          "Inspection",
+          "Owner must inspect within maximum three days for claims",
+          "Inspect promptly; exact issue terms vary by policy"
+        ],
+        [
+          "Motor / battery warranty",
+          "Product listings: 18 months",
+          "Electronic component policy: one year"
+        ],
+        [
+          "Other parts / frame",
+          "Other listed kit parts: 12 months",
+          "Frame: two years"
+        ],
+        [
+          "Battery care / remedy",
+          "Monthly charging during long inactivity; replacement conditions apply",
+          "New battery replacement clause limited to first 180 days"
+        ],
+        [
+          "Warranty shipping",
+          "Owner responsible for shipping costs",
+          "Policy lists replacement parts and process; confirm shipping responsibility"
+        ]
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/images/articles/yose-power-kit-vs-bodywel-ebike/compare-total-cost-legal.jpg",
+      "alt": "Total-cost diagram separating bicycle purchase, conversion labor, battery arithmetic and the two sellers' return conditions",
+      "caption": "No invented installation quote or tested range is included; unresolved costs remain questions for the buyer.",
+      "credit": "Editorial total-cost and policy graphic from cited Yose Power and Bodywel records; Duyan Blog."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Does the older A3pro review change this comparison?"
+    },
+    {
+      "type": "paragraph",
+      "text": "The existing A3pro review adds context for a different torque-sensing conversion kit, but its 5.8/10 score and December 8, 2026 price should not be transferred to the selected 18Ah bundle or blended with the December 22 catalog price as though all records describe one purchase. The existing A3pro review was checked December 8, 2026 and showed €469.00 EUR with a 36V 7Ah pack, while the December 22 catalog capture now shows €459.00 EUR; keep those dates separate rather than editing history or claiming a permanent discount. The earlier review records a 5.8/10 documented verdict for its own product and evidence set.\n\nThe A3pro's integrated torque sensor and its donor-fit conflicts belong to that article, not the 250W Yose rear cassette kit's PAS bundle. Read the [A3pro review](/reviews/yose-power-a3pro-28-inch-conversion-kit-review) for its specifics. This guide's price-per-Wh calculations are not directly comparable because nominal battery capacity and the included package differ. A store catalog snapshot is not a statement about what a buyer will pay today."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Which should you buy: kit, folder or fat-tire bike?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Choose the Yose kit for a confirmed compatible donor and a quoted conversion project, the T16 Pro for a complete folding format after clarifying its battery-label conflict, or the F20 Pro for its listed larger battery and fat-tire format if the weight and return terms suit you. Choose the T16 Pro when a complete folding bicycle is the priority and you can reconcile its 250Wh badge with 360 Wh nominal arithmetic, its conflicting range and payload entries, and its actual availability. Choose the F20 Pro when the complete fat-tire form and listed 960 Wh nominal battery matter more than low mass, after clarifying its range conflicts, Preorder text and return path.\n\nThe decision hinges on storage and existing equipment as much as battery labels. A kit reuses a donor frame but starts with compatibility risk. The T16 provides the smallest stated wheel size and fold-oriented format, but the product capture itself has copy inconsistencies. The F20 offers the largest battery arithmetic and listed 39.35 kg mass, but that size brings handling and storage considerations. None has been ridden by us, so range, comfort, braking feel and installation time remain unanswered.\n\nCompare more options through [e-bike reviews](/reviews), [guides](/guides), [tech coverage](/tech), and [other comparisons](/compare). Our [Halo Knight buying guide](/guides/halo-knight-buying-guide) and [TST e-bike guide](/guides/how-to-choose-tst-ebike) show other buyer frameworks, while the [VITILAN H5 review](/reviews/vitilan-h5-dual-motor-electric-bike-review) is a separate product record. Each link is context, not a claim that another model wins this choice."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "What should you ask before checkout?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Ask for a written answer tied to the exact product and destination, covering current availability, the battery label, the delivered configuration and the return route, because a generic store assurance cannot resolve the contradictory specifications and sale-item clauses in these captures. For a conversion, include your donor measurements and the installer’s assessment.\n\nSave the invoice, SKU, seller replies and product terms together. For the Yose kit, identify the cassette interface and bottom bracket rather than relying on a photograph of a similar bicycle. For Bodywel, request clarification of nominal energy and the exact variant’s dimensions before relying on the fold or battery badge. Establish who pays return or warranty shipping and whether your sale-priced order is covered by the stated return process. These are unanswered costs and conditions, not reasons to invent a worst-case bill."
+    },
+    {
+      "type": "faq",
+      "title": "Eight kit-versus-bike questions",
+      "items": [
+        {
+          "q": "Why is a complete Bodywel T16 Pro cheaper than the Yose kit?",
+          "a": "The dated listings put the T16 Pro at €419.99 EUR and the kit at €429.00 EUR, a €9.01 EUR gap. The kit still needs a compatible donor bicycle and possibly installation. No labor or donor price is verified here."
+        },
+        {
+          "q": "Does the Yose kit have more nominal battery energy than the T16?",
+          "a": "Using voltage-times-capacity arithmetic, the kit gives 36V × 18Ah = 648 Wh nominal and the T16 gives 36V × 10Ah = 360 Wh nominal. Yose's separate battery page says 666 Wh; usable energy and range were not tested."
+        },
+        {
+          "q": "Why does the T16 Pro say 250Wh if 36V × 10Ah is 360 Wh?",
+          "a": "The captured Bodywel page has a 250Wh badge alongside its 36V 10Ah battery specification. Those figures conflict. We retain both and ask the seller to clarify rather than treating label multiplication as a measured capacity."
+        },
+        {
+          "q": "Is the F20's 960 Wh battery necessarily the best value?",
+          "a": "No. 48V × 20Ah equals 960 Wh nominal and €789.99 EUR / 960 is about €0.82 EUR/Wh, but the bike is listed at 39.35 kg and has conflicting range and policy statements. Arithmetic alone cannot rank suitability."
+        },
+        {
+          "q": "Are the A3pro prices inconsistent?",
+          "a": "They are snapshots from different dates: the existing review records €469.00 EUR on December 8, 2026, while the catalog capture shows €459.00 EUR on December 22, 2026. They should not be blended into one timeless price."
+        },
+        {
+          "q": "Does the Yose kit include the donor bicycle?",
+          "a": "No. The selected product is a conversion kit with motor wheel and battery-related parts, not a complete bicycle. A donor, compatibility checks and any installation costs are separate."
+        },
+        {
+          "q": "Which return terms are more buyer-friendly?",
+          "a": "Neither is straightforward in the captures. Yose excludes sale items and makes the buyer pay both-way return shipping; Bodywel lists Hong Kong returns, a sale-item exclusion and separate EU cooling-off wording. Ask how the terms apply to the exact order; this is not legal advice."
+        },
+        {
+          "q": "Did Duyan test either bike or kit?",
+          "a": "No. We did zero hands-on, riding, charging, range, braking or installation testing. This comparison summarizes captured listings and policy text only."
+        }
+      ]
+    },
+    {
+      "type": "sources",
+      "title": "Official product and policy records captured December 22, 2026",
+      "items": [
+        {
+          "label": "Yose Power 36V 250W rear cassette kit with 18Ah battery",
+          "url": "https://yosepower.com/products/e-bike-conversion-kit-36v-250w-rear-motor-kit-for-cassette-with-36v-18ah-battery-and-charger?ref=zitakzlo"
+        },
+        {
+          "label": "Bodywel T16 Pro product page and Black no-rack variant",
+          "url": "https://bodywel.com/products/bodywel-t16-pro-foldable-mini-e-bike?ref=NGUYENTHIDUYAN"
+        },
+        {
+          "label": "Bodywel F20 Pro product page and Green variant",
+          "url": "https://bodywel.com/products/bodywel-f20pro-fat-tyre-ebike?ref=NGUYENTHIDUYAN"
+        },
+        {
+          "label": "Yose Power Hailong-MIX battery product record",
+          "url": "https://yosepower.com/products/36v-18ah-e-bike-li-ion-battery-hailong-mix-with-5-gold-plated-round-plug-replace-for-yose-power-13ah-hailong-battery?ref=zitakzlo"
+        },
+        {
+          "label": "Yose Power shipping policy",
+          "url": "https://yosepower.com/policies/shipping-policy?ref=zitakzlo"
+        },
+        {
+          "label": "Yose Power refund policy",
+          "url": "https://yosepower.com/policies/refund-policy?ref=zitakzlo"
+        },
+        {
+          "label": "Yose Power warranty",
+          "url": "https://yosepower.com/pages/warranty?ref=zitakzlo"
+        },
+        {
+          "label": "Bodywel shipping policy",
+          "url": "https://bodywel.com/policies/shipping-policy?ref=NGUYENTHIDUYAN"
+        },
+        {
+          "label": "Bodywel refund policy",
+          "url": "https://bodywel.com/policies/refund-policy?ref=NGUYENTHIDUYAN"
+        },
+        {
+          "label": "Bodywel warranty policy",
+          "url": "https://bodywel.com/pages/warranty-policy?ref=NGUYENTHIDUYAN"
+        },
+        {
+          "label": "Duyan Blog existing Yose Power A3pro review",
+          "url": "/reviews/yose-power-a3pro-28-inch-conversion-kit-review"
+        }
+      ]
+    }
+  ]
+}
