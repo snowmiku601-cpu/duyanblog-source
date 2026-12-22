@@ -1,0 +1,393 @@
+{
+  "type": "review",
+  "slug": "bodywel-f20-pro-ebike-review",
+  "title": "Bodywel F20 Pro Review: 39 kg, €790, and a Return Trap",
+  "deck": "Bodywel's €789.99 EUR F20 Pro lists 960 Wh nominal and 39.35 kg, but range conflicts and Hong Kong returns cloud its value on December 22, 2026.",
+  "tldr": "The Bodywel F20 Pro lists a 48V 20Ah battery, 250W BAFANG rear hub and 65 Nm torque for €789.99 EUR. Its product material conflicts on range, dimensions and payload conversion, and the return terms pair a Hong Kong address with a sale-item exclusion. This is a document-based review, not a ride test.",
+  "categoryId": "tech",
+  "status": "draft",
+  "publishedAt": null,
+  "lastReviewedAt": "2026-12-22T00:00:00.000Z",
+  "isDemo": false,
+  "authorSlug": "duyan",
+  "authorByline": "Duy An Tran",
+  "reviewerSlug": null,
+  "heroImage": "/images/articles/bodywel-f20-pro-ebike-review/hero-bodywel-f20pro.jpg",
+  "heroAlt": "Green Bodywel F20 Pro fat-tire electric bicycle shown beside its battery, motor and published specification conflicts",
+  "heroCredit": "Official Bodywel photo; editorial composite by Duyan Blog.",
+  "readingMinutes": 14,
+  "tags": [
+    "Bodywel F20 Pro",
+    "Fat tire e-bike",
+    "E-bike review",
+    "Battery capacity"
+  ],
+  "scores": [
+    {
+      "label": "Drive, battery and legal class",
+      "score": 7,
+      "weight": 3,
+      "note": "Published hardware is 250W BAFANG rear hub, 65 Nm, 48V 20Ah nominal (960 Wh), speed sensor and 25 km/h limit; the range claim conflicts.",
+      "order": 0
+    },
+    {
+      "label": "Braking, gearing and frame fit",
+      "score": 7,
+      "weight": 2,
+      "note": "180 mm dual hydraulic discs, Shimano 7-speed, 20×4.0-inch CST tires and IPX5 are listed; 39.35 kg, 'Lron' and dimension conflicts remain.",
+      "order": 1
+    },
+    {
+      "label": "Specification accuracy",
+      "score": 4,
+      "weight": 3,
+      "note": "The pages disagree on range, handlebar size and bike dimensions; 165.35 lb is not the conversion of 120 kg.",
+      "order": 2
+    },
+    {
+      "label": "Value for the stated hardware",
+      "score": 7,
+      "weight": 2,
+      "note": "€789.99 EUR buys listed 960 Wh nominal capacity, hydraulic brakes and a BAFANG 250W hub; €1,299.00 EUR is only a crossed-out reference.",
+      "order": 3
+    },
+    {
+      "label": "Warranty, returns and EU terms",
+      "score": 3.5,
+      "weight": 2,
+      "note": "Frame coverage is two years, electronics one year and battery replacement has a 180-day rule; sale exclusion and Hong Kong returns need clarification.",
+      "order": 4
+    }
+  ],
+  "blocks": [
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Document review, not a road test",
+      "text": "We did zero hands-on, riding, charging, range, braking or installation testing. This assessment compares Bodywel's captured product and policy pages dated December 22, 2026. Published specifications are maker claims, not independent measurements. Read our [methodology](/methodology), [affiliate disclosure](/affiliate-disclosure) and [reviews index](/reviews)."
+    },
+    {
+      "type": "paragraph",
+      "text": "Cover image: Green Bodywel F20 Pro fat-tire touring e-bike (SKU L-F20PRO-GN) assembled from official gallery imagery on a warm paper background with its published battery, motor and specification conflict callouts. This is an edited official product graphic, not a hands-on or ride-test photograph. OWNER-REPORTED AUTHORIZATION was confirmed December 22, 2026; no written license, named signer or independent legal clearance is claimed. An approved affiliate partnership is not an image license."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Is the Bodywel F20 Pro worth €789.99 EUR?"
+    },
+    {
+      "type": "paragraph",
+      "text": "The F20 Pro's listed motor, battery and hydraulic brakes make a credible paper specification at €789.99 EUR, but its 39.35 kg mass, contradictory product measurements and unresolved sale-return terms prevent a confident recommendation for buyers who need predictable fit or straightforward cancellation. The listing marks both Green and Black available, while displaying 'Preorder' beside 'Add to Cart'. That mixed purchase-state wording needs a written dispatch date.\n\nOur selected Green model is SKU L-F20PRO-GN, product 7567200616538 and variant 42237346414682. The Black sibling is L-F20PRO-BK, variant 42237346447450. Both list at €789.99 EUR against a €1,299.00 EUR compare-at reference. That reference is not evidence of a historical transaction price, and we do not turn its difference into a saving promise. The exact variant matters when asking about inventory, because a product-level available flag cannot establish delivery timing.\n\nThis is a specification-and-policy review. It can identify errors in conversion arithmetic and contradictions between page sections; it cannot tell you how the bike accelerates, how the brakes feel or whether the saddle suits you. The difference is important at this price: a long component list should invite questions about the delivered product, not substitute for answers. The title rounds €789.99 EUR to €790 EUR and 39.35 kg to 39 kg; neither rounded number replaces the exact record below."
+    },
+    {
+      "type": "paragraph",
+      "text": "The hardware story is stronger than the document quality. Bodywel's captured material alternates between 110 km and 90 km maximum range, gives an inconsistent payload conversion, and lists conflicting overall dimensions and handlebar lengths. These are not small editorial differences when a buyer is judging whether the bike fits, how much load it can carry, or whether its advertised range suits a commute."
+    },
+    {
+      "type": "stats",
+      "items": [
+        {
+          "value": "€789.99 EUR",
+          "label": "Green or Black variant listing"
+        },
+        {
+          "value": "960 Wh",
+          "label": "48V × 20Ah nominal arithmetic"
+        },
+        {
+          "value": "39.35 kg",
+          "label": "Published bike weight"
+        },
+        {
+          "value": "5.7/10",
+          "label": "Weighted document-led score"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "How the score is built"
+    },
+    {
+      "type": "paragraph",
+      "text": "Our 5.7/10 verdict weights published hardware against specification accuracy and purchase terms, with the largest weights assigned to the drive package and the reliability of the documentation, rather than pretending a desk review can score measured comfort, braking distance or battery endurance. The exact weighted calculation is (7×3 + 7×2 + 4×3 + 7×2 + 3.5×2) / 12 = (21 + 14 + 12 + 14 + 7) / 12 = 68/12 = 5.67, displayed as 5.7/10.\n\nDrive, battery and legal class receives 7 with weight 3; braking, gearing and frame fit receives 7 with weight 2. Specification accuracy receives 4 with weight 3, value for the stated hardware 7 with weight 2, and warranty, returns and EU terms 3.5 with weight 2. The denominator is 12 and the weighted numerator is 68. These are editorial judgments with reasons, not a consumer-review average or a safety certification. No second reviewer is claimed.\n\nThe strongest negative weighting goes to errors that obstruct a buying decision. A payload conversion affects how a reader interprets the load claim. A dimension conflict affects storage planning. A Hong Kong return address affects the practicality of an unwanted purchase. The score would need reassessment if Bodywel supplies corrected specifications and clear transaction-specific terms; the current number belongs to the December 22, 2026 capture, not an unseen future revision."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "What does 48V × 20Ah tell you?"
+    },
+    {
+      "type": "paragraph",
+      "text": "The F20 Pro's 48V and 20Ah battery labels multiply to 960 Wh nominal, which is a useful common unit for comparing listed battery sizes but does not establish usable energy, verified capacity, remaining charge, cell quality or a distance you can travel. No independent charging or range test was conducted for this review.\n\nA price-to-capacity calculation gives €789.99 EUR / 960 Wh ≈ €0.82 EUR/Wh for the complete bicycle. That is not the price of a replacement battery: the numerator includes the entire listed bike. It is also not an estimate of electricity consumption, battery lifespan or running cost. Keep the original voltage and capacity labels beside the result so the reader can reproduce it and see precisely what was divided.\n\nThe detachable-battery description offers two stated charging methods: charge on the bicycle or remove the battery to charge. The parameter table lists a 54.6VDC 2A charger. Those are product statements, not confirmation of connector design, charging duration or how easy removal is in a particular storage space. Ask for the supplied battery and charger identifiers and follow their instructions. We make no claim about charge time or demonstrated electrical safety."
+    },
+    {
+      "type": "paragraph",
+      "text": "The motor description names a 250W BAFANG rear hub, a 65 Nm torque figure and an intelligent speed sensor. The product information also lists a 25 km/h legal-speed limit. A speed sensor is not the same thing as a torque sensor, so the wording should not be expanded into an unsupported claim about pedal feel or assistance response."
+    },
+    {
+      "type": "image",
+      "src": "/images/articles/bodywel-f20-pro-ebike-review/anatomy-bodywel-f20pro.jpg",
+      "alt": "Eight labeled F20 Pro zones: rear hub, hydraulic brakes, battery, gearing, display, suspension fork, fat tires and frame weight",
+      "caption": "Anatomy panel based on Bodywel's published component list; no riding observations are implied.",
+      "credit": "Editorial anatomy graphic from official Bodywel imagery and cited specs; Duyan Blog."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Which F20 Pro specifications conflict?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Bodywel's F20 Pro material disagrees on maximum range, overall dimensions and handlebar length, and one payload entry makes an incorrect kilogram-to-pound conversion, so a buyer should preserve the conflicting statements and request a corrected variant-specific specification rather than selecting whichever number best supports the purchase. The weight figures, 39.35 kg and 86.76 lb, broadly agree.\n\nOne marketing section says 110 km maximum range, while technical parameters say up to 90 km with pedal assist. That is a 20 km difference, not evidence that either figure is achieved. The payload is printed as '165.35 lbs (120 kg)' in the parameters; 120 kg × 2.20462 ≈ 264.6 lbs. Another area says 265 lbs (120 kg), which is consistent with rounding. We can correct the conversion without independently certifying the underlying 120 kg rating."
+    },
+    {
+      "type": "table",
+      "caption": "Bodywel page statements captured December 22, 2026; conflicts are preserved rather than reconciled by guesswork.",
+      "head": [
+        "Item",
+        "Captured statements",
+        "Editorial reading"
+      ],
+      "rows": [
+        [
+          "Range",
+          "110 km max; elsewhere up to 90 km with PAS",
+          "Unresolved 20 km difference"
+        ],
+        [
+          "Payload",
+          "165.35 lb (120 kg); elsewhere 265 lb (120 kg)",
+          "120 kg ≈ 264.6 lb; 165.35 lb is inconsistent"
+        ],
+        [
+          "Bike weight",
+          "39.35 kg; 86.76 lb",
+          "Conversions broadly align"
+        ],
+        [
+          "Overall size",
+          "172×60×138 cm; elsewhere 64.2 in length and 43.3 in height",
+          "172 cm ≈ 67.7 in; dimensions do not map cleanly"
+        ],
+        [
+          "Handlebar",
+          "22.4 in in component table; 27.6 in in size panel",
+          "Two incompatible listed widths"
+        ],
+        [
+          "Frame wording",
+          "'Lron' in parameter list",
+          "Likely typo; material cannot be safely inferred"
+        ],
+        [
+          "Motor",
+          "250W rated BAFANG rear motor, 65 Nm",
+          "Maker-listed figures, not independently measured"
+        ],
+        [
+          "Brakes",
+          "180 mm dual hydraulic discs",
+          "Specification only; braking not tested"
+        ],
+        [
+          "Tires",
+          "20 × 4.0 in CST",
+          "Maker-listed tire size and brand"
+        ],
+        [
+          "Gearing",
+          "Shimano 7-speed",
+          "No shift test performed"
+        ],
+        [
+          "Display and sensing",
+          "LED color screen; speed sensor",
+          "No interface test performed"
+        ],
+        [
+          "Fork",
+          "Adjustable suspension fork",
+          "Adjustment range not supplied in capture"
+        ],
+        [
+          "Ingress rating",
+          "IPX5",
+          "No water exposure test performed"
+        ],
+        [
+          "Price",
+          "€789.99 EUR; compare-at €1,299.00 EUR",
+          "Reference price is not a verified saving"
+        ],
+        [
+          "Order state",
+          "Available true; 'Preorder' and 'Add to Cart' both shown",
+          "Confirm dispatch date"
+        ],
+        [
+          "Colors",
+          "Green L-F20PRO-GN; Black L-F20PRO-BK",
+          "Both variants listed available"
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "The dimensional mismatch needs a cleaner drawing, not a confident conversion. 172 cm is approximately 67.7 inches, while the size panel separately gives 64.2 inches as total length; it also has 43.3 inches as total height and elsewhere 138 cm (about 54.3 inches). A layout can define measurements differently, but Bodywel does not explain the apparent mismatch in this capture. The 22.4- and 27.6-inch handlebar entries are harder to reconcile and deserve an answer."
+    },
+    {
+      "type": "image",
+      "src": "/images/articles/bodywel-f20-pro-ebike-review/detail-bodywel-f20pro-traps.jpg",
+      "alt": "F20 Pro conflict panel showing range, payload conversion, Hong Kong return address and battery replacement window",
+      "caption": "A buyer checklist of conflicts and policy details visible in the captured pages.",
+      "credit": "Editorial conflict checklist from cited Bodywel pages; Duyan Blog."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Do the brakes and frame details settle the fit question?"
+    },
+    {
+      "type": "paragraph",
+      "text": "The listed 180 mm hydraulic discs, seven-speed Shimano gearing, adjustable suspension fork and 20×4.0-inch CST tires identify the advertised hardware, but they do not settle rider fit or demonstrate stopping performance, because the captured dimensions conflict and no sample was measured or ridden for this review. The page also claims IPX5, which we have not independently tested.\n\nRider-height wording gives 160 cm or above in one parameter area and 5'3\"–6'5\" elsewhere. Height ranges cannot establish reach, standover or saddle adjustment for an individual rider. Ask for a dimensioned diagram using clear reference points and compare it with a bicycle you already know fits. Do not turn the panel's 33.5-inch minimum and 41.3-inch maximum seat-height figures into a personal fit guarantee without knowing exactly how Bodywel measured them.\n\nThe frame field reads 'Lron'. That looks like a typing problem, but guessing the intended material would add an unsupported specification. Ask Bodywel for the frame material and any care or loading limitations. Likewise, named hydraulic brakes do not establish pad compound, maintenance intervals or braking distance. The review credits the component description and keeps the limits visible instead of converting brand names into a riding endorsement."
+    },
+    {
+      "type": "paragraph",
+      "text": "At 39.35 kg, the listed mass is consequential for stairs, storage and lifting into a vehicle. It is not a promise that a particular owner can lift it safely. A potential buyer should include the bike's weight and stored footprint in the decision; the captured F20 Pro page does not present it as a compact folding bike."
+    },
+    {
+      "type": "prosCons",
+      "title": "The record, plainly",
+      "pros": [
+        "Large 48V 20Ah battery label works out to 960 Wh nominal.",
+        "BAFANG 250W hub, 65 Nm, 180 mm hydraulic brakes and Shimano 7-speed are specified.",
+        "Both Green and Black variants appear available at €789.99 EUR in the capture."
+      ],
+      "cons": [
+        "Range, payload conversion, dimensions and handlebar measurements conflict.",
+        "39.35 kg is a heavy listed bike weight for carrying or storage.",
+        "Preorder wording, Hong Kong returns and sale-item terms require clarification."
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Is the return policy a trap for EU buyers?"
+    },
+    {
+      "type": "paragraph",
+      "text": "The return concern is concrete: Bodywel's captured policy combines a 15-day general window, a Hong Kong return address and a sale-item exclusion with a separate EU 14-day cooling-off paragraph, leaving a sale-priced EU buyer needing clear instructions before purchase rather than an assumption that warehouse shipping means local returns. This is a policy-reading issue, not a legal ruling.\n\nThe exact exclusion reads, 'Unfortunately, we cannot accept returns on sale items or gift cards.' The page also says, 'Notwithstanding the above,' when introducing its EU cooling-off wording. Both belong in the buyer's evidence file. We do not declare statutory rights waived by a merchant clause or promise that a support agent will resolve the apparent conflict in a particular way. Seek transaction-specific guidance or independent consumer advice.\n\nThe listed return address is in Tuen Mun, Hong Kong. The policy says accepted returns receive a shipping label and instructions, but a label is not a clear statement that all shipping is free. Ask who arranges carriage, whether any return freight is deducted and what address applies to the exact order. Keep the original packaging while settling those points. No return-shipping quote was available in the capture, so none is included in the value calculation."
+    },
+    {
+      "type": "paragraph",
+      "text": "The shipping page advertises free shipping from UK or EU local warehouses and says no tax, while naming a possible remote-area fee at checkout. That statement is the merchant's own policy wording; it is not a promise about an individual delivery, import treatment, or final checkout total. Free outbound delivery does not answer where an unwanted bike must go back."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Does the two-year warranty cover the battery?"
+    },
+    {
+      "type": "paragraph",
+      "text": "The two-year headline is frame coverage, while Bodywel's detailed table gives one year for the motor, controller and battery, and the battery remedy separates new-replacement eligibility within 180 days from awkwardly worded repair language, so a buyer should not read the headline as two years of battery replacement. The detailed component terms are more specific than the product-page badge.\n\nThe battery entry says faults including poor contact, failure to store power or capacity below 60% qualify for a new battery replacement within 180 days from purchase. It then says 'repair services will be provided 180 days', without a clear preposition explaining the later period. We preserve that ambiguity rather than rewriting it into a broader promise. Ask what remedy applies after day 180 and through the listed one-year period, and what evidence or shipping is required.\n\nThe policy says replacement does not restart the warranty: the remaining original period applies. It also excludes water ingress and human-caused damage in the battery clause, and modified e-bikes in the general wording. We have not evaluated a claim or observed how support applies these conditions. Request the claim route and component identifiers before payment; a warranty duration alone does not tell you the cost or convenience of resolving a failure."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Should you buy the F20 Pro?"
+    },
+    {
+      "type": "paragraph",
+      "text": "The F20 Pro is a conditional option for buyers seeking the listed 960 Wh nominal battery, hydraulic brakes and fat-tire format in a complete bike, but only after its 39.35 kg weight, conflicting specifications and sale-return route have been checked against their needs. But the documentation weakens the purchase case: a buyer cannot confidently compare the 90 km and 110 km claims, rely on the erroneous 120 kg conversion, or infer return convenience from free warehouse shipping."
+    },
+    {
+      "type": "paragraph",
+      "text": "Before payment, request written confirmation of the exact range statement for your variant, the real dimensions, current order status and the return address and costs for a sale-priced EU order. Compare other documented e-bikes through our [electric-bike reviews](/reviews), see the [VITILAN H5 review](/reviews/vitilan-h5-dual-motor-electric-bike-review), and use [our guides](/guides) for buyer questions. For the limits of our evidence, see [methodology](/methodology) and [affiliate disclosure](/affiliate-disclosure). Keep the written answers with the exact listing and invoice, so any later specification change can be distinguished from what was offered when you ordered. No support outcome or delivery date is guaranteed here."
+    },
+    {
+      "type": "callout",
+      "variant": "note",
+      "title": "Affiliate storefront, not a product checkout",
+      "text": "We may earn commission from the button and merchant source links. The button opens Bodywel’s storefront with ref=NGUYENTHIDUYAN, not a preselected Green variant. Search the exact SKU there and confirm the EUR checkout total and dispatch status. No coupon is supplied and no saving is promised. Read our [affiliate disclosure](/affiliate-disclosure)."
+    },
+    {
+      "type": "pick",
+      "rank": 1,
+      "name": "Bodywel F20 Pro Fat Tire Touring Ebike — Green",
+      "blurb": "€789.99 EUR; product 7567200616538, Green variant 42237346414682, SKU L-F20PRO-GN, available:true in the capture. Listed hardware includes 250W BAFANG rear hub, 65 Nm, 48V 20Ah battery, 180 mm hydraulic brakes and Shimano 7-speed. The Black sibling is variant 42237346447450, SKU L-F20PRO-BK. Confirm Preorder timing, corrected measurements and sale-return terms before paying. The €1,299.00 EUR compare-at is a reference, not a promised saving.",
+      "badge": "Conditional paper-spec choice",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0642/5296/9050/files/4_3.png?v=1787121152&width=600",
+      "url": "https://bodywel.com/?ref=NGUYENTHIDUYAN"
+    },
+    {
+      "type": "faq",
+      "title": "Bodywel F20 Pro buyer questions",
+      "items": [
+        {
+          "q": "Is the F20 Pro's range 90 km or 110 km?",
+          "a": "Both figures appear in the captured Bodywel product material: 110 km max in a marketing section and up to 90 km with PAS in the parameter text. We did not test range. Ask the seller which figure applies to the Green or Black variant and under what conditions."
+        },
+        {
+          "q": "Does 120 kg equal 165.35 lb?",
+          "a": "No. 120 kg is about 264.6 lb. The captured page shows 165.35 lb (120 kg) in one location and 265 lb (120 kg) in another. Treat the first conversion as an error and seek confirmation of the rated load."
+        },
+        {
+          "q": "How much energy is in the listed battery?",
+          "a": "The label arithmetic is 48V × 20Ah = 960 Wh nominal. It does not establish usable energy, range or battery health."
+        },
+        {
+          "q": "Is this a 250W bike with a 25 km/h limit?",
+          "a": "Bodywel lists a 250W rated rear motor and 25 km/h speed limit. This review repeats the maker's wording and does not independently certify legal compliance."
+        },
+        {
+          "q": "What does the bike weigh?",
+          "a": "Bodywel's product material lists 39.35 kg and 86.76 lb. We have not weighed a sample."
+        },
+        {
+          "q": "Is the green model in stock?",
+          "a": "The captured variant record marks Green, SKU L-F20PRO-GN, available. The page also shows 'Preorder' alongside 'Add to Cart', so availability does not establish dispatch timing."
+        },
+        {
+          "q": "Can EU buyers return a sale item locally?",
+          "a": "The captured policy lists a Hong Kong return address, excludes sale items and separately describes an EU 14-day cooling-off period. The pages do not resolve how those statements apply to this listing. Get written seller guidance before ordering."
+        },
+        {
+          "q": "Did Duyan ride or test the F20 Pro?",
+          "a": "No. We did zero hands-on, riding, charging, range, braking or installation testing. This is a dated review of published specifications and policies."
+        }
+      ]
+    },
+    {
+      "type": "sources",
+      "title": "Sources checked December 22, 2026",
+      "items": [
+        {
+          "label": "Bodywel F20 Pro product page and variant capture; affiliate referral preserved",
+          "url": "https://bodywel.com/products/bodywel-f20pro-fat-tyre-ebike?ref=NGUYENTHIDUYAN"
+        },
+        {
+          "label": "Bodywel shipping policy; affiliate referral preserved",
+          "url": "https://bodywel.com/policies/shipping-policy?ref=NGUYENTHIDUYAN"
+        },
+        {
+          "label": "Bodywel refund policy; affiliate referral preserved",
+          "url": "https://bodywel.com/policies/refund-policy?ref=NGUYENTHIDUYAN"
+        },
+        {
+          "label": "Bodywel warranty policy; affiliate referral preserved",
+          "url": "https://bodywel.com/pages/warranty-policy?ref=NGUYENTHIDUYAN"
+        },
+        {
+          "label": "Duyan Blog methodology",
+          "url": "/methodology"
+        },
+        {
+          "label": "Duyan Blog affiliate disclosure",
+          "url": "/affiliate-disclosure"
+        }
+      ]
+    }
+  ]
+}
