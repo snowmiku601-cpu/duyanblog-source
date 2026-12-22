@@ -180,6 +180,78 @@ const nextConfig: NextConfig = {
         pathname: "/s/files/1/1125/2694/files/028D0E7B-2800-4200-8C86-7D8397A603E0.jpg",
         search: "?v=1789375340&width=600",
       },
+      {
+        // Bodywel F20 Pro Green thumbnail only.
+        // Owner-reported authorization confirmed 2026-12-22 (no written license claimed).
+        protocol: "https",
+        hostname: "cdn.shopify.com",
+        port: "",
+        pathname: "/s/files/1/0642/5296/9050/files/4_3.png",
+        search: "?v=1787121152&width=600",
+      },
+      {
+        // Bodywel T16 Pro Black thumbnail only.
+        // Owner-reported authorization confirmed 2026-12-22 (no written license claimed).
+        protocol: "https",
+        hostname: "cdn.shopify.com",
+        port: "",
+        pathname: "/s/files/1/0642/5296/9050/files/9_865b6dac-831c-4754-971d-1f40ec7de0c4.png",
+        search: "?v=1787120304&width=600",
+      },
+      {
+        // Yose Power 28" Rear Cassette 250W + 18Ah thumbnail only.
+        // Owner-reported authorization confirmed 2026-12-08 (no written license claimed).
+        protocol: "https",
+        hostname: "cdn.shopify.com",
+        port: "",
+        pathname: "/s/files/1/0378/5506/8295/files/E-Bike_Conversion_Kit_36V_250W_28_Rear_Motor_Kit_for_Cassette_with_36V_18Ah_Battery_and_Charger-1_eaac853e-48c6-4f8f-b91d-abf747c4a862.jpg",
+        search: "?v=1782805359&width=600",
+      },
+      {
+        // Yose Power 28" Rear Freewheel 250W + 18Ah thumbnail only.
+        // Owner-reported authorization confirmed 2026-12-08 (no written license claimed).
+        protocol: "https",
+        hostname: "cdn.shopify.com",
+        port: "",
+        pathname: "/s/files/1/0378/5506/8295/files/E-BikeConversionKit36V250W28RearMotorKitforFreewheelwith36V18AhBatteryandCharger-1.jpg",
+        search: "?v=1720512433&width=600",
+      },
+      {
+        // Yose Power 26" Front Hub 250W + 18Ah thumbnail only.
+        // Owner-reported authorization confirmed 2026-12-08 (no written license claimed).
+        protocol: "https",
+        hostname: "cdn.shopify.com",
+        port: "",
+        pathname: "/s/files/1/0378/5506/8295/files/E-BikeConversionKit36V250WFrontMotorKit26withHL136V18AhBatteryHubMotorDIY-1.jpg",
+        search: "?v=1739861334&width=600",
+      },
+      {
+        // Yose Power 28" Front R1 Rack 250W + 13Ah thumbnail only.
+        // Owner-reported authorization confirmed 2026-12-08 (no written license claimed).
+        protocol: "https",
+        hostname: "cdn.shopify.com",
+        port: "",
+        pathname: "/s/files/1/0378/5506/8295/files/6391ace427ade714b70fb966024ae804.jpg",
+        search: "?v=1725951133&width=600",
+      },
+      {
+        // Yose Power 28" Rear Cassette 350W + 13Ah thumbnail only.
+        // Owner-reported authorization confirmed 2026-12-08 (no written license claimed).
+        protocol: "https",
+        hostname: "cdn.shopify.com",
+        port: "",
+        pathname: "/s/files/1/0378/5506/8295/files/E-BikeConversionKit36V350W28RearMotorKitforCassettewith36V13AhBatteryandCharger-1.jpg",
+        search: "?v=1740115940&width=600",
+      },
+      {
+        // Yose Power 36V 18Ah Hailong-MIX Battery thumbnail only.
+        // Owner-reported authorization confirmed 2026-12-08 (no written license claimed).
+        protocol: "https",
+        hostname: "cdn.shopify.com",
+        port: "",
+        pathname: "/s/files/1/0378/5506/8295/files/36V18AhE-BikeLi-ionBatteryHailong-MIXwith5Gold-PlatedRoundPlugreplaceforYOSEPOWER13AhHailongBattery-1.png",
+        search: "?v=1721807904&width=600",
+      },
     ],
   },
   async headers() {
