@@ -1,0 +1,344 @@
+{
+  "type": "guide",
+  "slug": "yose-power-conversion-kit-guide",
+  "title": "Yose Power Kit Trap: 5 Checks Before You Spend €429",
+  "deck": "Yose's €429 EUR kit needs the right donor bike, sensor and legal class, with sale-return exclusions to resolve in captures dated December 22, 2026.",
+  "tldr": "Choose a Yose Power conversion kit by dropout spacing, drivetrain interface and pedal-sensor fit before comparing wattage or battery size. The €429.00 EUR 250W rear cassette kit lists 58 N·m and an 18Ah battery, but it still needs a compatible donor bicycle and installation. The captured sale-item return exclusion makes a pre-purchase fit check important.",
+  "categoryId": "tech",
+  "status": "draft",
+  "publishedAt": null,
+  "lastReviewedAt": "2026-12-22T00:00:00.000Z",
+  "isDemo": false,
+  "authorSlug": "duyan",
+  "authorByline": "Duy An Tran",
+  "reviewerSlug": null,
+  "heroImage": "/images/articles/yose-power-conversion-kit-guide/hero-yose-kits-composite.jpg",
+  "heroAlt": "Yose Power front and rear hub conversion kits with battery choices and donor-bike compatibility checks",
+  "heroCredit": "Official Yose Power photos; editorial composite by Duyan Blog.",
+  "readingMinutes": 15,
+  "tags": [
+    "Yose Power",
+    "E-bike conversion",
+    "Donor bike fit",
+    "Battery selection"
+  ],
+  "blocks": [
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Five checks, no installation test",
+      "text": "We did zero hands-on, riding, charging, range, braking or installation testing. This guide uses official product records and purchase policies captured December 22, 2026. Every torque, speed and range figure is a merchant claim. For the separate torque-sensing product, start with our [Yose Power A3pro review, rated 5.8/10](/reviews/yose-power-a3pro-28-inch-conversion-kit-review); this guide covers donor-bike selection across six other catalog choices. Read our [methodology](/methodology)."
+    },
+    {
+      "type": "paragraph",
+      "text": "Cover image: Yose Power front and rear hub conversion kits with battery options, composited from official product imagery onto a warm paper background. This is an edited official product graphic, not a workshop or installation photograph. OWNER-REPORTED AUTHORIZATION was reaffirmed December 22, 2026 (originally confirmed December 8, 2026); no written license, named signer or independent legal clearance is claimed. An approved affiliate partnership is not an image license."
+    },
+    {
+      "type": "stats",
+      "items": [
+        {
+          "value": "€429.00 EUR",
+          "label": "250W rear cassette kit plus 18Ah battery"
+        },
+        {
+          "value": "100 / 138 mm",
+          "label": "Listed front / rear installation width"
+        },
+        {
+          "value": "648 Wh",
+          "label": "36V × 18Ah nominal, not usable energy"
+        },
+        {
+          "value": "€4.00 EUR",
+          "label": "Cassette premium over freewheel kit"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Which Yose Power kit should you choose first?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Start with the bicycle you already own, not the highest advertised motor output: a front kit asks for 100 mm fork spacing, while the selected rear kits list 138 mm and split between cassette and freewheel interfaces, so an installer needs to confirm those dimensions and the donor's structure before any price comparison matters. A kit with the wrong axle interface is not a bargain. This is a selection guide, not permission to force an axle into a frame or fork.\n\nThe order below follows buyer needs rather than measured performance. The rear cassette and freewheel options both carry 18Ah labels but have different claimed torque. The front kits move the motor away from the rear drivetrain, yet still need a suitable fork, correct wheel size and a compatible pedal sensor. The replacement battery is a separate maintenance choice, not a seventh way to electrify an unmodified bicycle.\n\nThe captured in-stock products.json response did not include mid-drive kits on December 22, 2026. That observation describes the response we have, not Yose Power's entire history or every regional catalog. We do not infer that the brand never makes or sells mid-drive products. The six selections here have available:true records in the dated capture; checkout stock and destination eligibility can change."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Check 1: will the wheel and dropouts fit?"
+    },
+    {
+      "type": "paragraph",
+      "text": "The selected front kits specify a 100 mm installation width and the selected rear kits specify 138 mm, but matching that single dimension does not establish a safe conversion because wheel diameter, axle seating, brake position and battery clearance still need a donor-specific assessment before purchase. Have a qualified installer record the actual measurements rather than assuming a wheel marked 28-inch fits every 700C bike.\n\nThe 26-inch front kit is not an alternative wheel size to buy on price alone. Yose describes the 28-inch kits as fitting 28-inch bikes and some 700C bikes, a narrower statement than universal 700C compatibility. Ask for the exact rim specification and compare it with the tire and brake requirements of the donor. Rim-brake track alignment and disc hardware need separate confirmation; a listing that mentions both brake types is not a complete installation drawing.\n\nBattery mounting deserves equal attention. A downtube battery needs room for its holder, secure approved mounting and removal clearance. The rear-rack option moves that packaging problem to the rack and rear triangle; it does not eliminate the need to check clearances and permitted loading. Do not spread a frame or modify a fork on the strength of a catalog measurement. A refusal from an installer is a reason to change the plan."
+    },
+    {
+      "type": "image",
+      "src": "/images/articles/yose-power-conversion-kit-guide/anatomy-yose-kit-wiring.jpg",
+      "alt": "Yose hub kit diagram identifying motor wheel, controller, display, pedal sensor, battery and connectors to check",
+      "caption": "Component and connection checklist from the published kit lists; not a verified wiring or installation procedure.",
+      "credit": "Editorial wiring checklist from official Yose Power imagery and cited specs; Duyan Blog."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Check 2: cassette or freewheel, and why does €4 EUR matter?"
+    },
+    {
+      "type": "paragraph",
+      "text": "The €429.00 EUR rear cassette kit lists 8/9/10-speed compatibility and 58 N·m, while the €425.00 EUR rear freewheel kit lists 6/7/8/9-speed compatibility and 40 N·m, so the €4.00 EUR price gap buys a different claimed torque figure only if the drivetrain interface suits your donor. The arithmetic is 58 − 40 = 18 N·m, or 18/40 × 100 = 45% higher stated torque, not a measured improvement.\n\nEight- and nine-speed counts appear in both descriptions. Counting sprockets therefore cannot tell you whether the assembly is a cassette or a threaded freewheel. Ask a workshop to identify the actual interface. Buying the cassette wheel because its torque number is higher can create replacement-drivetrain work that overwhelms the small price gap. We have no verified quote for that work, so it is a cost to obtain, not a number to invent.\n\nThe display names also differ: the cassette listing gives KD21C, while the freewheel listing gives C500. Both selected rear descriptions list 138 mm installation width, 25 km/h maximum motor speed and a 6 km/h throttle limit. None of those common features turns the wheels into interchangeable parts. Get written confirmation against the exact SKU and donor, not a broad assurance that a kit works with most bicycles."
+    },
+    {
+      "type": "callout",
+      "variant": "note",
+      "title": "Affiliate buttons and optional code",
+      "text": "We may earn a commission from the store buttons and merchant source links. Buttons open the Yose Power storefront, not a preselected product. The referral is ref=zitakzlo. The partner note records NGUYENTHIDUYAN with a value of 10; it is an optional, unverified checkout code, not a verified saving or a guarantee of eligibility. No reduction is included in our arithmetic. Read our [affiliate disclosure](/affiliate-disclosure)."
+    },
+    {
+      "type": "pick",
+      "rank": 1,
+      "name": "36V 250W 28\" Rear Cassette Kit + 18Ah Battery",
+      "blurb": "€429.00 EUR; SKU 2120100215G-1, available in the December 22 capture. Yose lists 58 N·m, 8/9/10-speed cassette fit, 138 mm spacing, KD21C LCD and a 42V 3A charger. Its 60–65 km range and 25 km/h maximum are claims; the throttle is listed at 6 km/h. Choose it only after a donor-specific assessment. Battery-label arithmetic gives 648 Wh nominal, not proof of usable energy or achieved distance.",
+      "badge": "For a verified cassette donor",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0378/5506/8295/files/E-Bike_Conversion_Kit_36V_250W_28_Rear_Motor_Kit_for_Cassette_with_36V_18Ah_Battery_and_Charger-1_eaac853e-48c6-4f8f-b91d-abf747c4a862.jpg?v=1782805359&width=600",
+      "url": "https://yosepower.com/?ref=zitakzlo"
+    },
+    {
+      "type": "pick",
+      "rank": 2,
+      "name": "36V 250W 28\" Rear Freewheel Kit + 18Ah Battery",
+      "blurb": "€425.00 EUR; SKU 2120100223G, available in the capture. Listed hardware is a 40 N·m hub, 6/7/8/9-speed freewheel interface, 138 mm spacing and C500 LCD. It is €4.00 EUR below the cassette version but lists 18 N·m less torque. Preserving a compatible freewheel drivetrain can matter more than that paper torque gap. The 18Ah label does not remove the PAS, mounting or return-policy checks.",
+      "badge": "For a verified freewheel donor",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0378/5506/8295/files/E-BikeConversionKit36V250W28RearMotorKitforFreewheelwith36V18AhBatteryandCharger-1.jpg?v=1720512433&width=600",
+      "url": "https://yosepower.com/?ref=zitakzlo"
+    },
+    {
+      "type": "pick",
+      "rank": 3,
+      "name": "36V 250W 26\" Front Hub Kit + 18Ah HL1 Battery",
+      "blurb": "€429.00 EUR; SKU 2120100224G, available in the capture. Yose lists 43 N·m, 100 mm fork width, an 18Ah HL1 downtube battery, Lishui controller and included front light. Front placement avoids replacing the rear gear interface but needs a fork assessment; the price does not buy universal fit. Have the installer check brake compatibility, axle seating and the battery mounting plan before ordering.",
+      "badge": "For a suitable 26-inch front fork",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0378/5506/8295/files/E-BikeConversionKit36V250WFrontMotorKit26withHL136V18AhBatteryHubMotorDIY-1.jpg?v=1739861334&width=600",
+      "url": "https://yosepower.com/?ref=zitakzlo"
+    },
+    {
+      "type": "pick",
+      "rank": 4,
+      "name": "36V 250W 28\" (700C) Front R1 Kit + 13Ah Rear Rack Battery",
+      "blurb": "€479.00 EUR; SKU 2120100222G, available in the capture. Listed features include 44 N·m, 100 mm fork spacing, M500 color LCD, rear rack, 13Ah rear battery and 42V 2A charger. The range claim is 40–50 km. At 36V × 13Ah, the label arithmetic is 468 Wh nominal. This is the highest-priced kit selection here despite its smaller Ah label; its rack packaging may suit a donor that cannot accept a downtube battery.",
+      "badge": "For an approved rear-rack layout",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0378/5506/8295/files/6391ace427ade714b70fb966024ae804.jpg?v=1725951133&width=600",
+      "url": "https://yosepower.com/?ref=zitakzlo"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Check 3: will the supplied pedal sensor work?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Yose's selected kit descriptions say the supplied pedal sensor does not fit Hollowtech II or Octalink bottom brackets, so a bicycle can have the right wheel spacing and still fail the conversion plan unless the sensor issue is resolved before purchase. The listed left-side PAS is a component with a fit requirement, not proof that assistance will work on any crankset.\n\nSend the exact bottom-bracket and crank identification to the seller and installer. Ask whether there is an approved compatible solution and what it costs, without assuming an alternative sensor will plug into the controller. We have not installed these parts or checked signal compatibility. A bundle containing tools, brake levers and a controller bag is not evidence that all the parts required for your donor are included.\n\nThe A3pro is a different proposition, with a motor-integrated torque-sensing system discussed in our [existing 5.8/10 review](/reviews/yose-power-a3pro-28-inch-conversion-kit-review). This guide does not copy that verdict onto these external-PAS bundles. If sensor fit is the blocker, compare the underlying system and its documentation rather than treating every Yose kit as the same motor with a different battery."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Check 4: should you buy a 250W or 350W kit?"
+    },
+    {
+      "type": "paragraph",
+      "text": "For an ordinary EU pedal-assist bicycle purchase, the selected 350W kit's stated 30–32 km/h maximum does not match the 250W / 25 km/h threshold commonly referenced for ordinary EU pedal-assist bicycles, so it must not be presented as an equivalent public-road choice merely because it costs less. A 250W label alone also does not certify the final converted bicycle or settle every local rule.\n\nThe €399.00 EUR option lists 58 N·m, the same stated torque as the selected 250W cassette bundle, but includes a 13Ah rather than 18Ah battery. Wattage is not torque and neither number is an independent hill-climb result. Check the legal category with a competent local authority or qualified installer; this guide is not a compliance certificate. Do not assume reducing a display setting resolves rated-power or vehicle-category requirements.\n\nThe selected 250W rear cassette listing limits its throttle to 6 km/h. That is a narrow documented statement, not evidence that every thumb throttle in every bundle behaves identically. The 350W description lists a thumb throttle without the same reassurance in its technical list. Obtain confirmation of the delivered configuration and keep the seller's reply with your order record."
+    },
+    {
+      "type": "pick",
+      "rank": 5,
+      "name": "36V 350W 28\" (700C) Rear Cassette Kit + 13Ah Battery",
+      "blurb": "€399.00 EUR; SKU 2120100111G-1, available in the capture. The listing gives 58 N·m and 30–32 km/h maximum speed, with a 36V 13Ah battery. That motor rating and speed sit outside the 250W / 25 km/h threshold commonly referenced for ordinary EU pedal-assist bicycles. A lower sticker price is not a reason to ignore vehicle classification. It also carries less nominal battery-label energy than the 18Ah bundles: 468 Wh versus 648 Wh.",
+      "badge": "Not an ordinary EU pedelec substitute",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0378/5506/8295/files/E-BikeConversionKit36V350W28RearMotorKitforCassettewith36V13AhBatteryandCharger-1.jpg?v=1740115940&width=600",
+      "url": "https://yosepower.com/?ref=zitakzlo"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Which battery figure should you trust: 648 or 666 Wh?"
+    },
+    {
+      "type": "paragraph",
+      "text": "The 36V and 18Ah labels multiply to 648 Wh nominal, while the standalone Hailong-MIX page explicitly lists 666Wh, so both figures should remain visible rather than silently replacing one with the other or claiming that every kit contains that exact standalone battery. Neither figure is a measurement of usable energy, and Yose's 1000+ cycle claim has not been tested here.\n\nThe replacement page states an approximate battery weight of 3.8 kg and a five-gold-plated-round-plug connection, explicitly not a four-pin discharge port. Matching voltage and capacity is insufficient when the discharge connector or mounting rail differs. Send photos and identifiers to support, and request an exact compatibility confirmation; do not improvise an adapter based on this guide. Use only a charger approved for the battery and follow the supplied safety instructions.\n\nUsing the standalone page's own energy figure, €239.00 EUR / 666 Wh ≈ €0.36 EUR/Wh. Using its voltage-times-capacity labels instead gives €239.00 EUR / 648 Wh ≈ €0.37 EUR/Wh. The selected complete cassette kit is €429.00 EUR / 648 Wh ≈ €0.66 EUR/Wh, but that price includes motor hardware as well as a battery. These ratios are transparent arithmetic, not equivalent battery valuations or durability scores."
+    },
+    {
+      "type": "pick",
+      "rank": 6,
+      "name": "36V 18Ah (666Wh) Hailong-MIX Replacement Battery",
+      "blurb": "€239.00 EUR; SKU 2120100240G, available in the capture. Yose lists approximately 3.8 kg, 1000+ cycles, a 42V 3A charger and compatibility with 36V 250W–700W motor kits, subject to the physical and electrical match. The page specifies five gold-plated round contacts, not four pins. Its 666 Wh listing conflicts with 36 × 18 = 648 Wh label arithmetic; neither number has been independently measured. This is a replacement battery, not a complete conversion kit.",
+      "badge": "Connector confirmation required",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0378/5506/8295/files/36V18AhE-BikeLi-ionBatteryHailong-MIXwith5Gold-PlatedRoundPlugreplaceforYOSEPOWER13AhHailongBattery-1.png?v=1721807904&width=600",
+      "url": "https://yosepower.com/?ref=zitakzlo"
+    },
+    {
+      "type": "image",
+      "src": "/images/articles/yose-power-conversion-kit-guide/guide-yose-matrix.jpg",
+      "alt": "Selection matrix comparing Yose front and rear kits, cassette and freewheel fit, nominal energy and purchase-policy checks",
+      "caption": "Selection matrix preserves the 648/666 Wh discrepancy and the 250W/350W legal-class distinction.",
+      "credit": "Editorial selection matrix from cited Yose Power listings; Duyan Blog."
+    },
+    {
+      "type": "table",
+      "caption": "Dated selection matrix; energy is nominal label arithmetic except the standalone 666 Wh seller listing. Ratios do not include donor or labor.",
+      "head": [
+        "Selection or check",
+        "Price / fit",
+        "Energy or policy reading"
+      ],
+      "rows": [
+        [
+          "250W rear cassette 18Ah",
+          "€429.00 EUR; 138 mm; 8/9/10S",
+          "648 Wh; ≈ €0.66 EUR/Wh; 58 N·m"
+        ],
+        [
+          "250W rear freewheel 18Ah",
+          "€425.00 EUR; 138 mm; 6/7/8/9S",
+          "648 Wh; ≈ €0.66 EUR/Wh; 40 N·m"
+        ],
+        [
+          "250W front 26-inch 18Ah",
+          "€429.00 EUR; 100 mm",
+          "648 Wh; ≈ €0.66 EUR/Wh; 43 N·m"
+        ],
+        [
+          "250W front R1 rear-rack 13Ah",
+          "€479.00 EUR; 100 mm",
+          "468 Wh; ≈ €1.02 EUR/Wh; 44 N·m"
+        ],
+        [
+          "350W rear cassette 13Ah",
+          "€399.00 EUR; 138 mm",
+          "468 Wh; ≈ €0.85 EUR/Wh; 30–32 km/h claim"
+        ],
+        [
+          "Standalone Hailong-MIX 18Ah",
+          "€239.00 EUR; five round contacts",
+          "666 Wh seller figure: ≈ €0.36 EUR/Wh; 648 Wh arithmetic: ≈ €0.37 EUR/Wh"
+        ],
+        [
+          "PAS compatibility",
+          "Hollowtech II / Octalink excluded",
+          "Resolve sensor fit before purchase"
+        ],
+        [
+          "Shipping policy",
+          "Berlin dispatch; DE 2–4 working days",
+          "Other EU 3–5 working days; products say 4–8"
+        ],
+        [
+          "Return policy",
+          "30 days from purchase; unused condition",
+          "Sale items excluded; both-way shipping buyer-paid"
+        ],
+        [
+          "Warranty and care",
+          "18-month motor/battery; other kit parts 12 months",
+          "Inspect within 3 days; monthly storage charge; warranty shipping buyer-paid"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Check 5: what happens if the kit cannot be fitted?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Yose's 30-day return policy excludes sale items and requires an unused, undamaged product in original packaging, while placing shipping costs and transit risk both to and from Yose Power on the buyer, so it is not a risk-free installation trial. The warranty also asks for inspection within a maximum of three days and makes the owner responsible for warranty shipping.\n\nThe selected product pages list 18 months for motors and batteries and 12 months for other kit parts. The general warranty requires charging at least monthly during longer non-use to avoid loss of performance and warranty. Keep the charger instructions and a maintenance record; do not interpret that policy as an instruction to leave a battery charging unattended. Coverage, remedy and proof requirements deserve written confirmation for the exact order.\n\nShipping pages say dispatch from Berlin within one to two days after payment, with two to four working days in Germany and three to five in other European regions. Product descriptions instead give four to eight working days outside Germany. Budget around uncertainty rather than combining the shortest figures into a guaranteed arrival date. Ask for destination-specific dispatch and delivery information, then save the reply before buying."
+    },
+    {
+      "type": "paragraph",
+      "text": "Our recommendation is conditional: buy the matching 250W bundle only after the donor assessment, a written installation quote and clarification of sale-return eligibility. Retain the carton and photograph received components promptly for any support request. For other approaches, use [our buying guides](/guides), [e-bike comparisons](/compare), [Tech coverage](/tech), the [Halo Knight buying guide](/guides/halo-knight-buying-guide) and [TST selection guide](/guides/how-to-choose-tst-ebike). These routes broaden the decision; none substitutes for a donor inspection. Before checkout, record the exact SKU, battery label, charger and destination terms together so a later catalog change does not erase what informed your choice."
+    },
+    {
+      "type": "faq",
+      "title": "Eight Yose Power buying questions",
+      "items": [
+        {
+          "q": "Does a 28-inch kit fit every 700C bike?",
+          "a": "No universal fit is established. Yose says the selected 28-inch kits fit some 700C bikes. Verify exact rim, tire, brake and axle requirements with the seller and installer; a shared marketing size is insufficient."
+        },
+        {
+          "q": "Can I put the rear kit in a 100 mm fork?",
+          "a": "The selected rear kits list 138 mm installation width; the front kits list 100 mm. Do not force a mismatched axle or modify a fork based on those figures. Choose a donor-specific approved configuration."
+        },
+        {
+          "q": "Is the €4.00 EUR cassette premium worth it?",
+          "a": "Only if the cassette interface fits your donor. The listings give 58 versus 40 N·m, an 18 N·m or 45% claimed difference, for €429.00 EUR versus €425.00 EUR. That is arithmetic on claims, not a measured performance comparison."
+        },
+        {
+          "q": "Will the PAS fit Hollowtech II or Octalink?",
+          "a": "The selected descriptions say it will not. Get an approved sensor solution confirmed before buying; we have not verified any substitute."
+        },
+        {
+          "q": "Is the 350W option an EU road-legal bargain?",
+          "a": "Do not assume so. Its listed 350W and 30–32 km/h differ from the 250W / 25 km/h threshold commonly referenced for ordinary EU pedal-assist bicycles. Confirm vehicle classification and local requirements."
+        },
+        {
+          "q": "Is the 18Ah replacement battery 648 or 666 Wh?",
+          "a": "36V × 18Ah gives 648 Wh nominal, while the standalone page lists 666 Wh. We preserve both and have not measured usable capacity. Also confirm the five-round-contact connector rather than assuming a four-pin battery fits."
+        },
+        {
+          "q": "Can I install the kit and then return it?",
+          "a": "The captured voluntary policy requires unused, undamaged condition and excludes sale items. It puts both-way shipping costs and transit risk on the buyer. Ask about the exact listing before purchase; this summary is not legal advice."
+        },
+        {
+          "q": "Are the coupon and delivery dates guaranteed?",
+          "a": "No. NGUYENTHIDUYAN is only an optional, unverified checkout code. Shipping policy and product-page delivery estimates differ outside Germany, and we promise neither a saving nor an arrival date."
+        }
+      ]
+    },
+    {
+      "type": "sources",
+      "title": "Official captures dated December 22, 2026",
+      "items": [
+        {
+          "label": "Yose Power rear cassette 250W 18Ah product record",
+          "url": "https://yosepower.com/products/e-bike-conversion-kit-36v-250w-rear-motor-kit-for-cassette-with-36v-18ah-battery-and-charger?ref=zitakzlo"
+        },
+        {
+          "label": "Yose Power rear freewheel 250W 18Ah product record",
+          "url": "https://yosepower.com/products/e-bike-conversion-kit-36v-250w-28-rear-motor-kit-for-freewheel-with-36v-18ah-battery-and-charger?ref=zitakzlo"
+        },
+        {
+          "label": "Yose Power front 26-inch 250W 18Ah product record",
+          "url": "https://yosepower.com/products/e-bike-conversion-kit-36v-250w-front-motor-kit-26-with-hl1-36v-18ah-battery-hub-motor-diy?ref=zitakzlo"
+        },
+        {
+          "label": "Yose Power front R1 28-inch 13Ah rear-rack product record",
+          "url": "https://yosepower.com/products/e-bike-conversion-kit-36v-250w-28-700c-front-motor-kit-r1-with-36v-13ah-rear-battery-with-color-display-fit-for-bike-with-v-brake-and-disc-brake?ref=zitakzlo"
+        },
+        {
+          "label": "Yose Power rear cassette 350W 13Ah product record",
+          "url": "https://yosepower.com/products/e-bike-conversion-kit-36v-350w-28-rear-motor-kit-for-cassette-with-36v-13ah-battery-and-charger?ref=zitakzlo"
+        },
+        {
+          "label": "Yose Power Hailong-MIX replacement battery product record",
+          "url": "https://yosepower.com/products/36v-18ah-e-bike-li-ion-battery-hailong-mix-with-5-gold-plated-round-plug-replace-for-yose-power-13ah-hailong-battery?ref=zitakzlo"
+        },
+        {
+          "label": "Yose Power shipping policy",
+          "url": "https://yosepower.com/policies/shipping-policy?ref=zitakzlo"
+        },
+        {
+          "label": "Yose Power refund policy",
+          "url": "https://yosepower.com/policies/refund-policy?ref=zitakzlo"
+        },
+        {
+          "label": "Yose Power warranty",
+          "url": "https://yosepower.com/pages/warranty?ref=zitakzlo"
+        },
+        {
+          "label": "Duyan Blog methodology",
+          "url": "/methodology"
+        }
+      ]
+    }
+  ]
+}
